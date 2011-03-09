@@ -6,6 +6,7 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Description:_ The DocumentCloud workspace is built on Backbone.js, with Documents, Projects, Notes, and Accounts all as Backbone models and collections.
 * _Authors:_
    * **Jeremy Ashkenas** [[https://github.com/jashkenas]] [[http://twitter.com/jashkenas]] [[http://ashkenas.com/]]
+   * **Samuel Clay** [[https://github.com/samuelclay]] [[http://twitter.com/samuelclay]] [[http://samuelclay.com/]]
 * _Other Technologies Used:_
    * CoffeeScript
    * Node.js
