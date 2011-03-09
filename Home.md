@@ -14,7 +14,7 @@
 
 ## Related Projects
 * Underscore.js - Backbone.js' only hard dependency - [[http://documentcloud.github.com/underscore/]] 
-* CoffeeScript - Many Backbone.js developers prefer to write their javascript in CoffeeScript
+* CoffeeScript - Many Backbone.js developers prefer to write their javascript in CoffeeScript - [[http://jashkenas.github.com/coffee-script/]]
 * jQuery - Recommended for DOM Manipulation [[http://jquery.com/]]
 * Zepto - Recommended for DOM Manipulation for mobile sites/apps [[http://zeptojs.com/]]
 * JSON - [[https://github.com/douglascrockford/JSON-js]]
