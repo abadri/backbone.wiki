@@ -9,7 +9,6 @@ _Description:_ The DocumentCloud workspace is built on Backbone.js, with Documen
 ### Authors:
 
 **Jeremy Ashkenas** 
-
 * Github: [[https://github.com/jashkenas]]; 
 
 * Twitter: [[http://twitter.com/jashkenas]]; 
@@ -30,7 +29,6 @@ _Description:_ 37Signals used Backbone.js to create Basecamp Mobile, the mobile 
 ### Authors:
 
 **Sam Stephenson** 
-
 * Github: [[https://github.com/sstephenson]]; 
 
 * Twitter: [[http://twitter.com/sstephenson]]; 
@@ -38,7 +36,6 @@ _Description:_ 37Signals used Backbone.js to create Basecamp Mobile, the mobile 
 * Homepage: [[http://sstephenson.us/]]
 
 **Ryan Singer** 
-
 * Github: [[https://github.com/rjs]]; 
 
 * Twitter: [[http://twitter.com/rjs]]; 
@@ -54,8 +51,6 @@ _Company:_ [[http://mapbox.com/]]
 
 _Description:_ DocumentCloud's fellow Knight Foundation News Challenge winners, MapBox, created an open-source map design studio with Backbone.js: TileMill. TileMill lets you manage map layers based on shapefiles and rasters, and edit their appearance directly in the browser with the Carto styling language.
 
-### Authors:
-
 ### Other Technologies Used:
  
 ## Insta-great!
@@ -67,7 +62,6 @@ _Description:_ Elliott Kember and Hector Simpson built Insta-great! - a fun way 
 ### Authors:
 
 **Elliott Kember**
-
 * Github: [[https://github.com/elliottkember/]];
 
 * Twitter: [[http://twitter.com/elliottkember]];
@@ -75,7 +69,6 @@ _Description:_ Elliott Kember and Hector Simpson built Insta-great! - a fun way 
 * Homepage: [[http://elliottkember.com/]];
 
 **Hector Simpson**
-
 * Dribbble: [[http://dribbble.com/dizzyup]];
 
 * Twitter: [[http://twitter.com/dizzyup]];
@@ -93,7 +86,6 @@ _Description:_ James Yu used Backbone.js to create QuietWrite, an app that gives
 ### Authors:
 
 **James Yu**
-
 * Github: [[https://github.com/jamesyu]];
 
 * Twitter: [[http://twitter.com/jamesjyu]];
@@ -111,7 +103,6 @@ Cristi Balan and Irina Dumitrascu created Tzigla, a collaborative drawing applic
 ### Authors:
 
 **Cristi Balan**
-
 * Github: [[https://github.com/evilchelu]];
 
 * Twitter: [[http://twitter.com/evilchelu]];
@@ -137,7 +128,6 @@ _Description:_ Michael Aufreiter is building an open source document authoring a
 ### Authors:
 
 **Michael Aufreiter**
-
 * Github [[https://github.com/michael]];
 
 * Twitter: [[http://twitter.com/_mql]];
