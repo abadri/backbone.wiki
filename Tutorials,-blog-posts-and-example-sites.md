@@ -22,3 +22,22 @@
 ### Brunch Colors
 * _Working Demo:_ [[http://brunch-colors.com/]]
 * _Source on Github:_ [[https://github.com/brunch/brunch-examples/tree/master/brunch_colors_game]]
+
+## Tutorials and Blog Posts
+* [[http://bennolan.com/2010/11/23/backbone-and-jquery-mobile.html]]
+* Testing Backbone Apps with Jasmine and Sinon [[http://tinnedfruit.com/2011/03/03/testing-backbone-apps-with-jasmine-sinon.html]]
+* Reusing Backbone.js Models on the server with Node.js and Socket.io to Build Real-time Apps [[http://andyet.net/blog/2011/feb/15/re-using-backbonejs-models-on-the-server-with-node/]]
+* How to Share Backbone.js models with Node.js [[http://amir.unoc.net/how-to-share-backbonejs-models-with-nodejs]]
+* Introducing the Backbone Store [[http://www.elfsternberg.com/2010/12/08/backbonejs-introducing-backbone-store/]]
+* Backbone.js demo app with Sinatra backend [[http://ryandotsmith.heroku.com/2010/10/a-backbone-js-demo-app-sinatra-backend.html]]
+* LiquidMedia - An Intro to Backbone.js - Part 1 - Models and Collections [[http://liquidmedia.ca/blog/2011/01/backbone-js-part-1/]]
+* LiquidMedia - An Intro to Backbone.js - Part 2 - Controllers and Views [[http://liquidmedia.ca/blog/2011/01/an-intro-to-backbone-js-part-2-controllers-and-views/]]
+* LiquidMedia - An Intro to Backbone.js - Part 3 - Binding a Collection to a View [[http://liquidmedia.ca/blog/2011/02/backbone-js-part-3/]]
+* Backbone-CouchDB - Give your CouchApp some Backbone [[http://janmonschke.posterous.com/backbone-couchdb-give-your-couchapp-some-back]]
+* One of These Days Blog - Backbone.js [[http://www.oneofthesedaysblog.com/backbone-js/]]
+* Backbone.js and Django [[http://joshbohde.com/2010/11/25/backbonejs-and-django/]]
+* The Meta Cloud - Backbone.js Tutorial [[http://www.plexical.com/blog/2010/11/18/backbone-js-tutorial/]]
+* Moved to Backbone.js and JQuery Templates [[http://www.akshay.cc/2010/10/moved-to-backbonejs-and-jquery.html]]
+* Building a Single-Page App with Backbone.js, Underscore.js and JQuery [[http://andyet.net/blog/2010/oct/29/building-a-single-page-app-with-backbonejs-undersc/]]
+* eCloudEdit - Erlang, WebMachine and Backbone.js [[http://blog.erlware.org/2011/02/08/ecloudedit-erlang-webmachine-and-backbone-js/]] [[http://blog.erlware.org/2011/02/12/ecloudedit-part-2-couchdb/]]
+* Thomas Davis - Restful Ajax Web App Basics [[http://thomasdavis.github.com/tutorial/making-a-restful-ajax-app.html]]
