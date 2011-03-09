@@ -1,3 +1,5 @@
+The following is a list of companies and projects using Backbone.js. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
+
 ## DocumentCloud
 
 _Link:_ [[http://www.documentcloud.org/public/]] 
