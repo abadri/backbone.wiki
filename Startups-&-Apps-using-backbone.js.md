@@ -106,3 +106,22 @@ _Author:_
 _Other Technologies Used:_
 
 * Data.js
+
+## Midgard2 User Interface
+
+_Link:_ [[http://bergie.iki.fi/blog/introducing_the_midgard_create_user_interface/]]
+
+## HeroScale
+_Link:_ [[https://www.heroscale.com/]]
+
+## HelpShelf
+_Link:_ [[http://HelpShelf.com/]]
+
+## Diaspora X^2
+_Link:_ [[http://diaspora-x.com/]]
+
+## Menagerie Whiteboard
+_Link:_ [[http://menagerievet.com/]]
+
+## Archivematica
+_Link:_ [[http://archivematica.org/]]
