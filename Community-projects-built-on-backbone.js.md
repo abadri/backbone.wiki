@@ -1,19 +1,25 @@
-## Ligament
-Relational associations for Backbone
+## Backbone.localStorage
+* LocalStorage adapter that overrides Backbone.Sync
+* [[https://github.com/jeromegn/Backbone.localStorage]]
 
-[[https://github.com/dbrady/ligament.js]]
+## Ligament
+* Relational associations for Backbone
+* Github: [[https://github.com/dbrady/ligament.js]]
 
 ## Vienna IKS Editables
-[[http://wiki.iks-project.eu/index.php/VIE]]
+* [[http://wiki.iks-project.eu/index.php/VIE]]
 
 ## Capt by Ben Nolan
-[[http://bennolan.com/2010/12/13/capt-a-tool-for-backbone.html]]
+* [[http://bennolan.com/2010/12/13/capt-a-tool-for-backbone.html]]
 
 ## Small Backbone ORM 
-[[https://github.com/juggy/backbone-orm]]
+* [[https://github.com/juggy/backbone-orm]]
 
 #Brunch with Coffee
-[[http://brunchwithcoffee.com]]
+* [[http://brunchwithcoffee.com]]
 
 #Cinco
-37Signals framework based on Backbone.js. Should be open-sourced by April/May
+* 37Signals framework based on Backbone.js. Should be open-sourced by April/May
+
+# Backbone (adapted for MooTools)
+* [[https://github.com/jeromegn/backbone-mootools]]
