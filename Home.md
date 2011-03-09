@@ -11,7 +11,6 @@
 * [[Tutorials, blog posts and example sites]]
 * [[Startups and applications that use Backbone.js]]
 * [[Community-Projects]]
-* Backbone.js Google Group [[http://groups.google.com/group/backbonejs]]
 
 ## Related Projects
 * Underscore.js - Backbone.js' only hard dependency - [[http://documentcloud.github.com/underscore/]] 
