@@ -1,21 +1,31 @@
 ## DocumentCloud
-### Link: 
-
-### Description: 
-The DocumentCloud workspace is built on Backbone.js, with Documents, Projects, Notes, and Accounts all as Backbone models and collections.
+_Link:_ [[http://www.documentcloud.org/public/]] 
+_Company:_ 37Signals [[http://37signals.com/]]
+_Description:_ The DocumentCloud workspace is built on Backbone.js, with Documents, Projects, Notes, and Accounts all as Backbone models and collections.
 
 ### Authors:
-**Jeremy Ashkenas** Github: [[https://github.com/jashkenas]]; Twitter: [[http://twitter.com/jashkenas]]; Homepage: [[http://ashkenas.com/]]
+**Jeremy Ashkenas** 
+* Github: [[https://github.com/jashkenas]]; 
+* Twitter: [[http://twitter.com/jashkenas]]; 
+* Homepage: [[http://ashkenas.com/]]
 
 ### Other Technologies Used:
 
 
 ## Basecamp Mobile by 37Signals
-37Signals used Backbone.js to create Basecamp Mobile, the mobile version of their popular project management software. You can access all your Basecamp projects, post new messages, and comment on milestones (all represented internally as Backbone.js models).
+_Link:_ 
+_Company:_ 37Signals [[http://37signals.com/]]
+_Description:_ 37Signals used Backbone.js to create Basecamp Mobile, the mobile version of their popular project management software. You can access all your Basecamp projects, post new messages, and comment on milestones (all represented internally as Backbone.js models).
 
 ### Authors:
-**Sam Stephenson** Github: [[https://github.com/sstephenson]]; Twitter: [[http://twitter.com/sstephenson]] ; Homepage: [[http://sstephenson.us/]]
-**Ryan Singer** Github: [[https://github.com/rjs]]; Twitter: [[http://twitter.com/rjs]] ; Homepage: [[http://feltpresence.com/]]
+**Sam Stephenson** 
+* Github: [[https://github.com/sstephenson]]; 
+* Twitter: [[http://twitter.com/sstephenson]]; 
+* Homepage: [[http://sstephenson.us/]]
+**Ryan Singer** 
+* Github: [[https://github.com/rjs]]; 
+* Twitter: [[http://twitter.com/rjs]]; 
+* Homepage: [[http://feltpresence.com/]]
 
 
 ## TileMill by MapBox
@@ -32,7 +42,13 @@ Elliott Kember and Hector Simpson built Insta-great! - a fun way to explore popu
 
 ### Authors:
 **Elliott Kember**
+* Github: [[https://github.com/elliottkember/]];
+* Twitter: [[http://twitter.com/elliottkember]];
+* Homepage: [[http://elliottkember.com/]];
 **Hector Simpson**
+* Dribbble: [[http://dribbble.com/dizzyup]];
+* Twitter: [[http://twitter.com/dizzyup]];
+* Homepage: [[http://dizzyup.co.uk/]];
 
 ### Other Technologies Used:
  
@@ -41,6 +57,9 @@ James Yu used Backbone.js to create QuietWrite, an app that gives writers a clea
 
 ### Authors:
 **James Yu**
+* Github: [[https://github.com/jamesyu]];
+* Twitter: [[http://twitter.com/jamesjyu]];
+* Homepage: [[http://www.jamesyu.org/]];
 
 ### Other Technologies Used:
 
@@ -49,7 +68,13 @@ Cristi Balan and Irina Dumitrascu created Tzigla, a collaborative drawing applic
 
 ### Authors:
 **Cristi Balan**
+* Github: [[https://github.com/evilchelu]];
+* Twitter: [[http://twitter.com/evilchelu]];
+* Homepage [[http://evil.che.lu/]];
 **Irina Dumitrascu**
+* Github: [[https://github.com/dira]];
+* Twitter: [[http://twitter.com/dira_geek_girl]];
+* Homepage [[http://dira.ro/]];
 
 ### Other Technologies Used:
 
@@ -58,5 +83,8 @@ Michael Aufreiter is building an open source document authoring and publishing e
 
 ### Authors:
 **Michael Aufreiter**
+* Github [[https://github.com/michael]];
+* Twitter: [[http://twitter.com/_mql]];
+* Homepage: [[http://quasipartikel.at/]] [[http://michaelaufreiter.tumblr.com/]];
 
 ### Other Technologies Used:
