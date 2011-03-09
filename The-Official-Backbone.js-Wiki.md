@@ -1,15 +1,17 @@
-# Primary Resources
+# The Official Backbone.js Wiki
+
+##  Primary Resources
 * Offical Backbone.js homepage - [[http://documentcloud.github.com/backbone/]]
 * Backbone.js annotated source code - [[http://documentcloud.github.com/backbone/docs/backbone.html]]
 * [[Frequently Asked Questions]]
 * [[Changelog]]
 * [[Roadmap]]
 
-# Secondary Resources
+## Secondary Resources
 * [[Tutorials, blog posts and example sites]]
 * [[Startups and applications that use Backbone.js]]
 
-# Related Projects
+## Related Projects
 * Underscore.js - Backbone.js' only hard dependency - [[http://documentcloud.github.com/underscore/]] 
 * CoffeeScript - Many Backbone.js developers prefer to write their javascript in CoffeeScript
 * jQuery - Recommended for DOM Manipulation [[http://jquery.com/]]
