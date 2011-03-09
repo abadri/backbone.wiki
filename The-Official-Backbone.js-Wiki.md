@@ -10,7 +10,7 @@
 ## Secondary Resources
 * [[Tutorials, blog posts and example sites]]
 * [[Startups and applications that use Backbone.js]]
-* Open-source projects and plugins related to Backbone.js
+* [[Community-projects built on Backbone.js]]
 
 ## Related Projects
 * Underscore.js - Backbone.js' only hard dependency - [[http://documentcloud.github.com/underscore/]] 
