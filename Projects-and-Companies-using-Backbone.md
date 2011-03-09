@@ -1,133 +1,89 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
 ## DocumentCloud
-
-_Link:_ [[http://www.documentcloud.org/public/]] 
-
-_Company:_ [[http://www.documentcloud.org/]]
-
-_Description:_ The DocumentCloud workspace is built on Backbone.js, with Documents, Projects, Notes, and Accounts all as Backbone models and collections.
-
-_Authors:_
-**Jeremy Ashkenas** [[https://github.com/jashkenas]] [[http://twitter.com/jashkenas]] [[http://ashkenas.com/]]
-
-_Other Technologies Used:_
-
-* CoffeeScript
-* Node.js
-* Ruby on Rails
-* Solr
-* GraphicsMagick
+* _Link:_ [[http://www.documentcloud.org/public/]] 
+* _Company:_ [[http://www.documentcloud.org/]]
+* _Description:_ The DocumentCloud workspace is built on Backbone.js, with Documents, Projects, Notes, and Accounts all as Backbone models and collections.
+* _Authors:_
+   * **Jeremy Ashkenas** [[https://github.com/jashkenas]] [[http://twitter.com/jashkenas]] [[http://ashkenas.com/]]
+* _Other Technologies Used:_
+   * CoffeeScript
+   * Node.js
+   * Ruby on Rails
+   * Solr
+   * GraphicsMagick
 
 ## Basecamp Mobile by 37Signals
-
-_Link:_ [[http://basecamphq.com/mobile]]
-
-_Company:_ 37Signals [[http://37signals.com/]]
-
-_Description:_ 37Signals used Backbone.js to create Basecamp Mobile, the mobile version of their popular project management software. You can access all your Basecamp projects, post new messages, and comment on milestones (all represented internally as Backbone.js models).
-
-_Authors:_
-
-**Sam Stephenson** [[https://github.com/sstephenson]] [[http://twitter.com/sstephenson]] [[http://sstephenson.us/]]
-
-**Ryan Singer** [[https://github.com/rjs]] [[http://twitter.com/rjs]] [[http://feltpresence.com/]]
-
-_Other Technologies Used:_
-
-* Eco
-* Cinco
+* _Link:_ [[http://basecamphq.com/mobile]]
+* _Company:_ 37Signals [[http://37signals.com/]]
+* _Description:_ 37Signals used Backbone.js to create Basecamp Mobile, the mobile version of their popular project management software. You can access all your Basecamp projects, post new messages, and comment on milestones (all represented internally as Backbone.js models).
+* _Authors:_
+   * **Sam Stephenson** [[https://github.com/sstephenson]] [[http://twitter.com/sstephenson]] [[http://sstephenson.us/]]
+   * **Ryan Singer** [[https://github.com/rjs]] [[http://twitter.com/rjs]] [[http://feltpresence.com/]]
+* _Other Technologies Used:_
+   * Eco
+   * Cinco
 
 ## TileMill by MapBox
-
-_Link:_ [[http://mapbox.github.com/tilemill/]]
-
-_Company:_ [[http://mapbox.com/]]
-
-_Description:_ DocumentCloud's fellow Knight Foundation News Challenge winners, MapBox, created an open-source map design studio with Backbone.js: TileMill. TileMill lets you manage map layers based on shapefiles and rasters, and edit their appearance directly in the browser with the Carto styling language.
-
-_Other Technologies Used:_
-
-* Carto Styling Language
+* _Link:_ [[http://mapbox.github.com/tilemill/]]
+* _Company:_ [[http://mapbox.com/]]
+* _Description:_ DocumentCloud's fellow Knight Foundation News Challenge winners, MapBox, created an open-source map design studio with Backbone.js: TileMill. TileMill lets you manage map layers based on shapefiles and rasters, and edit their appearance directly in the browser with the Carto styling language.
+* _Other Technologies Used:_
+   * Carto Styling Language
  
 ## Insta-great!
-
-_Link:_ [[http://instagre.at/]]
-
-_Description:_ Elliott Kember and Hector Simpson built Insta-great! - a fun way to explore popular photos and interact with Instagram on the web. Elliott says, "Backbone.js and Coffeescript were insanely useful for writing clean, consistent UI code and keeping everything modular and readable, even through several code refactors. I'm in love."
-
-_Authors:_
-
-**Elliott Kember** [[https://github.com/elliottkember/]] [[http://twitter.com/elliottkember]] [[http://elliottkember.com/]];
-
-**Hector Simpson** [[http://dribbble.com/dizzyup]] [[http://twitter.com/dizzyup]] [[http://dizzyup.co.uk/]];
-
-_Other Technologies Used:_
-
-* CoffeeScript
+* _Link:_ [[http://instagre.at/]]
+* _Description:_ Elliott Kember and Hector Simpson built Insta-great! - a fun way to explore popular photos and interact with Instagram on the web. Elliott says, "Backbone.js and Coffeescript were insanely useful for writing clean, consistent UI code and keeping everything modular and readable, even through several code refactors. I'm in love."
+* _Authors:_
+   * **Elliott Kember** [[https://github.com/elliottkember/]] [[http://twitter.com/elliottkember]] [[http://elliottkember.com/]];
+   * **Hector Simpson** [[http://dribbble.com/dizzyup]] [[http://twitter.com/dizzyup]] [[http://dizzyup.co.uk/]];
+* _Other Technologies Used:_
+   * CoffeeScript
 
 ## QuietWrite
-
-_Link:_ [[http://www.quietwrite.com/]]
-
-_Description:_ James Yu used Backbone.js to create QuietWrite, an app that gives writers a clean and quiet interface to concentrate on the text itself. The editor relies on Backbone to persist document data to the server. He followed up with a Backbone.js + Rails tutorial that describes how to implement CloudEdit, a simple document editing app.
-
-_Author:_
-
-**James Yu** [[https://github.com/jamesyu]] [[http://twitter.com/jamesjyu]] [http://www.jamesyu.org/]];
+* _Link:_ [[http://www.quietwrite.com/]]
+* _Description:_ James Yu used Backbone.js to create QuietWrite, an app that gives writers a clean and quiet interface to concentrate on the text itself. The editor relies on Backbone to persist document data to the server. He followed up with a Backbone.js + Rails tutorial that describes how to implement CloudEdit, a simple document editing app.
+* _Author:_
+   * **James Yu** [[https://github.com/jamesyu]] [[http://twitter.com/jamesjyu]] [http://www.jamesyu.org/]];
 
 ## Tzigla
-
-_Link:_ [[http://tzigla.com/]]
-
-Cristi Balan and Irina Dumitrascu created Tzigla, a collaborative drawing application where artists make tiles that connect to each other to create surreal drawings. Backbone models help organize the code, controllers provide bookmarkable deep links, and the views are rendered with haml.js and Zepto. Tzigla is written in Ruby (Rails) on the backend, and CoffeeScript on the frontend, with Jammit prepackaging the static assets.
-
-_Authors:_
-
-**Cristi Balan** [[https://github.com/evilchelu]] [http://twitter.com/evilchelu]] [[http://evil.che.lu/]];
-
-**Irina Dumitrascu** [[https://github.com/dira]] [[http://twitter.com/dira_geek_girl] [[http://dira.ro/]];
-
-_Other Technologies Used:_
-
-* Ruby on Rails
-* CoffeeScript
-* haml.js
-* Zepto
-* Jammit
+* _Link:_ [[http://tzigla.com/]]
+* _Description:_ Cristi Balan and Irina Dumitrascu created Tzigla, a collaborative drawing application where artists make tiles that connect to each other to create surreal drawings. Backbone models help organize the code, controllers provide bookmarkable deep links, and the views are rendered with haml.js and Zepto. Tzigla is written in Ruby (Rails) on the backend, and CoffeeScript on the frontend, with Jammit prepackaging the static assets.
+* _Authors:_
+   * **Cristi Balan** [[https://github.com/evilchelu]] [http://twitter.com/evilchelu]] [[http://evil.che.lu/]];
+   * **Irina Dumitrascu** [[https://github.com/dira]] [[http://twitter.com/dira_geek_girl] [[http://dira.ro/]];
+* _Other Technologies Used:_
+   * Ruby on Rails
+   * CoffeeScript
+   * haml.js
+   * Zepto
+   * Jammit
 
 ## Substance.io
-
-_Link:_ [[http://substance.io/]]
-
-_Description:_ Michael Aufreiter is building an open source document authoring and publishing engine: Substance. Substance makes use of Backbone.View and Backbone.Controller, while Backbone plays well together with Data.js, which is used for data persistence.
-
-_Author:_
-
-**Michael Aufreiter** [[https://github.com/michael]] [[http://twitter.com/_mql]] [[http://quasipartikel.at/]] [[http://michaelaufreiter.tumblr.com/]];
-
-_Other Technologies Used:_
-
-* Data.js
+* _Link:_ [[http://substance.io/]]
+* _Description:_ Michael Aufreiter is building an open source document authoring and publishing engine: Substance. Substance makes use of Backbone.View and Backbone.Controller, while Backbone plays well together with Data.js, which is used for data persistence.
+* _Author:_
+   * **Michael Aufreiter** [[https://github.com/michael]] [[http://twitter.com/_mql]] [[http://quasipartikel.at/]] [[http://michaelaufreiter.tumblr.com/]];
+* _Other Technologies Used:_
+   * Data.js
 
 ## Midgard2 User Interface
-
-_Link:_ [[http://bergie.iki.fi/blog/introducing_the_midgard_create_user_interface/]]
+* _Link:_ [[http://bergie.iki.fi/blog/introducing_the_midgard_create_user_interface/]]
 
 ## HeroScale
-_Link:_ [[https://www.heroscale.com/]]
+* _Link:_ [[https://www.heroscale.com/]]
 
 ## HelpShelf
-_Link:_ [[http://HelpShelf.com/]]
+* _Link:_ [[http://HelpShelf.com/]]
 
 ## Diaspora X^2
-_Link:_ [[http://diaspora-x.com/]]
+* _Link:_ [[http://diaspora-x.com/]]
 
 ## Menagerie Whiteboard
-_Link:_ [[http://menagerievet.com/]]
+* _Link:_ [[http://menagerievet.com/]]
 
 ## Archivematica
-_Link:_ [[http://archivematica.org/]]
+* _Link:_ [[http://archivematica.org/]]
 
 ## Torrent Notify
 * _Link:_ [[http://torrent-notify.me/]]
