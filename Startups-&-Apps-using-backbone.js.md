@@ -9,7 +9,8 @@ _Description:_ The DocumentCloud workspace is built on Backbone.js, with Documen
 _Authors:_
 **Jeremy Ashkenas** [[https://github.com/jashkenas]] [[http://twitter.com/jashkenas]] [[http://ashkenas.com/]]
 
-### Other Technologies Used:
+_Other Technologies Used:_
+
 * CoffeeScript
 * Node.js
 * Ruby on Rails
