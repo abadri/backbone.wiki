@@ -19,3 +19,4 @@
 * jQuery - Recommended for DOM Manipulation [[http://jquery.com/]]
 * Zepto - Recommended for DOM Manipulation for mobile sites/apps [[http://zeptojs.com/]]
 * JSON - [[https://github.com/douglascrockford/JSON-js]]
+* brunch - a framework for backbone apps in coffeescript [[http://brunchwithcoffee.com]]
