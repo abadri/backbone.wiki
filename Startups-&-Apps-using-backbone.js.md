@@ -23,7 +23,7 @@ _Description:_ 37Signals used Backbone.js to create Basecamp Mobile, the mobile 
 
 ### Authors:
 
-**Sam Stephenson** [[https://github.com/sstephenson]] [[http://twitter.com/sstephenson]] [http://sstephenson.us/]]
+**Sam Stephenson** [[https://github.com/sstephenson]] [[http://twitter.com/sstephenson]] [[http://sstephenson.us/]]
 
 **Ryan Singer** [[https://github.com/rjs]] [[http://twitter.com/rjs]] [[http://feltpresence.com/]]
 
