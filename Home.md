@@ -9,7 +9,7 @@
 
 ## Secondary Resources
 * [[Tutorials, blog posts and example sites]]
-* [[Startups and applications that use Backbone.js]]
+* [[Projects and Companies using Backbone]]
 * [[Community-Projects]]
 
 ## Related Projects
