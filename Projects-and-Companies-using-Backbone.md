@@ -126,3 +126,15 @@ _Link:_ [[http://menagerievet.com/]]
 
 ## Archivematica
 _Link:_ [[http://archivematica.org/]]
+
+## Torrent Notify
+* _Link:_ [[http://torrent-notify.me/]]
+* _Description:_ Service for receiving notifications about new torrent downloads.
+
+## PhotoSpot
+* _Link:_ [[http://photospot.smart-people-games.com/]]
+* _Description:_ "Find 10 differences game". Backbone was added on the later stage of the project.
+
+## Blossom.io
+* _Link:_ [[http://www.blossom.io]]
+* _Description:_ Painless issue tracking 
