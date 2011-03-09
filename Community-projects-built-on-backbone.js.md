@@ -1,5 +1,3 @@
-OpenSource/Github Projects
-
 ## Ligament
 Relational associations for Backbone
 [[https://github.com/dbrady/ligament.js]]
