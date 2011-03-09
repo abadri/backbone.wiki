@@ -15,11 +15,11 @@
 ## Small Backbone ORM 
 * [[https://github.com/juggy/backbone-orm]]
 
-#Brunch with Coffee
+## Brunch with Coffee
 * [[http://brunchwithcoffee.com]]
 
-#Cinco
+## Cinco
 * 37Signals framework based on Backbone.js. Should be open-sourced by April/May
 
-# Backbone (adapted for MooTools)
+## Backbone (adapted for MooTools)
 * [[https://github.com/jeromegn/backbone-mootools]]
