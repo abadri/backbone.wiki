@@ -7,7 +7,8 @@
 * Github: [[https://github.com/dbrady/ligament.js]]
 
 ## Vienna IKS Editables
-* [[http://wiki.iks-project.eu/index.php/VIE]]
+* Homepage: [[http://wiki.iks-project.eu/index.php/VIE]]
+* Annotated Source: [[http://bergie.github.com/VIE/]]
 
 ## Capt by Ben Nolan
 * [[http://bennolan.com/2010/12/13/capt-a-tool-for-backbone.html]]
