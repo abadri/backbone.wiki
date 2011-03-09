@@ -8,12 +8,7 @@ _Description:_ The DocumentCloud workspace is built on Backbone.js, with Documen
 
 ### Authors:
 
-**Jeremy Ashkenas** 
-* Github: [[https://github.com/jashkenas]]; 
-
-* Twitter: [[http://twitter.com/jashkenas]]; 
-
-* Homepage: [[http://ashkenas.com/]]
+**Jeremy Ashkenas** [https://github.com/jashkenas]] [[http://twitter.com/jashkenas]] [[http://ashkenas.com/]]
 
 ### Other Technologies Used:
 
@@ -28,19 +23,9 @@ _Description:_ 37Signals used Backbone.js to create Basecamp Mobile, the mobile 
 
 ### Authors:
 
-**Sam Stephenson** 
-* Github: [[https://github.com/sstephenson]]; 
+**Sam Stephenson** [[https://github.com/sstephenson]] [[http://twitter.com/sstephenson]] [http://sstephenson.us/]]
 
-* Twitter: [[http://twitter.com/sstephenson]]; 
-
-* Homepage: [[http://sstephenson.us/]]
-
-**Ryan Singer** 
-* Github: [[https://github.com/rjs]]; 
-
-* Twitter: [[http://twitter.com/rjs]]; 
-
-* Homepage: [[http://feltpresence.com/]]
+**Ryan Singer** [[https://github.com/rjs]] [[http://twitter.com/rjs]] [[http://feltpresence.com/]]
 
 
 ## TileMill by MapBox
@@ -52,6 +37,7 @@ _Company:_ [[http://mapbox.com/]]
 _Description:_ DocumentCloud's fellow Knight Foundation News Challenge winners, MapBox, created an open-source map design studio with Backbone.js: TileMill. TileMill lets you manage map layers based on shapefiles and rasters, and edit their appearance directly in the browser with the Carto styling language.
 
 ### Other Technologies Used:
+* Carto Styling Language
  
 ## Insta-great!
 
@@ -61,22 +47,13 @@ _Description:_ Elliott Kember and Hector Simpson built Insta-great! - a fun way 
 
 ### Authors:
 
-**Elliott Kember**
-* Github: [[https://github.com/elliottkember/]];
+**Elliott Kember** [[https://github.com/elliottkember/]] [[http://twitter.com/elliottkember]] [[http://elliottkember.com/]];
 
-* Twitter: [[http://twitter.com/elliottkember]];
-
-* Homepage: [[http://elliottkember.com/]];
-
-**Hector Simpson**
-* Dribbble: [[http://dribbble.com/dizzyup]];
-
-* Twitter: [[http://twitter.com/dizzyup]];
-
-* Homepage: [[http://dizzyup.co.uk/]];
+**Hector Simpson** [[http://dribbble.com/dizzyup]] [[http://twitter.com/dizzyup]] [[http://dizzyup.co.uk/]];
 
 ### Other Technologies Used:
- 
+* CoffeeScript
+
 ## QuietWrite
 
 _Link:_ [[http://www.quietwrite.com/]]
@@ -85,14 +62,7 @@ _Description:_ James Yu used Backbone.js to create QuietWrite, an app that gives
 
 ### Authors:
 
-**James Yu**
-* Github: [[https://github.com/jamesyu]];
-
-* Twitter: [[http://twitter.com/jamesjyu]];
-
-* Homepage: [[http://www.jamesyu.org/]];
-
-### Other Technologies Used:
+**James Yu** [[https://github.com/jamesyu]] [[http://twitter.com/jamesjyu]] [http://www.jamesyu.org/]];
 
 ## Tzigla
 
@@ -102,22 +72,16 @@ Cristi Balan and Irina Dumitrascu created Tzigla, a collaborative drawing applic
 
 ### Authors:
 
-**Cristi Balan**
-* Github: [[https://github.com/evilchelu]];
+**Cristi Balan** [[https://github.com/evilchelu]] [http://twitter.com/evilchelu]] [[http://evil.che.lu/]];
 
-* Twitter: [[http://twitter.com/evilchelu]];
-
-* Homepage [[http://evil.che.lu/]];
-
-**Irina Dumitrascu**
-
-* Github: [[https://github.com/dira]];
-
-* Twitter: [[http://twitter.com/dira_geek_girl]];
-
-* Homepage [[http://dira.ro/]];
+**Irina Dumitrascu** [[https://github.com/dira]] [[http://twitter.com/dira_geek_girl] [[http://dira.ro/]];
 
 ### Other Technologies Used:
+* Ruby on Rails
+* CoffeeScript
+* haml.js
+* Zepto
+* Jammit
 
 ## Substance.io
 
@@ -127,11 +91,7 @@ _Description:_ Michael Aufreiter is building an open source document authoring a
 
 ### Authors:
 
-**Michael Aufreiter**
-* Github [[https://github.com/michael]];
-
-* Twitter: [[http://twitter.com/_mql]];
-
-* Homepage: [[http://quasipartikel.at/]] [[http://michaelaufreiter.tumblr.com/]];
+**Michael Aufreiter** [[https://github.com/michael]] [[http://twitter.com/_mql]] [[http://quasipartikel.at/]] [[http://michaelaufreiter.tumblr.com/]];
 
 ### Other Technologies Used:
+* Data.js
