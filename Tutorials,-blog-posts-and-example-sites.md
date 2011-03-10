@@ -16,6 +16,11 @@
 * _Working Demo:_ [[http://bennolan.com/science/backbone-mobile/]]
 * _Source on Github:_ [[https://github.com/bnolan/backbone-mobile]]
 
+### nodechat.js – Using node.js, backbone.js, socket.io, and redis to make a real time chat app
+* [[http://fzysqr.com/2011/02/28/nodechat-js-using-node-js-backbone-js-socket-io-and-redis-to-make-a-real-time-chat-app/]]
+* _Working Demo:_ [[http://fzysqr.no.de:8000/]]
+* _Source on Github:_ [[https://github.com/jslatts/nodechat]]
+
 ### Backbone, Express, Mongoose and SocketIO
 * _Source on Github:_ [[https://github.com/datapimp/backbone-express-mongoose-socketio]]
 
