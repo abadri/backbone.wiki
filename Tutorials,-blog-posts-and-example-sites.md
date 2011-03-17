@@ -1,32 +1,39 @@
 ## Example Sites with Tutorials
 
 ### Todo App
-* _Tutorial:_ [[http://jgn.heroku.com/2010/10/25/creating-localtodoscom----a-short-story/]] 
-* _Working Demo:_ [[http://localtodos.com/]]
-* _Source on Github:_ [[https://github.com/jeromegn/localtodos]]
-* _Annotated Source:_ [[http://documentcloud.github.com/backbone/docs/todos.html]]
+* Tutorial: [[http://jgn.heroku.com/2010/10/25/creating-localtodoscom----a-short-story/]] 
+* Demo: [[http://localtodos.com/]]
+* Source: [[https://github.com/jeromegn/localtodos]]
+* Source (annotated): [[http://documentcloud.github.com/backbone/docs/todos.html]]
 
 ### CloudEdit by James Yu
-* _Tutorial:_ Part 1: [[http://www.jamesyu.org/2011/01/27/cloudedit-a-backbone-js-tutorial-by-example/]]; Part 2: [[http://www.jamesyu.org/2011/02/09/backbone.js-tutorial-with-rails-part-2/]];
-* _Working Demo:_ [[http://cloudedit.jamesyu.org/]]
-* _Source on Github:_ [[https://github.com/jamesyu/CloudEdit]]
+* Tutorial: [Part 1](http://www.jamesyu.org/2011/01/27/cloudedit-a-backbone-js-tutorial-by-example/), 
+[Part 2](http://www.jamesyu.org/2011/02/09/backbone.js-tutorial-with-rails-part-2/)
+* Demo: [[http://cloudedit.jamesyu.org/]]
+* Source: [[https://github.com/jamesyu/CloudEdit]]
 
 ### Backbone Mobile Example by Ben Nolan
-* _Tutorial:_ [[http://bennolan.com/2010/11/24/backbone-jquery-demo.html]]
-* _Working Demo:_ [[http://bennolan.com/science/backbone-mobile/]]
-* _Source on Github:_ [[https://github.com/bnolan/backbone-mobile]]
+* Tutorial: [[http://bennolan.com/2010/11/24/backbone-jquery-demo.html]]
+* Demo: [[http://bennolan.com/science/backbone-mobile/]]
+* Source: [[https://github.com/bnolan/backbone-mobile]]
+
+### Backbone Gallery by Addy Osmani
+* Tutorial: [[http://addyosmani.com/blog/building-spas-jquerys-best-friends/]]
+* Demo: [[http://addyosmani.com/resources/backbonegallery/index.php]]
+* Source: [[https://github.com/addyosmani/backbonejs-gallery]]
+
 
 ### nodechat.js – Using node.js, backbone.js, socket.io, and redis to make a real time chat app
-* _Tutorial:_ [[http://fzysqr.com/2011/02/28/nodechat-js-using-node-js-backbone-js-socket-io-and-redis-to-make-a-real-time-chat-app/]]
-* _Working Demo:_ [[http://fzysqr.no.de:8000/]]
-* _Source on Github:_ [[https://github.com/jslatts/nodechat]]
+* Tutorial: [[http://fzysqr.com/2011/02/28/nodechat-js-using-node-js-backbone-js-socket-io-and-redis-to-make-a-real-time-chat-app/]]
+* Demo: [[http://fzysqr.no.de:8000/]]
+* Source: [[https://github.com/jslatts/nodechat]]
 
 ### Backbone, Express, Mongoose and SocketIO
-* _Source on Github:_ [[https://github.com/datapimp/backbone-express-mongoose-socketio]]
+* Source: [[https://github.com/datapimp/backbone-express-mongoose-socketio]]
 
 ### Brunch Colors
-* _Working Demo:_ [[http://brunch-colors.com/]]
-* _Source on Github:_ [[https://github.com/brunch/brunch-examples/tree/master/brunch_colors_game]]
+* Demo: [[http://brunch-colors.com/]]
+* Source: [[https://github.com/brunch/brunch-examples/tree/master/brunch_colors_game]]
 
 ## Tutorials and Blog Posts
 * Backbone and jquery mobile – [bennolan.com](http://bennolan.com/2010/11/23/backbone-and-jquery-mobile.html)
