@@ -97,3 +97,8 @@ The following is a list of companies and projects using Backbone.js in productio
 ## Blossom.io
 * _Link:_ [[http://www.blossom.io]]
 * _Description:_ Painless issue tracking 
+
+## DropCut
+* _Link:_ [[https://chrome.google.com/webstore/detail/aeplokhjpojndlfckepngpmodgbkgjpf]]
+* _Description:_ Web App for offline resizing of the multiple pictures directly in browser
+
