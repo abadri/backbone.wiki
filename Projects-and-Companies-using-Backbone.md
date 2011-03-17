@@ -89,10 +89,20 @@ The following is a list of companies and projects using Backbone.js in productio
 ## Torrent Notify
 * _Link:_ [[http://torrent-notify.me/]]
 * _Description:_ Service for receiving notifications about new torrent downloads.
+* _Authors:_
+   * **Anton Podviaznikov** [[https://github.com/podviaznikov]] [[http://twitter.com/podviaznikov]]
+   * **Maryna Aleksandrova** [[http://twitter.com/m_aleksandrova]]
+* _Other Technologies Used:_
+   * Node.js
 
 ## PhotoSpot
 * _Link:_ [[http://photospot.smart-people-games.com/]]
 * _Description:_ "Find 10 differences game". Backbone was added on the later stage of the project.
+* _Authors:_
+   * **Anton Podviaznikov** [[https://github.com/podviaznikov]] [[http://twitter.com/podviaznikov]]
+   * **Maryna Aleksandrova** [[http://twitter.com/m_aleksandrova]]
+* _Other Technologies Used:_
+   * Node.js
 
 ## Blossom.io
 * _Link:_ [[http://www.blossom.io]]
