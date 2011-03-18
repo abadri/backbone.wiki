@@ -53,4 +53,5 @@
 * Moved to Backbone.js and JQuery Templates – [akshay.cc](http://www.akshay.cc/2010/10/moved-to-backbonejs-and-jquery.html)
 * Building a Single-Page App with Backbone.js, Underscore.js and JQuery – [andyet.net](http://andyet.net/blog/2010/oct/29/building-a-single-page-app-with-backbonejs-undersc/)
 * eCloudEdit - Erlang, WebMachine and Backbone.js – [part 1](http://blog.erlware.org/2011/02/08/ecloudedit-erlang-webmachine-and-backbone-js/), [part 2](http://blog.erlware.org/2011/02/12/ecloudedit-part-2-couchdb/)
-* Thomas Davis - Restful Ajax Web App Basics – [thomasdavis.github.com](http://thomasdavis.github.com/tutorial/making-a-restful-ajax-app.html)
+* Restful Ajax Web App Basics – [thomasdavis.github.com](http://thomasdavis.github.com/tutorial/making-a-restful-ajax-app.html)
+* Backbone.js Tutorial – by noob for noobs - [thomasdavis.github.com](http://thomasdavis.github.com/2011/02/01/backbone-introduction.html)
