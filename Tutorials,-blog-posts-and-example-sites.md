@@ -55,4 +55,4 @@
 * eCloudEdit - Erlang, WebMachine and Backbone.js – [part 1](http://blog.erlware.org/2011/02/08/ecloudedit-erlang-webmachine-and-backbone-js/), [part 2](http://blog.erlware.org/2011/02/12/ecloudedit-part-2-couchdb/)
 * Restful Ajax Web App Basics – [thomasdavis.github.com](http://thomasdavis.github.com/tutorial/making-a-restful-ajax-app.html)
 * Backbone.js Tutorial – by noob for noobs - [thomasdavis.github.com](http://thomasdavis.github.com/2011/02/01/backbone-introduction.html)
-* Simple Javascript Iheritance with Backbone.js - [blog.usefunnel.com](http://blog.usefunnel.com/2011/03/js-inheritance-with-backbone/)
+* Simple Javascript Inheritance with Backbone.js - [blog.usefunnel.com](http://blog.usefunnel.com/2011/03/js-inheritance-with-backbone/)
