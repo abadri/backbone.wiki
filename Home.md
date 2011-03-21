@@ -6,7 +6,6 @@
 * Google Group - [[https://groups.google.com/forum/?pli=1#!forum/backbonejs]]
 * [[Frequently Asked Questions]]
 * [[Changelog]]
-* [[Roadmap]]
 
 ## Secondary Resources
 * [[Tutorials, blog posts and example sites]]
