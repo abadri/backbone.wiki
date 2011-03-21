@@ -3,7 +3,6 @@
 ##  Primary Resources
 * Homepage - [[http://documentcloud.github.com/backbone/]]
 * Annotated source code - [[http://documentcloud.github.com/backbone/docs/backbone.html]]
-* Google Group - [[https://groups.google.com/forum/?pli=1#!forum/backbonejs]]
 * [[Frequently Asked Questions]]
 * [[Changelog]]
 
