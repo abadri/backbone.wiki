@@ -3,6 +3,7 @@
 ##  Primary Resources
 * Offical Backbone.js homepage - [[http://documentcloud.github.com/backbone/]]
 * Backbone.js annotated source code - [[http://documentcloud.github.com/backbone/docs/backbone.html]]
+* Google Group - [[https://groups.google.com/forum/?pli=1#!forum/backbonejs]]
 * [[Frequently Asked Questions]]
 * [[Changelog]]
 * [[Roadmap]]
