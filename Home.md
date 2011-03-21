@@ -1,4 +1,4 @@
-# The Official Backbone.js Wiki
+# Backbone.js Wiki
 
 ##  Primary Resources
 * Offical Backbone.js homepage - [[http://documentcloud.github.com/backbone/]]
