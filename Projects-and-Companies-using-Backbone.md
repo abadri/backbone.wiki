@@ -129,3 +129,7 @@ The following is a list of companies and projects using Backbone.js in productio
    * Pusher
    * jQuery
    * mustache.js
+
+## Flow
+* _Link:_ [[http://www.getflow.com/]]
+* _Description:_ Flow is a task management app that makes working with your team a breeze.
