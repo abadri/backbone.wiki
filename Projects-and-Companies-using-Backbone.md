@@ -112,3 +112,20 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Link:_ [[https://chrome.google.com/webstore/detail/aeplokhjpojndlfckepngpmodgbkgjpf]]
 * _Description:_ Web App for offline resizing of the multiple pictures directly in browser
 
+## CloudApp
+* _Link:_ [[http://my.cl.ly]]
+* _Annotated Source:_ [[http://cloudapp.github.com/engine]]
+* _Company:_ [[http://getcloudapp.com]] [[https://twitter.com/getcloudapp]]
+* _Description:_ Share. Files. Fast.
+* _Authors:_
+   * **Larry Marburger** [[https://github.com/lmarburger]] [[http://twitter.com/lmarburger]] [[http://developmentastic.com]]
+   * **Max Schoening** [[https://github.com/mschoening]] [[http://twitter.com/mschoening]] [[http://maximilianschoening.com]]
+   * **Nick Paulson** [[https://github.com/nickpaulson]] [[http://twitter.com/nckplsn]] [[http://nickpaulson.com]]
+   * **Matthias Plappert** [[https://github.com/matthiasplappert]] [[http://twitter.com/mplappert]] [[http://matthiasplappert.com]]
+* _Other Technologies Used:_
+   * Heroku
+   * CoffeeScript
+   * Ruby on Rails
+   * Pusher
+   * jQuery
+   * mustache.js
