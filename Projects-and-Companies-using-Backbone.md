@@ -133,3 +133,8 @@ The following is a list of companies and projects using Backbone.js in productio
 ## Flow
 * _Link:_ [[http://www.getflow.com/]]
 * _Description:_ Flow is a task management app that makes working with your team a breeze.
+
+## Planbox
+* _Link:_ [[http://www.planbox.com/]]
+* _Description:_ Agile Project & Product Management for everyone, not just developers.
+* _Blog:_ [[http://www.planbox.com/blog]]
