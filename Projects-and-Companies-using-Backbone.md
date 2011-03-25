@@ -137,4 +137,4 @@ The following is a list of companies and projects using Backbone.js in productio
 ## Planbox
 * _Link:_ [[http://www.planbox.com/]]
 * _Description:_ Agile Project & Product Management for everyone, not just developers.
-* _Blog:_ [[http://www.planbox.com/blog]]
+* _Blog Post:_ [[http://www.planbox.com/blog/news/updates/planbox-new-user-interface.html]]
