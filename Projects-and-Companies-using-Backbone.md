@@ -138,3 +138,13 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Link:_ [[http://www.planbox.com/]]
 * _Description:_ Planbox is Agile Project & Product Management for everyone, not just developers. We're using Backbone to develop our next generation User Interface.
 * _Blog Post:_ [[http://www.planbox.com/blog/news/updates/planbox-new-user-interface.html]]
+
+## OnlineChecklists
+* _Link:_ [[http://onlinechecklists.com]] 
+* _Company:_ [[http://aoteastudios.com]]
+* _Description:_ OnlineChecklists.com is an easy way to store checklists on the web. Backbone.js became the foundation of the core application: managing and filling out checklists, managing users and displaying reports. With Backbone.js, the code became simpler and a lot more structured compared to simply using jQuery to manipulate the DOM, and it was easy to create a responsive UI.
+
+* _Other Technologies Used:_
+   * CoffeeScript
+   * Ruby on Rails 3
+   * Underscore.js (in particular its built-in templates)
