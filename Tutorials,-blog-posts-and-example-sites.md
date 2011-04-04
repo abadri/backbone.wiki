@@ -57,3 +57,4 @@
 * Backbone.js Tutorial – by noob for noobs - [thomasdavis.github.com](http://thomasdavis.github.com/2011/02/01/backbone-introduction.html)
 * Simple Javascript Inheritance with Backbone.js - [blog.usefunnel.com](http://blog.usefunnel.com/2011/03/js-inheritance-with-backbone/)
 * Slideshow: Backbone.js Intro [backbone-dot-js-intro.heroku.com](http://backbone-dot-js-intro.heroku.com/)
+* Autocomplete jQuery Plugin using Backbone: [www.planbox.com/blog](http://www.planbox.com/blog/news/updates/jquery-autocomplete-plugin-for-backbone-js.html)
