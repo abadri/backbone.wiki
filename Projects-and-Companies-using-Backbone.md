@@ -148,3 +148,12 @@ The following is a list of companies and projects using Backbone.js in productio
    * CoffeeScript
    * Ruby on Rails 3
    * Underscore.js (in particular its built-in templates)
+
+## m.Player
+* _Link:_ [[https://chrome.google.com/webstore/detail/lhjjnnhpfomdbcgnmkejhacbcdppljic]]
+* _Description:_ Offline music player hosted in the Chrome Web Store
+* _Authors:_
+   * **Anton Podviaznikov** [[https://github.com/podviaznikov]] [[http://twitter.com/podviaznikov]]
+   * **Maryna Aleksandrova** [[http://twitter.com/m_aleksandrova]]
+* _Other Technologies Used:_
+   * HTML5
