@@ -157,3 +157,14 @@ The following is a list of companies and projects using Backbone.js in productio
    * **Maryna Aleksandrova** [[http://twitter.com/m_aleksandrova]]
 * _Other Technologies Used:_
    * HTML5
+
+
+## Protosal
+* _Link:_ [[http://protosal.com/]] 
+* _Description:_ Perfect Proposal Generation. Fast, easy and fluid. Protosal gets out of your way so you can get things done.
+* _Authors:_
+   * **Thomas Davis** [[https://github.com/thomasdavis]] [[http://twitter.com/neutralthoughts]] [[http://thomasdavis.github.com/]]
+   * **Ryan Kirkman** [[https://github.com/ryan_kirkman]] [[https://github.com/ryankirkman]] 
+* _Other Technologies Used:_
+   * Node.js
+   * CouchDb
