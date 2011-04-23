@@ -17,3 +17,4 @@
 * Zepto - Recommended for DOM Manipulation for mobile sites/apps [[http://zeptojs.com/]]
 * JSON - [[https://github.com/douglascrockford/JSON-js]]
 * brunch - a framework for backbone apps in coffeescript [website](http://brunchwithcoffee.com) | [github project](https://github.com/brunch)
+* Bacbone Widgets - jQuery plugins that use Backbone JS - [[https://github.com/martindrapeau/Backbone-Widgets]]
