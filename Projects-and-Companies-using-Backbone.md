@@ -168,3 +168,16 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Other Technologies Used:_
    * Node.js
    * CouchDb
+
+## m.Player
+* _Link:_ [[http://www.bittorrent.com/chrysalis/]]
+* _Description:_ A desktop bittorrent client that has had the native win32 UI replaced with HTML/CSS/JS. 
+* _Authors:_
+   * **Thomas Rampelberg** [[https://github.com/pyronicide]] [[http://twitter.com/pyronicide]]
+* _Other Technologies Used:_
+   * CoffeeScript
+   * Underscore.js
+   * jQuery
+   * handlebars.js
+   * couchdb
+   * backbone.couchdb.js
