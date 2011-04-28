@@ -24,3 +24,7 @@
 
 ## Backbone (adapted for MooTools)
 * [[https://github.com/jeromegn/backbone-mootools]]
+
+## backbone.couchdb.js
+* Making it easy to use backbone with couchdb.
+* [[https://github.com/pyronicide/backbone.couchdb.js]] 
