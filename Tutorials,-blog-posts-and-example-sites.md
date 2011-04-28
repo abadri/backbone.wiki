@@ -35,6 +35,9 @@
 * Demo: [[http://brunch-colors.com/]]
 * Source: [[https://github.com/brunch/brunch-examples/tree/master/brunch_colors_game]]
 
+### Grizzly - a Google wave clone using only backbone.js and couchdb.
+* Source: [[https://github.com/pyronicide/backbone.couchdb.js/tree/master/examples/grizzly]]
+
 ## Tutorials and Blog Posts
 * Backbone and jquery mobile – [bennolan.com](http://bennolan.com/2010/11/23/backbone-and-jquery-mobile.html)
 * Testing Backbone Apps with Jasmine and Sinon – [tinnedfruit.com](http://tinnedfruit.com/2011/03/03/testing-backbone-apps-with-jasmine-sinon.html)
