@@ -169,7 +169,7 @@ The following is a list of companies and projects using Backbone.js in productio
    * Node.js
    * CouchDb
 
-## m.Player
+## BitTorrent
 * _Link:_ [[http://www.bittorrent.com/chrysalis/]]
 * _Description:_ A desktop bittorrent client that has had the native win32 UI replaced with HTML/CSS/JS. 
 * _Authors:_
