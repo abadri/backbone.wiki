@@ -3,3 +3,4 @@
 * [blossom.io](http://www.blossom.io) - painless issue tracking 
 * [Brunch Colors](http://brunch-colors.com/) - A simple, addictive color-matching game that is hosted as a Couchapp
 * [Shortmail](http://shortmail.com) - Length limited email
+* [BitTorrent](http://bittorrent.com) - Desktop torrent download client
