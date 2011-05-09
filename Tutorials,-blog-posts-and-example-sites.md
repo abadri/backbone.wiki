@@ -63,3 +63,4 @@
 * Autocomplete jQuery Plugin using Backbone: [www.planbox.com/blog](http://www.planbox.com/blog/news/updates/jquery-autocomplete-plugin-for-backbone-js.html)
 * Backbone.js + jQuery = Best OO Friends Example: [www.coldfusioning.com](http://www.coldfusioning.com/index.cfm/2011/1/18/Backbonejs--jQuery--Best-OO-Friends-Example)
 * Backbone, API and Events for Models [www.decipherinc.com](http://www.decipherinc.com/n/blog/development-and-engineering-team/2011/04/backbone-api-and-events-models)
+* Getting Started with Backbone.js [net.tutsplus.com](http://net.tutsplus.com/tutorials/javascript-ajax/getting-started-with-backbone-js/)
