@@ -181,3 +181,16 @@ The following is a list of companies and projects using Backbone.js in productio
    * handlebars.js
    * couchdb
    * backbone.couchdb.js
+
+## Groupon Now!
+* _Link:_ [[http://www.groupon.com/now]]
+* _Description:_ Groupon Now! lets you find great deals in your city that you can buy and use right now. While providing structure, history management and an abstracted interface to the Groupon API, Backbone.js brought the application to life.
+   * **Keith Norman** [[https://github.com/keithnorm]] [[http://twitter.com/keithnorm]]
+   * **Dan Gilbert** [[https://github.com/drtangible]] [[http://twitter.com/drtangible]]
+* _Other Technologies Used:_
+   * Underscore.js
+   * Mustache.js
+   * jQuery
+   * [https://github.com/keithnorm/jquery.lowpro.js](jquery.lowpro.js)
+   * [https://github.com/keithnorm/jquery.keybinding.js](jquery.keybinding.js)
+
