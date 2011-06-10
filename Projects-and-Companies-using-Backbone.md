@@ -151,12 +151,12 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ## m.player
 * _Link:_ [[https://chrome.google.com/webstore/detail/lhjjnnhpfomdbcgnmkejhacbcdppljic]]
-* _Description:_ Offline music player hosted in the Chrome Web Store
+* _Description:_ Offline music player hosted in the Chrome Web Store with Last.fm integration
 * _Authors:_
    * **Anton Podviaznikov** [[https://github.com/podviaznikov]] [[http://twitter.com/podviaznikov]]
    * **Maryna Aleksandrova** [[http://marynaaleksandrova.info]]
 * _Other Technologies Used:_
-   * HTML5: File API, IndexDB
+   * HTML5: File API, IndexedDB, HTML5 Audio, node.js
 
 
 ## Protosal
