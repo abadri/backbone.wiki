@@ -64,6 +64,7 @@
 * Backbone.js + jQuery = Best OO Friends Example: [www.coldfusioning.com](http://www.coldfusioning.com/index.cfm/2011/1/18/Backbonejs--jQuery--Best-OO-Friends-Example)
 * Backbone, API and Events for Models [www.decipherinc.com](http://www.decipherinc.com/n/blog/development-and-engineering-team/2011/04/backbone-api-and-events-models)
 * Getting Started with Backbone.js [net.tutsplus.com](http://net.tutsplus.com/tutorials/javascript-ajax/getting-started-with-backbone-js/)
+* Intro to Backbone.js talk from 6/9/11 DCRUG: [YouTube video](http://www.youtube.com/watch?v=VPfMZg-t6ho#t=8m41s) (~30 minutes, starts at 8m41s), [slides](http://files.meetup.com/1397868/intro_to_backbone.pdf) (PDF)
 
 ## In other languages
 
