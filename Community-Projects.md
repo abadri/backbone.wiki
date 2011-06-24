@@ -32,3 +32,8 @@
 ## Backbone-relational
 * Get and set relations (one-to-one, one-to-many, many-to-one) for Backbone models
 * [[https://github.com/PaulUithol/Backbone-relational]]
+
+## Thingy-Client
+* Tiddlywiki-like client for managing topical content.  MongoDB back end.
+* Work in progress. Feedback welcome.
+* [[https://github.com/mlanza/thingy-client]]
