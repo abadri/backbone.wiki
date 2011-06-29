@@ -68,6 +68,18 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Other Technologies Used:_
    * Data.js
 
+## Nudie Jeans Fit Guide
+* _Link:_ [[http://nudiejeans.com/fitguide/]]
+* _Description:_ A jeans viewing application that helps you compare different pairs of Nudie Jeans
+* _Author:_
+   * **Daniel Stocks** [[https://github.com/danielstocks]] [[http://twitter.com/roflwtfbbq]]
+   * **Aino (Agency)** [[http://aino.se]]
+* _Other Technologies Used:_
+   * Mustache.js
+   * jQuery UI
+   * IcanHaz.js
+   * Django
+
 ## Midgard2 User Interface
 * _Link:_ [[http://bergie.iki.fi/blog/introducing_the_midgard_create_user_interface/]]
 
