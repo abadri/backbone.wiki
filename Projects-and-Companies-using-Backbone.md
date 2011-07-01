@@ -45,14 +45,14 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Link:_ [[http://www.quietwrite.com/]]
 * _Description:_ James Yu used Backbone.js to create QuietWrite, an app that gives writers a clean and quiet interface to concentrate on the text itself. The editor relies on Backbone to persist document data to the server. He followed up with a Backbone.js + Rails tutorial that describes how to implement CloudEdit, a simple document editing app.
 * _Author:_
-   * **James Yu** [[https://github.com/jamesyu]] [[http://twitter.com/jamesjyu]] [http://www.jamesyu.org/]];
+   * **James Yu** [[https://github.com/jamesyu]] [[http://twitter.com/jamesjyu]] [[http://www.jamesyu.org/]];
 
 ## Tzigla
 * _Link:_ [[http://tzigla.com/]]
 * _Description:_ Cristi Balan and Irina Dumitrascu created Tzigla, a collaborative drawing application where artists make tiles that connect to each other to create surreal drawings. Backbone models help organize the code, controllers provide bookmarkable deep links, and the views are rendered with haml.js and Zepto. Tzigla is written in Ruby (Rails) on the backend, and CoffeeScript on the frontend, with Jammit prepackaging the static assets.
 * _Authors:_
-   * **Cristi Balan** [[https://github.com/evilchelu]] [http://twitter.com/evilchelu]] [[http://evil.che.lu/]];
-   * **Irina Dumitrascu** [[https://github.com/dira]] [[http://twitter.com/dira_geek_girl] [[http://dira.ro/]];
+   * **Cristi Balan** [[https://github.com/evilchelu]] [[http://twitter.com/evilchelu]] [[http://evil.che.lu/]];
+   * **Irina Dumitrascu** [[https://github.com/dira]] [[http://twitter.com/dira_geek_girl]] [[http://dira.ro/]];
 * _Other Technologies Used:_
    * Ruby on Rails
    * CoffeeScript
