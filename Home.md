@@ -1,11 +1,9 @@
 # Backbone.js Wiki
 
-##  Primary Resources
+##  Resources
 * Homepage - [[http://documentcloud.github.com/backbone/]]
 * Annotated source code - [[http://documentcloud.github.com/backbone/docs/backbone.html]]
 * [[Changelog]]
-
-## Secondary Resources
 * [[Tutorials, blog posts and example sites]]
 * [[Projects and Companies using Backbone]]
 * [[Extensions, Plugins, Resources]]
