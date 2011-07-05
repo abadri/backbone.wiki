@@ -16,6 +16,10 @@
 ## Small Backbone ORM 
 * [[https://github.com/juggy/backbone-orm]]
 
+## Backrub
+* [[https://github.com/juggy/backrub]]
+* Uses Handlebars.js and Backbone.View to keep your template updated on the page. Based on Sproutcore TemplateView.
+
 ## Brunch with Coffee
 * [[http://brunchwithcoffee.com]]
 
