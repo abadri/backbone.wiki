@@ -206,9 +206,9 @@ The following is a list of companies and projects using Backbone.js in productio
    * [https://github.com/keithnorm/jquery.lowpro.js](jquery.lowpro.js)
    * [https://github.com/keithnorm/jquery.keybinding.js](jquery.keybinding.js)
 
-## TrakrApp
+## Trakr
 * _Link_:  [[https://trakrapp.com]]
-* _Description_: TrakrApp is a new issue tracking web app which is clean, easy to use and feature-rich. It takes advantage of recent JavaScript/HTML5 advancement to achieve perfect combination of functionality and user experience.
+* _Description_: Trakr is a new issue tracking web app which is clean, easy to use and feature-rich. It takes advantage of recent JavaScript/HTML5 advancement to achieve perfect combination of functionality and user experience.
 * _Other Technologies Used:_
    * Underscore.js
    * Clojure
