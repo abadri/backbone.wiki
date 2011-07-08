@@ -1,4 +1,4 @@
-### Key-Value Observing for BackboneJS
+### Key-Value Observing for Backbone
 
 Source: https://github.com/bruth/backbone-kvo
 
