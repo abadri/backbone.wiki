@@ -214,4 +214,15 @@ The following is a list of companies and projects using Backbone.js in productio
    * Clojure
    * LESS
    * Mongodb, PostgresQL
-  
+
+## eazyBI
+* _Link:_ [[https://eazybi.com]]
+* _Description:_ eazyBI is easy to use business intelligence tool for analyzing data either from uploaded files or from other source applications.
+* _Authors:_
+   * **Raimonds Simanovskis** [[https://github.com/rsim]] [[http://twitter.com/rsim]] [[http://blog.rayapps.com/]]
+* _Other Technologies Used:_
+   * CoffeeScript
+   * jQuery and jQuery UI
+   * Handlebars.js
+   * JRuby on Rails
+   * [https://github.com/rsim/mondrian-olap](Mondrian OLAP engine)
