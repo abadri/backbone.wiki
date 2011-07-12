@@ -107,22 +107,9 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Other Technologies Used:_
    * Node.js
 
-## PhotoSpot
-* _Link:_ [[http://photospot.smart-people-games.com/]]
-* _Description:_ "Find 10 differences game". Backbone was added on the later stage of the project.
-* _Authors:_
-   * **Anton Podviaznikov** [[https://github.com/podviaznikov]] [[http://twitter.com/podviaznikov]]
-   * **Maryna Aleksandrova** [[http://twitter.com/m_aleksandrova]]
-* _Other Technologies Used:_
-   * Node.js
-
 ## Blossom.io
 * _Link:_ [[http://www.blossom.io]]
 * _Description:_ Painless issue tracking 
-
-## DropCut
-* _Link:_ [[https://chrome.google.com/webstore/detail/aeplokhjpojndlfckepngpmodgbkgjpf]]
-* _Description:_ Web App for offline resizing of the multiple pictures directly in browser
 
 ## CloudApp
 * _Link:_ [[http://my.cl.ly]]
