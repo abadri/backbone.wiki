@@ -6,6 +6,10 @@
 * Relational associations for Backbone
 * Github: [[https://github.com/dbrady/ligament.js]]
 
+## Backbone-relational
+* Get and set relations (one-to-one, one-to-many, many-to-one) for Backbone models
+* [[https://github.com/PaulUithol/Backbone-relational]]
+
 ## Vienna IKS Editables
 * Homepage: [[http://wiki.iks-project.eu/index.php/VIE]]
 * Annotated Source: [[http://bergie.github.com/VIE/]]
@@ -32,10 +36,6 @@
 ## backbone.couchdb.js
 * Making it easy to use backbone with couchdb.
 * [[https://github.com/pyronicide/backbone.couchdb.js]]
-
-## Backbone-relational
-* Get and set relations (one-to-one, one-to-many, many-to-one) for Backbone models
-* [[https://github.com/PaulUithol/Backbone-relational]]
 
 ## Thingy-Client
 * Tiddlywiki-like client for managing topical content.  MongoDB back end.
