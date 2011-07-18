@@ -42,7 +42,7 @@
 * Work in progress. Feedback welcome.
 * [[https://github.com/mlanza/thingy-client]]
 
-## Key-Value Observing for Backbone
+## Synapse (Key-Value Observing for Backbone)
 * Hooks to support observing and syncing between models and DOM elements.
-* Source: https://github.com/bruth/backbone-kvo
-* Examples: http://bruth.github.com/backbone-kvo/examples/
+* Source: https://github.com/bruth/synapse
+* Examples: http://bruth.github.com/synapse/examples/
