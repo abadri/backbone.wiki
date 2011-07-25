@@ -5,6 +5,7 @@
 * Demo: [[http://localtodos.com/]]
 * Source: [[https://github.com/jeromegn/localtodos]]
 * Source (annotated): [[http://documentcloud.github.com/backbone/docs/todos.html]]
+* CoffeeScript version (+annotated): [[https://github.com/JasonGiedymin/backbone-todojs-coffeescript]]
 
 ### CloudEdit by James Yu
 * Tutorial: [Part 1](http://www.jamesyu.org/2011/01/27/cloudedit-a-backbone-js-tutorial-by-example/), 
@@ -66,6 +67,7 @@
 * Getting Started with Backbone.js [net.tutsplus.com](http://net.tutsplus.com/tutorials/javascript-ajax/getting-started-with-backbone-js/)
 * Intro to Backbone.js talk from 6/9/11 DCRUG: [YouTube video](http://www.youtube.com/watch?v=VPfMZg-t6ho#t=8m41s) (~30 minutes, starts at 8m41s), [slides](http://files.meetup.com/1397868/intro_to_backbone.pdf) (PDF)
 * Hello Backbone.js: [arturadib.com](http://arturadib.com/hello-backbonejs/)
+* Hello Backbone.js in CoffeeScript: [hello-backbonejs](http://jasongiedymin.github.com/hello-backbonejs/)
 * Knockout.js vs. Backbone.js [ifandelse.com](http://ifandelse.com/?p=61)
 * The [[backbone.js] tag](http://stackoverflow.com/questions/tagged/backbone.js) on Stack Overflow
 
