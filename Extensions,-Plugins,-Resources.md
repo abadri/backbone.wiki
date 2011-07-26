@@ -49,3 +49,8 @@
 
 ## Builder (DOM Builder for Backbone Views)
 * Source: [[https://github.com/syntacticx/builder]]
+
+## Backbone.ModelBinding
+* Convention based, pluggable, awesome model binding.
+* Binds form fields to models and vice-versa
+* [[https://github.com/derickbailey/backbone.modelbinding]]
