@@ -51,6 +51,12 @@
 * Source: [[https://github.com/syntacticx/builder]]
 
 ## Backbone.ModelBinding
-* Convention based, pluggable, awesome model binding.
-* Binds form fields to models and vice-versa
+
+Awesome model binding between models and form input elements, and more
+* Bind form fields to models and vice-versa
+* Convention based
+* Pluggable with your own conventions
+* Extensible to bind to more than just form input elements
+
+Get the code and read the documentation:
 * [[https://github.com/derickbailey/backbone.modelbinding]]
