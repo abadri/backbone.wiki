@@ -76,3 +76,7 @@
 ### Russian
 
 * Написание сложных интерфейсов с Backbone.js [habrahabr.ru](http://habrahabr.ru/blogs/javascript/118782/)
+
+### French
+
+* [MON 1ER TUTO BACKBONE.JS (AVEC ZEPTO)](http://k33g.github.com/2011/07/19/BACKBONE.html) & [Backbone.js, on continue](http://k33g.github.com/2011/07/30/BACKBONE.html)
