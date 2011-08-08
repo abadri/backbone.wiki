@@ -68,6 +68,8 @@
 * Intro to Backbone.js talk from 6/9/11 DCRUG: [YouTube video](http://www.youtube.com/watch?v=VPfMZg-t6ho#t=8m41s) (~30 minutes, starts at 8m41s), [slides](http://files.meetup.com/1397868/intro_to_backbone.pdf) (PDF)
 * Hello Backbone.js: [arturadib.com](http://arturadib.com/hello-backbonejs/)
 * Hello Backbone.js in CoffeeScript: [hello-backbonejs](http://jasongiedymin.github.com/hello-backbonejs/)
+* Backbone.js and dependent selects: [railsindirection.blogspot.com](http://railsindirection.blogspot.com/2011/08/backbonejs-and-dependent-selects.html)
+* Backbone.js todo's example. This one combines backbone with jquery, handlebars, jammit and rails 3.[rx/backbone-todos](http://github.com/rx/backbone-todos) 
 * Knockout.js vs. Backbone.js [ifandelse.com](http://ifandelse.com/?p=61)
 * The [[backbone.js] tag](http://stackoverflow.com/questions/tagged/backbone.js) on Stack Overflow
 
