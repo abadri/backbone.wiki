@@ -213,3 +213,12 @@ The following is a list of companies and projects using Backbone.js in productio
    * Handlebars.js
    * JRuby on Rails
    * [https://github.com/rsim/mondrian-olap](Mondrian OLAP engine)
+
+## font dragr
+* _Link:_ [[http://dev.fontdragr.com]]
+* _Description:_ font dragr allows you to quickly test custom fonts directly in the browser just by dragging and dropping font files into the web app.
+* _Authors:_
+   * **Ryan Seddon** [[https://github.com/ryanseddon]] [[http://twitter.com/ryanseddon]] [[http://www.thecssninja.com/]]
+* _Other Technologies Used:_
+   * jQuery
+   * Node.js
