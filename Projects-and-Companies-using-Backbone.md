@@ -34,6 +34,7 @@ The following is a list of companies and projects using Backbone.js in productio
  
 ## autohaus24.de
 * _Link:_ [[http://www.autohaus24.de]]
+* _Direct link to backbone app:_ [[http://www.autohaus24.de/neuwagen-kaufen/audi/a3/kompaktwagen/modelle]]
 * _Description_: autohaus24 is a German portal for selling new cars, making contact between interested customers and traders offering high discounts. Backbone.js helped us to build a well tested, maintainable and highly successful app for configuring cars and showing matching discounts, serving over a million users per month. The complete car configuration process is done with client side javascript - a highly complex task that would have been a lot harder without Backbone and Coffeescript.
 * _Other Technologies Used:_
    * CoffeeScript
