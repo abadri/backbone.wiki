@@ -32,6 +32,16 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Other Technologies Used:_
    * Carto Styling Language
  
+## autohaus24.de
+* _Link:_ [[http://www.autohaus24.de]]
+* _Description_: autohaus24 is a German portal for selling new cars, making contact between interested customers and traders offering high discounts. Backbone.js helped us to build a well tested, maintainable and highly successful app for configuring cars and showing matching discounts. The complete car configuration process is done with client side javascript - a highly complex task that would have been a lot harder without Backbone and Coffeescript.
+* _Other Technologies Used:_
+   * CoffeeScript
+   * Handlebars.js
+   * jQuery
+   * qUnit
+   * Ruby on Rails
+
 ## Insta-great!
 * _Link:_ [[http://instagre.at/]]
 * _Description:_ Elliott Kember and Hector Simpson built Insta-great! - a fun way to explore popular photos and interact with Instagram on the web. Elliott says, "Backbone.js and Coffeescript were insanely useful for writing clean, consistent UI code and keeping everything modular and readable, even through several code refactors. I'm in love."
