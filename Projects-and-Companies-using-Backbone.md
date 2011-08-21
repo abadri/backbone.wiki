@@ -233,3 +233,11 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Other Technologies Used:_
    * jQuery
    * Node.js
+
+## forgetmenot
+* _Link:_ [[https://github.com/hswolff/forgetmenot]]
+* _Description:_ Forgetmenot is a self-hosted todo list application that is accessible via web and mobile browser.
+* _Authors:_
+   * **Harry Wolff** [[https://github.com/hswolff]] [[http://twitter.com/hswolff]] [[http://www.harrywolff.com/]]
+* _Other Technologies Used:_
+   * jQuery
