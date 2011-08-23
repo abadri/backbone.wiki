@@ -72,7 +72,8 @@
 * Backbone.js todo's example. This one combines backbone with jquery, handlebars, jammit and rails 3.[rx/backbone-todos](http://github.com/rx/backbone-todos) 
 * Knockout.js vs. Backbone.js [ifandelse.com](http://ifandelse.com/?p=61)
 * The [[backbone.js] tag](http://stackoverflow.com/questions/tagged/backbone.js) on Stack Overflow
-
+* Backbone and MVC - [gallery tutorial](http://blog.paracode.com/2011/08/23/image-gallery-with-backbone/)
+ 
 ## In other languages
 
 ### Russian
