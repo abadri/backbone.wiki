@@ -73,6 +73,8 @@
 * Knockout.js vs. Backbone.js [ifandelse.com](http://ifandelse.com/?p=61)
 * The [[backbone.js] tag](http://stackoverflow.com/questions/tagged/backbone.js) on Stack Overflow
 * Backbone and MVC - [gallery tutorial](http://blog.paracode.com/2011/08/23/image-gallery-with-backbone/)
+* Cascading Select Boxes with Backbone.js: A Step-by-Step Tutorial - [shinetech.com](http://blog.shinetech.com/2011/07/25/cascading-select-boxes-with-backbone-js)
+* Building a shared calendar with Backbone.js and FullCalendar: A step-by-step tutorial - [shinetech.com](http://blog.shinetech.com/2011/08/05/building-a-shared-calendar-with-backbone-js-and-fullcalendar-a-step-by-step-tutorial/)
  
 ## In other languages
 
