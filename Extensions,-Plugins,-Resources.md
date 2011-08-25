@@ -62,3 +62,9 @@ Awesome model binding between models and form input elements, and more
 Get the code and read the documentation:
 
 * [[https://github.com/derickbailey/backbone.modelbinding]]
+
+## Slickback (integration with SlickGrid)
+
+* Source: [[http://github.com/teleological/slickback]]
+* Example: [[http://teleological.github.com/slickback]]
+* Documentation: [[https://github.com/teleological/slickback/wiki]]
