@@ -39,7 +39,7 @@
 ### Grizzly - a Google wave clone using only backbone.js and couchdb.
 * Source: [[https://github.com/pyronicide/backbone.couchdb.js/tree/master/examples/grizzly]]
 
-### Backbone.sync Example
+### Backbone.sync Examples
 * Backbone.sync + localStorage : one key -> one model
  * Source : [[https://github.com/k33g/ossicle/blob/master/js/backbone.sync/backbone-sync-localstorage.js]]
  * Sample : [[https://github.com/k33g/ossicle/blob/master/index-bb-localstorage.html]]
