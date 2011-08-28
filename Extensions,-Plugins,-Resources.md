@@ -54,6 +54,7 @@
 
 Awesome model binding between models and form input elements, and more
 
+* KnockoutJS-style `data-bind` attribute support
 * Bind form fields to models and vice-versa
 * Convention based
 * Pluggable with your own conventions
@@ -62,6 +63,14 @@ Awesome model binding between models and form input elements, and more
 Get the code and read the documentation:
 
 * [[https://github.com/derickbailey/backbone.modelbinding]]
+
+## Backbone.Memento
+
+Create undo points to store / restore your model's state.
+
+Get the code and read the documentation:
+
+* [[https://github.com/derickbailey/backbone.memento]]
 
 ## Slickback (integration with SlickGrid)
 
