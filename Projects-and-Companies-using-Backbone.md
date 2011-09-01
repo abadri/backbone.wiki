@@ -112,9 +112,8 @@ The following is a list of companies and projects using Backbone.js in productio
 ## Torrent Notify
 * _Link:_ [[http://torrent-notify.me/]]
 * _Description:_ Service for receiving notifications about new torrent downloads.
-* _Authors:_
-   * **Anton Podviaznikov** [[https://github.com/podviaznikov]] [[http://twitter.com/podviaznikov]]
-   * **Maryna Aleksandrova** [[http://twitter.com/m_aleksandrova]]
+* _Author:_
+   * **Elving Rodriguez** [[http://twitter.com/elving]]
 * _Other Technologies Used:_
    * Node.js
 
@@ -241,3 +240,13 @@ The following is a list of companies and projects using Backbone.js in productio
    * **Harry Wolff** [[https://github.com/hswolff]] [[http://twitter.com/hswolff]] [[http://www.harrywolff.com/]]
 * _Other Technologies Used:_
    * jQuery
+
+## rround
+* _Link:_ [[http://www.rround.me]]
+* _Description_: rround is a simple and fun way to discover people and things happening around you.
+* _Author:_
+   * **Elving Rodriguez** [[http://twitter.com/elving]]
+* _Other Technologies Used:_
+   * jQuery
+   * Handlebars.js
+   * Modernizr
