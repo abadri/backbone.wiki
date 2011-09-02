@@ -1,56 +1,50 @@
-## Backbone.localStorage
+Model
+-----
+
+### Backbone.Memento
+
+Create undo points to store / restore your model's state.
+
+Get the code and read the documentation:
+
+* [[https://github.com/derickbailey/backbone.memento]]
+
+Storage
+-------
+
+### Backbone.localStorage
 * LocalStorage adapter that overrides Backbone.Sync
 * [[https://github.com/jeromegn/Backbone.localStorage]]
 
-## Ligament
-* Relational associations for Backbone
-* Github: [[https://github.com/dbrady/ligament.js]]
-
-## Backbone-relational
-* Get and set relations (one-to-one, one-to-many, many-to-one) for Backbone models
-* [[https://github.com/PaulUithol/Backbone-relational]]
-
-## Vienna IKS Editables
-* Homepage: [[http://wiki.iks-project.eu/index.php/VIE]]
-* Annotated Source: [[http://bergie.github.com/VIE/]]
-
-## Capt by Ben Nolan
-* [[http://bennolan.com/2010/12/13/capt-a-tool-for-backbone.html]]
-
-## Small Backbone ORM 
-* [[https://github.com/juggy/backbone-orm]]
-
-## Backrub
-* [[https://github.com/juggy/backrub]]
-* Uses Handlebars.js and Backbone.View to keep your template updated on the page. Based on Sproutcore TemplateView.
-
-## Brunch with Coffee
-* [[http://brunchwithcoffee.com]]
-
-## Cinco
-* 37Signals framework based on Backbone.js. Pretended to be open-sourced by April/May, 2011; still in development.
-
-## Backbone (adapted for MooTools)
-* [[https://github.com/jeromegn/backbone-mootools]]
-
-## backbone.couchdb.js
+### backbone.couchdb.js
 * Making it easy to use backbone with couchdb.
 * [[https://github.com/pyronicide/backbone.couchdb.js]]
 
-## Thingy-Client
-* Tiddlywiki-like client for managing topical content.  MongoDB back end.
-* Work in progress. Feedback welcome.
-* [[https://github.com/mlanza/thingy-client]]
+### Small Backbone ORM 
+* [[https://github.com/juggy/backbone-orm]]
 
-## Synapse (Key-Value Observing for Backbone)
+
+Relations
+---------
+
+### Ligament
+* Relational associations for Backbone
+* Github: [[https://github.com/dbrady/ligament.js]]
+
+### Backbone-relational
+* Get and set relations (one-to-one, one-to-many, many-to-one) for Backbone models
+* [[https://github.com/PaulUithol/Backbone-relational]]
+
+
+View
+====
+
+### Synapse (Key-Value Observing for Backbone)
 * Hooks to support observing and syncing between models and DOM elements.
 * Source: https://github.com/bruth/synapse
 * Examples: http://bruth.github.com/synapse/examples/
 
-## Builder (DOM Builder for Backbone Views)
-* Source: [[https://github.com/syntacticx/builder]]
-
-## Backbone.ModelBinding
+### Backbone.ModelBinding
 
 Awesome model binding between models and form input elements, and more
 
@@ -64,16 +58,55 @@ Get the code and read the documentation:
 
 * [[https://github.com/derickbailey/backbone.modelbinding]]
 
-## Backbone.Memento
+Templates
+---------
 
-Create undo points to store / restore your model's state.
+### Backrub
+* [[https://github.com/juggy/backrub]]
+* Uses Handlebars.js and Backbone.View to keep your template updated on the page. Based on Sproutcore TemplateView.
 
-Get the code and read the documentation:
 
-* [[https://github.com/derickbailey/backbone.memento]]
+Helpers
+-------
 
-## Slickback (integration with SlickGrid)
+### Builder (DOM Builder for Backbone Views)
+* Source: [[https://github.com/syntacticx/builder]]
+
+
+Widgets
+-------
+
+### Slickback (integration with SlickGrid)
 
 * Source: [[http://github.com/teleological/slickback]]
 * Example: [[http://teleological.github.com/slickback]]
 * Documentation: [[https://github.com/teleological/slickback/wiki]]
+
+### Vienna IKS Editables
+* Homepage: [[http://wiki.iks-project.eu/index.php/VIE]]
+* Annotated Source: [[http://bergie.github.com/VIE/]]
+
+
+Frameworks
+==========
+
+### Brunch with Coffee
+* [[http://brunchwithcoffee.com]]
+
+### Capt by Ben Nolan
+* [[http://bennolan.com/2010/12/13/capt-a-tool-for-backbone.html]]
+
+### Cinco
+* 37Signals framework based on Backbone.js. Pretended to be open-sourced by April/May, 2011; still in development.
+
+
+Other
+=====
+
+### Thingy-Client
+* Tiddlywiki-like client for managing topical content.  MongoDB back end.
+* Work in progress. Feedback welcome.
+* [[https://github.com/mlanza/thingy-client]]
+
+### Backbone (adapted for MooTools)
+* [[https://github.com/jeromegn/backbone-mootools]]
