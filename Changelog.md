@@ -1,5 +1,7 @@
 # Change Log
 
+## NB: this page has been replaced by http://documentcloud.github.com/backbone/#changelog
+
 **0.3.3** — _Dec 1, 2010_
 Backbone.js now supports Zepto, alongside jQuery, as a framework for DOM manipulation and Ajax support. Implemented Model#escape, to efficiently handle attributes intended for HTML interpolation. When trying to persist a model, failed requests will now trigger an `"error"` event. The ubiquitous `options` argument is now passed as the final argument to all `"change"` events.
 
