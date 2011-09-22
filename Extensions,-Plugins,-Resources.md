@@ -23,6 +23,9 @@ Storage
 ### Small Backbone ORM 
 * [[https://github.com/juggy/backbone-orm]]
 
+### socket.io integration
+* [[https://github.com/logicalparadox/backbone.iobind]]
+
 
 Relations
 ---------
