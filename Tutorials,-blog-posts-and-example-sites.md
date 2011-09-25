@@ -8,7 +8,7 @@
 * CoffeeScript version (+annotated): [[https://github.com/JasonGiedymin/backbone-todojs-coffeescript]]
 
 ### CloudEdit by James Yu
-* Tutorial: [Part 1](http://www.jamesyu.org/2011/01/27/cloudedit-a-backbone-js-tutorial-by-example/), 
+* Tutorial: [Part 1](http://www.jamesyu.org/2011/01/28/cloudedit-a-backbone-js-tutorial-by-example/), 
 [Part 2](http://www.jamesyu.org/2011/02/09/backbone.js-tutorial-with-rails-part-2/)
 * Demo: [[http://cloudedit.jamesyu.org/]]
 * Source: [[https://github.com/jamesyu/CloudEdit]]
