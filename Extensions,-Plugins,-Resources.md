@@ -23,7 +23,9 @@ Storage
 ### Small Backbone ORM 
 * [[https://github.com/juggy/backbone-orm]]
 
-### socket.io integration
+### Backbone.ioBind
+* Bind Socket.io events to backbone models & collections.
+* Includes optional replacement for Backbone.sync for use with Socket.io.
 * [[https://github.com/logicalparadox/backbone.iobind]]
 
 
