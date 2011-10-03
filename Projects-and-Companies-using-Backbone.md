@@ -250,3 +250,11 @@ The following is a list of companies and projects using Backbone.js in productio
    * jQuery
    * Handlebars.js
    * Modernizr
+
+## Battlefield Play4Free
+* _Link:_ [[http://battlefield.play4free.com]]
+* _Description_: Battlefield Play4Free is the latest play4free shooter from Easy Studios. Backbone is used in the in game client to create a rich and interactive UI.
+* _Author:_
+   * **Easy Studios** [[http://easystudios.se/]]
+* _Other Technologies Used:_
+   * jQuery
