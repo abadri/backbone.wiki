@@ -258,3 +258,15 @@ The following is a list of companies and projects using Backbone.js in productio
    * **Easy Studios** [[http://easystudios.se/]]
 * _Other Technologies Used:_
    * jQuery
+
+## Quadro
+
+* _Link:_ [[http://quadroapp.com]]
+* _Description_: Quadro is a port of Stickies.app to the web platform. The app allows you to write and share post-its with your friends. Also supports local storage for unlogged users using the LocalStorage adapter.
+* _Authors:_
+   * **Rainer Borene** [[https://github.com/rainerborene]] [[http://twitter.com/rainerborene]] 
+* _Other Technologies Used:_
+   * Ruby on Rails
+   * jQuery and jQuery UI
+   * Jammit
+   * MongoDB
