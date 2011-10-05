@@ -9,6 +9,12 @@ Get the code and read the documentation:
 
 * [[https://github.com/derickbailey/backbone.memento]]
 
+### Backbone.Articulation
+* Provides per-attribute serialization and deserialization (using Underscore-Awesome's _.toJSON and _.parseJSON functions).
+* Useful for client-side localized string lookups, custom Date storage (for CouchDB views), attribute validations, and much more!
+* [[https://github.com/kmalakoff/backbone-articulation]]
+* [[https://github.com/kmalakoff/underscore-awesome]]
+
 Storage
 -------
 
