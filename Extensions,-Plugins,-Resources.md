@@ -10,10 +10,10 @@ Get the code and read the documentation:
 * [[https://github.com/derickbailey/backbone.memento]]
 
 ### Backbone.Articulation
-* Provides per-attribute serialization and deserialization (using Underscore-Awesome's _.toJSON and _.parseJSON functions).
+* Provides per-attribute serialization and deserialization (using Underscore-Awesomer's _.toJSON and _.parseJSON functions).
 * Useful for client-side localized string lookups, custom Date storage (for CouchDB views), attribute validations, and much more!
 * [[https://github.com/kmalakoff/backbone-articulation]]
-* [[https://github.com/kmalakoff/underscore-awesome]]
+* [[https://github.com/kmalakoff/underscore-awesomer]]
 
 Storage
 -------
@@ -110,6 +110,10 @@ Frameworks
 ### Cinco
 * 37Signals framework based on Backbone.js. Pretended to be open-sourced by April/May, 2011; still in development.
 
+### Mixin.js
+* Provides mixin classes for a local collections (not stored on a server) and for mixing Backbone.Events into any class (including a check if they are mixed-in).
+* Provides a facility to use Backbone.Events trigger('destroy') to do memory cleanup instead of a destroy method (event-based instance life-cycles).  
+* [[https://github.com/kmalakoff/mixin]]
 
 Other
 =====
