@@ -48,6 +48,7 @@
  * Sample : [[https://github.com/k33g/ossicle/blob/master/index-bb-github-api.html]]
 
 ## Tutorials and Blog Posts
+* Organizing Your Backbone.js Application With Modules – [weblog.bocoup.com](http://weblog.bocoup.com/organizing-your-backbone-js-application-with-modules)
 * Backbone and jquery mobile – [bennolan.com](http://bennolan.com/2010/11/23/backbone-and-jquery-mobile.html)
 * Testing Backbone Apps with Jasmine and Sinon – [tinnedfruit.com](http://tinnedfruit.com/2011/03/03/testing-backbone-apps-with-jasmine-sinon.html)
 * Reusing Backbone.js Models on the server with Node.js and Socket.io to Build Real-time Apps – [andyet.net](http://andyet.net/blog/2011/feb/15/re-using-backbonejs-models-on-the-server-with-node/)
