@@ -83,7 +83,8 @@
 * Backbone and MVC - [image gallery tutorial](http://blog.paracode.com/2011/08/23/image-gallery-with-backbone/) - [further discussion](http://blog.paracode.com/2011/08/28/backbone-image-gallery---diving-in/) - [CoffeeScript's Fat Arrow & Backbone](http://blog.paracode.com/2011/08/28/coffeescript-fat-arrows/)
 * Cascading Select Boxes with Backbone.js: A Step-by-Step Tutorial - [shinetech.com](http://blog.shinetech.com/2011/07/25/cascading-select-boxes-with-backbone-js)
 * Building a shared calendar with Backbone.js and FullCalendar: A step-by-step tutorial - [shinetech.com](http://blog.shinetech.com/2011/08/05/building-a-shared-calendar-with-backbone-js-and-fullcalendar-a-step-by-step-tutorial/)
- 
+* How to switch views with Backbone.js – [blog.viison.com](http://blog.viison.com/post/11097185009/how-to-switch-views-using-backbonejs)
+
 ## In other languages
 
 ### Russian
