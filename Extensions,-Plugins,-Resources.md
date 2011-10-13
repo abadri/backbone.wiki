@@ -34,6 +34,9 @@ Storage
 * Includes optional replacement for Backbone.sync for use with Socket.io.
 * [[https://github.com/logicalparadox/backbone.iobind]]
 
+### Backbone-websql
+* WebSQL adapter that overrides Backbone.sync
+* [[https://github.com/MarrLiss/backbone-websql]] 
 
 Relations
 ---------
