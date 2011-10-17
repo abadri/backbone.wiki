@@ -270,3 +270,15 @@ The following is a list of companies and projects using Backbone.js in productio
    * jQuery and jQuery UI
    * Jammit
    * MongoDB
+
+## Wantworthy
+* _Link:_ [[http://wantworthy.com]]
+* _Description_: Wantworthy is instapaper for shopping. We let women save fashion items they want from all around the web and then come back and decide what to buy later.
+* _Authors:_
+   * **Ryan Fitzgerald** [[https://github.com/codebrew]] [[http://twitter.com/TheRyanFitz]] 
+* _Other Technologies Used:_
+   * Coffeescript
+   * Ruby on Rails
+   * backbone-rails
+   * jQuery
+   * node.js
