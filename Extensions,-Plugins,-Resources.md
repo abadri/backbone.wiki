@@ -49,6 +49,10 @@ Relations
 * Get and set relations (one-to-one, one-to-many, many-to-one) for Backbone models
 * [[https://github.com/PaulUithol/Backbone-relational]]
 
+### Backbone-slet
+* Get and set local variables that won't persist on save() calls
+* [[https://github.com/jrs2ea/backbone.slet]]
+
 
 View
 ====
