@@ -287,9 +287,11 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Link:_ [[http://www.audiovroom.com/]]
 * _Description_: AudioVroom, a "Facebook Spartan" app, is a free music streaming app that allow you to play your Facebook friends like radio stations. It is heavily built on Backbone and also features a responsive grid-based design (using CSS3 media-queries) so that the web app works equally well on desktop, mobiles, and tablets alike.
 * _Authors:_
-   * **Mauvis Ledford** [[https://github.com/krunkosaurus]] [[http://twitter.com/krunkosaurus]] [[http://brainswap.me]]
+   * **Mauvis Ledford** [[https://github.com/krunkosaurus]] [[http://brainswap.me]]
    * **Mark Ledford** [[http://www.markledford.com/blog/]] [[http://brainswap.me]]
    * **Marcos Lara** [[http://blog.audiovroom.com]]
+   * **Michael Clemmons** [[https://github.com/glassresistor]] [[https://twitter.com/#!/glassresistor]]
+   * **Gregory Ray ** [[https://github.com/coolblade]]
 * _Company:_ [[http://socialgeni.us]]
 * _Other Technologies Used:_
    * Skeleton CSS [[http://getskeleton.com/]]
@@ -297,3 +299,4 @@ The following is a list of companies and projects using Backbone.js in productio
    * iScroll 4 [[http://cubiq.org/iscroll-4]]
    * Sass [[http://sass-lang.com/]]
    * NodeInterval [[https://github.com/krunkosaurus/NodeInterval]]
+   * Django
