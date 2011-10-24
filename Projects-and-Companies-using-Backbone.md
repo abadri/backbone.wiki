@@ -291,7 +291,7 @@ The following is a list of companies and projects using Backbone.js in productio
    * **Mark Ledford** [[http://www.markledford.com/blog/]] [[http://brainswap.me]]
    * **Marcos Lara** [[http://blog.audiovroom.com]]
    * **Michael Clemmons** [[https://github.com/glassresistor]] [[https://twitter.com/#!/glassresistor]]
-   * **Gregory Ray ** [[https://github.com/coolblade]]
+   * **Gregory Ray** [[https://github.com/coolblade]]
 * _Company:_ [[http://socialgeni.us]]
 * _Other Technologies Used:_
    * Skeleton CSS [[http://getskeleton.com/]]
