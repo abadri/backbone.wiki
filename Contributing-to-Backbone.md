@@ -41,7 +41,7 @@ $ git commit -m "Add SprocketWidget support"
 Then, [fork the Backbone repository](https://github.com/documentcloud/backbone/fork), and push your branch to your fork:
 
 ```
-$ git remote add <your user name> git@github.com:<your user name>/rails.git
+$ git remote add <your user name> git@github.com:<your user name>/backbone.git
 $ git push <your user name> sprocket-widget
 ```
 
