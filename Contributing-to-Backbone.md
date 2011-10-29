@@ -1,0 +1,48 @@
+## Using GitHub to report issues
+
+To file a bug report, please visit the [GitHub issues page](https://github.com/documentcloud/backbone/issues).  It's always better to attach code if possible.
+
+## Cloning master and running the test suite
+
+To get started contributing to Backbone, first clone the repository and make sure you can run the test suite.  If you're not familiar with Git, visit the [Git homepage](http://git-scm.com) to download Git for your platform.
+
+First, clone the repository:
+
+```
+$ git clone git://github.com/documentcloud/backbone.git
+$ cd backbone
+```
+
+Next, open `test/test.html` to run the [QUnit](http://docs.jquery.com/Qunit) test suite.  If you see all the tests passing, you're ready to contribute!
+
+## Contributing to the Backbone documentation
+
+The Backbone documentation is maintained in the GitHub repository, alongside the code, in the `docs/` directory:
+
+https://github.com/documentcloud/backbone/tree/master/docs
+
+## Contributing to the Backbone code
+
+In general, the [Ruby on Rails contribution guide](http://edgeguides.rubyonrails.org/contributing_to_ruby_on_rails.html#contributing-to-the-rails-code) is a good place to start for contribution process.  In general, include tests with new features or bugfixes, work in a feature branch until you're ready to submit or discuss your code, then fork the repository, push to your fork, and issue a pull request.
+
+Let's say I'm going to submit a patch to add fictitious SprocketWidget support:
+
+```
+$ git checkout -b sprocket-widget
+$ vim test/
+  # (...add tests...)
+$ vim backbone.js
+  # (...add support...)
+$ open test/test.html
+  # (...make sure tests run...)
+$ git commit -m "Add SprocketWidget support"
+```
+
+Then, [fork the Backbone repository](https://github.com/documentcloud/backbone/fork), and push your branch to your fork:
+
+```
+$ git remote add <your user name> git@github.com:<your user name>/rails.git
+$ git push <your user name> sprocket-widget
+```
+
+Finally, issue a pull request from inside the GitHub interface, and your contribution is ready for consideration, discussion, and (hopefully) merging in!
