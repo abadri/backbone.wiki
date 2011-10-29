@@ -6,6 +6,7 @@
 * [[Changelog]]
 * [[Tutorials, blog posts and example sites]]
 * [[Projects and Companies using Backbone]]
+* [[Extensions, Plugins, Resources]]
 * [[Contributing to Backbone]]
 
 ## Related Projects
