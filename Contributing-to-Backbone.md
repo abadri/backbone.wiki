@@ -17,9 +17,7 @@ Next, open `test/test.html` to run the [QUnit](http://docs.jquery.com/Qunit) tes
 
 ## Contributing to the Backbone documentation
 
-The Backbone documentation is maintained in the GitHub repository, alongside the code.  Documentation is in `index.html` in the root, and the `docs/` directory:
-
-https://github.com/documentcloud/backbone/tree/master/docs
+Perhaps the easiest way to get started with contributing is through the docs.  If you find typos, bugs, or omissions in the docs, please submit a pull request to fix.  The Backbone documentation is maintained in the GitHub repository, alongside the code.  Documentation is in [`index.html`](https://github.com/documentcloud/backbone/blob/master/index.html) in the root, and the [`docs/` directory](https://github.com/documentcloud/backbone/tree/master/docs).
 
 ## Contributing to the Backbone code
 
