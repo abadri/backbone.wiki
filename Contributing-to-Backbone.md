@@ -23,7 +23,7 @@ https://github.com/documentcloud/backbone/tree/master/docs
 
 ## Contributing to the Backbone code
 
-In general, the [Ruby on Rails contribution guide](http://edgeguides.rubyonrails.org/contributing_to_ruby_on_rails.html#contributing-to-the-rails-code) is a good place to start for contribution process.  In general, include tests with new features or bugfixes, work in a feature branch until you're ready to submit or discuss your code, then fork the repository, push to your fork, and issue a pull request.
+This contribution process is based on the [Ruby on Rails contribution guide](http://edgeguides.rubyonrails.org/contributing_to_ruby_on_rails.html#contributing-to-the-rails-code).  In general, include tests with new features or bugfixes, work in a feature branch until you're ready to submit or discuss your code, then fork the repository, push to your fork, and issue a pull request.
 
 Let's say I'm going to submit a patch to add fictitious SprocketWidget support:
 
