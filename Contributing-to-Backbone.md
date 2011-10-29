@@ -1,6 +1,6 @@
 ## Using GitHub to report issues
 
-To file a bug report, please visit the [GitHub issues page](https://github.com/documentcloud/backbone/issues).  It's always better to attach code if possible.
+To file a bug report, please visit the [GitHub issues page](https://github.com/documentcloud/backbone/issues).  It's great if you can attach code (test cases and fixes for bugs, and test cases and a proposed implementation for features), but reproducible bug reports are also welcome.
 
 ## Cloning master and running the test suite
 
