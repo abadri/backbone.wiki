@@ -6,7 +6,7 @@
 * [[Changelog]]
 * [[Tutorials, blog posts and example sites]]
 * [[Projects and Companies using Backbone]]
-* [[Extensions, Plugins, Resources]]
+* [[Contributing to Backbone]]
 
 ## Related Projects
 * Underscore.js - Backbone.js' only hard dependency - [[http://documentcloud.github.com/underscore/]] 
