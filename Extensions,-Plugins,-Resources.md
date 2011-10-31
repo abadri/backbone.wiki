@@ -89,11 +89,6 @@ Helpers
 ### Builder (DOM Builder for Backbone Views)
 * Source: [[https://github.com/syntacticx/builder]]
 
-### Backbone Module (Module loader for Backbone apps)
-* Not a JS loader like require.js, but a way to structure your code in big Backbone app projects.
-* Load JS without worrying about load sequence and dependencies between modules.
-* Source: [[https://github.com/juggy/backbone-module]]
-
 Widgets
 -------
 
@@ -124,6 +119,11 @@ Frameworks
 * Provides mixin classes for a local collections (not stored on a server) and for mixing Backbone.Events into any class (including a check if they are mixed-in).
 * Provides a facility to use Backbone.Events trigger('destroy') to do memory cleanup instead of a destroy method (event-based instance life-cycles).  
 * [[https://github.com/kmalakoff/mixin]]
+
+### Backbone Module (Module loader for Backbone apps)
+* Not a JS loader like require.js, but a way to structure your code in big Backbone app projects.
+* Load JS without worrying about load sequence and dependencies between modules.
+* Source: [[https://github.com/juggy/backbone-module]]
 
 Other
 =====
