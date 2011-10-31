@@ -89,6 +89,10 @@ Helpers
 ### Builder (DOM Builder for Backbone Views)
 * Source: [[https://github.com/syntacticx/builder]]
 
+### Backbone Module (Module loader for Backbone apps)
+* Not a JS loader like require.js, but a way to structure your code in big Backbone app projects.
+* Load JS without worrying about load sequence and dependencies between modules.
+* Source: [[https://github.com/juggy/backbone-module]]
 
 Widgets
 -------
