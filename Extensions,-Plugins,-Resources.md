@@ -83,6 +83,16 @@ Get the code and read the documentation:
 
 * [[https://github.com/derickbailey/backbone.modelbinding]]
 
+### Knockback.js 
+
+Knockout bindings for Backbone.js models and collections.
+
+* includes localization hooks
+* integrates with Backbone.ModelRef for lazy loading scenarios
+
+* Github: [[https://github.com/kmalakoff/knockback]]
+* jsFiddle sample: [[http://jsfiddle.net/kmalakoff/QSkpv/]]
+
 Templates
 ---------
 
