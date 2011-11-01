@@ -22,6 +22,14 @@ Get the code and read the documentation:
 * Maintains original interface.
 * [[http://github.com/n-time/backbone.validation]]
 
+### Backbone.ModelRef
+* Lets you build your views while you wait for models to load.
+* Notifies you when a model unloads so you can change your view state.
+* Compatible with Knockback.js ([[https://github.com/kmalakoff/knockback]])
+
+Pretty much just a collection and model id reference. Simple, but useful.  
+* [[https://github.com/kmalakoff/backbone-modelref]]
+
 
 Storage
 -------
@@ -88,7 +96,7 @@ Get the code and read the documentation:
 Knockout bindings for Backbone.js models and collections.
 
 * includes localization hooks
-* integrates with Backbone.ModelRef for lazy loading scenarios
+* integrates with Backbone.ModelRef ([[https://github.com/kmalakoff/backbone-modelref]]) for lazy loading scenarios
 
 * Github: [[https://github.com/kmalakoff/knockback]]
 * jsFiddle sample: [[http://jsfiddle.net/kmalakoff/QSkpv/]]
