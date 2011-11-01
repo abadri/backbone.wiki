@@ -15,11 +15,12 @@ Get the code and read the documentation:
 * [[https://github.com/kmalakoff/backbone-articulation]]
 * [[https://github.com/kmalakoff/underscore-awesomer]]
 
-### [Backbone.Validation](http://github.com/n-time/backbone.validation)
+### Backbone.Validation
 
 * Declarative per-attribute validations
 * Subscribe to error events per error (i.e. 'error:name')
 * Maintains original interface.
+* [[http://github.com/n-time/backbone.validation]]
 
 
 Storage
