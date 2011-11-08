@@ -20,7 +20,7 @@ Get the code and read the documentation:
 * Declarative per-attribute validations
 * Subscribe to error events per error (i.e. 'error:name')
 * Maintains original interface.
-* [[http://github.com/n-time/backbone.validation]]
+* [[http://github.com/n-time/backbone.validations]]
 
 ### Backbone.ModelRef
 * Lets you build your views while you wait for models to load.
