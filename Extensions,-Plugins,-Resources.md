@@ -132,8 +132,8 @@ Widgets
 Frameworks
 ==========
 
-### Brunch with Coffee
-* [[http://brunchwithcoffee.com]] - provides a powerful, rails-like directory structure & includes great "wheels" (eco, stitch, jasmine)
+### Brunch
+* [[http://brunch.io]] - provides a powerful, rails-like directory structure & includes great "wheels" (eco, stitch, jasmine)
 
 ### Capt by Ben Nolan
 * [[http://bennolan.com/2010/12/13/capt-a-tool-for-backbone.html]]
