@@ -300,3 +300,16 @@ The following is a list of companies and projects using Backbone.js in productio
    * Sass [[http://sass-lang.com/]]
    * NodeInterval [[https://github.com/krunkosaurus/NodeInterval]]
    * Django
+
+## G Adventures Booking
+* _Link:_ [[http://www.gadventures.com/trips/costa-rica-quest/CRQ/2012/pricing/]] (Example trip, available everywhere)
+* _Description_: We wanted a responsive booking tool that allowed us to condense a many-step process into a dynamic single-step one. Heavily reliant on Backbone.js to update the workflow, maintain state, update with fresh feed data, and glue it all together for final validation on the server.
+* _Authors:_
+   * **Craig Nagy** [[https://github.com/Nagyman]]
+   * **Bartek Ciszkowski** [[https://github.com/bartek]]
+   * **Jason Peddle** [[https://github.com/jwpeddle]]
+* _Company:_ [[http://gadventures.com]]
+* _Other Technologies Used:_
+  * Underscore.js
+  * celery
+  * Django
