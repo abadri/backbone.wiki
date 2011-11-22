@@ -34,7 +34,7 @@
 
 ### Brunch Colors
 * Demo: [[http://brunch-colors.com/]]
-* Source: [[https://github.com/brunch/brunch-examples/tree/master/brunch_colors_game]]
+* Source: [[https://github.com/janmonschke/Brunch-colors/tree/master/_attachments/brunch/src/app]]
 
 ### Grizzly - a Google wave clone using only backbone.js and couchdb.
 * Source: [[https://github.com/pyronicide/backbone.couchdb.js/tree/master/examples/grizzly]]
