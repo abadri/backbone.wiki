@@ -72,10 +72,22 @@ Relations
 View
 ====
 
-### Synapse (Key-Value Observing for Backbone)
-* Hooks to support observing and syncing between models and DOM elements.
+### Synapse
+
+* Data binding between any object, bundled support for Backbone views, models,
+jQuery (and thus DOM elements or via CSS selectors), Zepto and plain objects
+(plain objects can only observe)
+* Use `new Synapse(object)` to return a Synapse object or leave off the `new` and
+it will return the `object` with `observe`, `notify` and `sync` methods for more
+transparent usage.
+* Define your own hooks for custom behavior or to support other types of objects
+    * Minimal example: https://github.com/bruth/synapse/blob/master/src/synapse/hooks/object.coffee
+    * Robust example: https://github.com/bruth/synapse/blob/master/src/synapse/hooks/jquery.coffee
+    * Docs here: https://github.com/bruth/synapse/blob/master/src/synapse/hooks/README.md
+    * Register your hooks `Synapse.addHooks(hook1, hook2, hook3, ...)`
 * Source: https://github.com/bruth/synapse
 * Examples: http://bruth.github.com/synapse/examples/
+* Interactive Demo: http://jsfiddle.net/bruth/bufeK/
 
 ### Backbone.ModelBinding
 
