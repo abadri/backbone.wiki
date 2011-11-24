@@ -95,8 +95,9 @@ transparent usage.
     * Robust example: https://github.com/bruth/synapse/blob/master/src/synapse/hooks/jquery.coffee
     * Docs here: https://github.com/bruth/synapse/blob/master/src/synapse/hooks/README.md
     * Register your hooks `Synapse.addHooks(hook1, hook2, hook3, ...)`
+
 * Source: https://github.com/bruth/synapse
-* Examples: http://bruth.github.com/synapse/examples/
+* Docs & Examples: http://bruth.github.com/synapse/docs/
 * Interactive Demo: http://jsfiddle.net/bruth/bufeK/
 
 ### Backbone.ModelBinding
