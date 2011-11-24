@@ -14,6 +14,11 @@ Get the code and read the documentation:
 
 * [[https://github.com/iVariable/Backbone.actAs.Mementoable]]
 
+### Backbone.actAs.Configurable
+Simple helpers to configure your models from one configuration object.
+
+* [[https://github.com/iVariable/Backbone.actAs.Configurable]]
+
 ### Backbone.Articulation
 * Provides per-attribute serialization and deserialization (using Underscore-Awesomer's _.toJSON and _.parseJSON functions).
 * Useful for client-side localized string lookups, custom Date storage (for CouchDB views), attribute validations, and much more!
