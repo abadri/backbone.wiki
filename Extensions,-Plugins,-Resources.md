@@ -82,6 +82,12 @@ Relations
 View
 ====
 
+### LayoutManager
+
+* A manager for templates & layouts in Backbone.js
+* Source: https://github.com/tbranyen/backbone.layoutmanager
+* Screencast: http://tbranyen.com/post/announcing-backbonejs-layoutmanager
+
 ### Synapse
 
 * Data binding between any object, bundled support for Backbone views, models,
