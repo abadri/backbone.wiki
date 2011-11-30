@@ -1,5 +1,7 @@
 This code below will give you functionality described in https://github.com/documentcloud/backbone/pull/668
 
+It's unfortunate that we have to override the getFragment method but because of a frament uri decoding issue, it is necessary.  In the future, it may not be necessary.
+
     (function() {
     
     var queryStringParam = /^\?(.*)/;
