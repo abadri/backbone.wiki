@@ -190,3 +190,7 @@ Other
 
 ### Backbone (adapted for MooTools)
 * [[https://github.com/jeromegn/backbone-mootools]]
+
+### Backbone-Factory
+* Easily create Backbone models in unit tests.
+* [[https://github.com/SupportBee/Backbone-Factory]]
