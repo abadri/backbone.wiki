@@ -158,6 +158,13 @@ Widgets
 * Annotated Source: [[http://bergie.github.com/VIE/]]
 
 
+Routing
+=======
+
+### jQuery Mobile Routing
+* [[https://github.com/azicchetti/jquerymobile-router]] - a replacement for Backbone's routing, which is compatible with jQuery Mobile
+
+
 Frameworks
 ==========
 
