@@ -331,3 +331,15 @@ The following is a list of companies and projects using Backbone.js in productio
   * less
   * jquery
   * mysql
+
+## ImplantLink by InVivoLink
+* _Link:_ [[http://www.implantlink.com]]
+* _Company:_ [[http://www.invivolink.com/]]
+* _Authors:_
+    * **Riley Strong** [[https://github.com/strongriley]]
+* _Description:_ ImplantLink is a patient portal and clinical outreach platform designed just for orthopedic patients. Physicians are able to send surveys and questionnaires before and after patients' surgery, helping measure their outcome over time. Patients can view content tailored just to them, such as the implants they have.
+* _Other Technologies Used:_
+   * rApp
+   * jQuery
+   * Mustache.js
+ 
