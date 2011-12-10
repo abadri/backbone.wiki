@@ -106,3 +106,5 @@
     * [Partie II : Backbone.sync](http://k33g.github.com/2011/08/10/BB-2-MODELS-COLLECTIONS-BB-SYNC.html)
     * [Partie III : Backbone.View](http://k33g.github.com/2011/08/14/BB-3-VIEWS.html)
     * [Partie IV : Backbone.Router](http://k33g.github.com/2011/08/20/BB-4-ROUTER.html)
+* [Organiser son code Backbone JS en modules](http://www.atinux.fr/2011/12/10/organiser-son-code-backbone-js-en-modules/)
+    * [Démonstration](http://www.atinux.fr/demos/personnages/)
