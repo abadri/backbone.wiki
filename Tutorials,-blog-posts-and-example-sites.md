@@ -52,6 +52,7 @@
  * Sample : [[https://github.com/k33g/ossicle/blob/master/index-bb-github-api.html]]
 
 ## Tutorials and Blog Posts
+* Part 1: Backbone.js + Require.js – [developer.teradata.com](http://developer.teradata.com/blog/jasonstrimpel/2011/12/part-1-backbone-js-require-js)
 * Backbone.js and socket.io – [developer.teradata.com](http://developer.teradata.com/blog/jasonstrimpel/2011/11/backbone-js-and-socket-io)
 * Organizing Your Backbone.js Application With Modules – [weblog.bocoup.com](http://weblog.bocoup.com/organizing-your-backbone-js-application-with-modules)
 * Backbone and jquery mobile – [bennolan.com](http://bennolan.com/2010/11/23/backbone-and-jquery-mobile.html)
