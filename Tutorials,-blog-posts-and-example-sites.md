@@ -13,6 +13,12 @@
 * Demo: [[http://cloudedit.jamesyu.org/]]
 * Source: [[https://github.com/jamesyu/CloudEdit]]
 
+### Wine Cellar App by Christophe Coenraets
+* Tutorial: [Part 1: Getting Started](http://coenraets.org/blog/2011/12/backbone-js-wine-cellar-tutorial-part-1-getting-started/), 
+[Part 2: CRUD](http://coenraets.org/blog/2011/12/backbone-js-wine-cellar-tutorial-%E2%80%94-part-2-crud/), [Part 3: Deep Linking and Application States](http://coenraets.org/blog/2011/12/backbone-js-wine-cellar-tutorial-%E2%80%94-part-3-deep-linking-and-application-states/) 
+* Demo: [[http://www.coenraets.org/backbone-cellar/part3/]]
+* Source: [[https://github.com/ccoenraets/backbone-cellar]]
+
 ### Backbone Mobile Example by Ben Nolan
 * Tutorial: [[http://bennolan.com/2010/11/24/backbone-jquery-demo.html]]
 * Demo: [[http://bennolan.com/science/backbone-mobile/]]
