@@ -190,6 +190,10 @@ Frameworks
 Other
 =====
 
+### Cleaning Up And Preventing Memory Leaks With Your Views
+* [[http://lostechies.com/derickbailey/2011/09/15/zombies-run-managing-page-transitions-in-backbone-apps/]]
+
+
 ### Thingy-Client
 * Tiddlywiki-like client for managing topical content.  MongoDB back end.
 * Work in progress. Feedback welcome.
