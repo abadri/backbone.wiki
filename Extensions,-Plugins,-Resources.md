@@ -88,6 +88,16 @@ View
 * Source: https://github.com/tbranyen/backbone.layoutmanager
 * Screencast: http://tbranyen.com/post/announcing-backbonejs-layoutmanager
 
+### Backbone.Marionette
+
+Make your BackboneJS apps dance with a composite application structure!
+
+* Better application startup structure through application initializers
+* Built in event aggregator, for convenient application level events
+* RegionManagers to properly display / remove view instances, including memory leak cleanup
+* Source: https://github.com/derickbailey/backbone.marionette
+* Reference application: http://bbclonemail.heroku.com
+
 ### Synapse
 
 * Data binding between any object, bundled support for Backbone views, models,
