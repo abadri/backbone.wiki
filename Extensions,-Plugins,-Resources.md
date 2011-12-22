@@ -200,7 +200,7 @@ Frameworks
 Other
 =====
 
-### RSS/ATOM Feeds for `Backbone.Collection`
+### RSS/ATOM Feeds for Collections
 * [[https://github.com/kendagriff/Backbone.jFeed]]
 
 ### Cleaning Up And Preventing Memory Leaks With Your Views
