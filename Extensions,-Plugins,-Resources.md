@@ -200,9 +200,6 @@ Frameworks
 Other
 =====
 
-### Backbone.jFeed: RSS/ATOM Feeds for Collections
-* [[https://github.com/kendagriff/backbone.jfeed]]
-
 ### Cleaning Up And Preventing Memory Leaks With Your Views
 * [[http://lostechies.com/derickbailey/2011/09/15/zombies-run-managing-page-transitions-in-backbone-apps/]]
 
