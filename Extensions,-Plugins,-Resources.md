@@ -68,6 +68,10 @@ Storage
 * Get and set local variables that won't persist on save() calls
 * [[https://github.com/jrs2ea/backbone.slet]]
 
+### Backbone.SharePoint
+* Work with SharePoint items and list as Backbone Models and Collections.
+* [[https://github.com/lstak/Backbone.SharePoint]] 
+
 Relations
 ---------
 
