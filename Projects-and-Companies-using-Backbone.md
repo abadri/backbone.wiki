@@ -343,3 +343,15 @@ The following is a list of companies and projects using Backbone.js in productio
    * jQuery
    * Mustache.js
  
+## QuikCV
+* _Link:_ [[http://www.quikcv.com]]
+* _Authors:_
+    * **Yomi Colledge** [[http://github.com/baphled]]
+* _Description:_ QuikCV is a simple to use CV management tool that allows users to quick and easily create and manage their online CV.
+* _Other Technologies Used:_
+   * Ruby on Rails
+   * jQuery and jQuery UI
+   * Sass
+   * backbone-rails
+   * CoffeeScript
+   * MongoDB
