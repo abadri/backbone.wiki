@@ -25,12 +25,19 @@ Simple helpers to configure your models from one configuration object.
 * [[https://github.com/kmalakoff/backbone-articulation]]
 * [[https://github.com/kmalakoff/underscore-awesomer]]
 
-### Backbone.Validation
+### Backbone.Validations
 
 * Declarative per-attribute validations
 * Subscribe to error events per error (i.e. 'error:name')
 * Maintains original interface.
 * [[http://github.com/n-time/backbone.validations]]
+
+### Backbone.Validation
+
+* Validations are declared on the model
+* Conventionally updates your html with error classes and error messages
+* Easy to extend with custom validators
+* [[http://github.com/thedersen/backbone.validation]]
 
 ### Backbone.ModelRef
 * Lets you build your views while you wait for models to load.
