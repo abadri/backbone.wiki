@@ -25,6 +25,24 @@ The following is a list of companies and projects using Backbone.js in productio
    * Eco
    * Cinco
 
+## Sudoku Quest
+* _Link:_ [[http://apps.facebook.com/sudokuquest/?ref=backbone_wiki]]
+* _Description_: Sudoku Quest is a game of Sudoku written using backbone.js. The game features 10 islands which the players have to cross playing increasingly difficulty sudoku puzzles and also have to take the help of their friends.
+* _Authors:_
+   * **Ramprasad Rajendran** [[https://github.com/rampr]]
+   * **Deepan Chakravarthy** [[https://github.com/codeshepherd]]
+   * **Anon Ray** [[https://github.com/ecthiender]]
+   * **Abhinav Singh** [[https://github.com/abhniec]]
+   * **Vignesh Nandha Kumar** [[https://github.com/vikynandha]]
+* _Company:_ [[http://hashcube.com]]
+* _Other Technologies Used:_
+  * Underscore.js
+  * php
+  * SoundManager 2 
+  * less
+  * jquery
+  * mysql
+
 ## TileMill by MapBox
 * _Link:_ [[http://mapbox.github.com/tilemill/]]
 * _Company:_ [[http://mapbox.com/]]
@@ -313,24 +331,6 @@ The following is a list of companies and projects using Backbone.js in productio
   * Underscore.js
   * celery
   * Django
-
-## Sudoku Quest
-* _Link:_ [[http://apps.facebook.com/sudokuquest/?ref=backbone_wiki]]
-* _Description_: Sudoku Quest is a game of Sudoku written using backbone.js. The game features 10 islands which the players have to cross playing increasingly difficulty sudoku puzzles and also have to take the help of their friends.
-* _Authors:_
-   * **Ramprasad Rajendran** [[https://github.com/rampr]]
-   * **Deepan Chakravarthy** [[https://github.com/codeshepherd]]
-   * **Anon Ray** [[https://github.com/ecthiender]]
-   * **Abhinav Singh** [[https://github.com/abhniec]]
-   * **Vignesh Nandha Kumar** [[https://github.com/vikynandha]]
-* _Company:_ [[http://hashcube.com]]
-* _Other Technologies Used:_
-  * Underscore.js
-  * php
-  * SoundManager 2 
-  * less
-  * jquery
-  * mysql
 
 ## ImplantLink by InVivoLink
 * _Link:_ [[http://www.implantlink.com]]
