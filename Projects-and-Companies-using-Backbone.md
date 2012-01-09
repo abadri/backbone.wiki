@@ -355,3 +355,14 @@ The following is a list of companies and projects using Backbone.js in productio
    * backbone-rails
    * CoffeeScript
    * MongoDB
+
+## Jobcast.net
+* _Link:_ [[http://www.jobcast.net]]
+* _Authors:_
+    * **Johnny Oshika** [[https://github.com/johnnyo5]]
+    * **Leif Parker** [[http://leifparker.com/]]
+* _Description:_ Jobcast.net is a free recruitment app for companies to advertise their job postings on their Facebook Pages. The app allows Facebook Page administrators to post jobs, share jobs on social networks, and manage their candidates directly from within Facebook.  It relies heavily on Backbone for model and view management, as well as routers for state management.  Backbone made it easy to build a rich and responsive web app while only requiring the server to expose a multi-purpose REST-based API.
+* _Other Technologies Used:_
+   * ASP.NET MVC
+   * jQuery and jQuery UI
+   * Underscore
