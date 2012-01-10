@@ -28,7 +28,7 @@ Simple helpers to configure your models from one configuration object.
 ### Backbone.Validations
 
 * Declarative per-attribute validations
-* Subscribe to error events per error (i.e. 'error:name')
+* Subscribe to error events per attribute (i.e. 'error:name')
 * Maintains original interface.
 * [[http://github.com/n-time/backbone.validations]]
 
