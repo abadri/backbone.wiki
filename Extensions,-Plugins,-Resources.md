@@ -90,6 +90,14 @@ Relations
 * Get and set relations (one-to-one, one-to-many, many-to-one) for Backbone models
 * [[https://github.com/PaulUithol/Backbone-relational]]
 
+Collection
+====
+
+### nesting.js
+Simple helper function that makes it easy to work with nested Backbone collections
+
+* Source: https://gist.github.com/1610397
+
 View
 ====
 
