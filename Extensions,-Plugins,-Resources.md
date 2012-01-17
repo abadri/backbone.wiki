@@ -193,6 +193,9 @@ Routing
 ### jQuery Mobile Routing
 * [[https://github.com/azicchetti/jquerymobile-router]] - a replacement for Backbone's routing, which is compatible with jQuery Mobile
 
+### Before/After Filters
+* [[https://github.com/danharper/backbone_filters]] - provide Rails-like before & after filters on your Routers; especially useful for user access control
+
 
 Frameworks
 ==========
