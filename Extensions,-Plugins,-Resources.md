@@ -200,6 +200,9 @@ Routing
 Frameworks
 ==========
 
+### Backbone.CQRS
+* [[https://github.com/jamuhl/backbone.CQRS]] - Backbone extension to provide CQRS integration down to clientside
+
 ### Brunch
 * [[http://brunch.io]] - provides a powerful, rails-like directory structure & includes great "wheels" (eco, stitch, jasmine)
 
