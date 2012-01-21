@@ -57,6 +57,10 @@
  * Source : [[https://github.com/k33g/ossicle/blob/master/js/backbone.sync/backbone-sync-github.js]]
  * Sample : [[https://github.com/k33g/ossicle/blob/master/index-bb-github-api.html]]
 
+### Backbone Hangman
+* Demo: [[http://trivektor.wordpress.com/2012/01/15/redo-the-classic-hangman-game-with-a-new-approach-backbone-js/]]
+* Source: [[http://trivektor.wordpress.com/2012/01/15/redo-the-classic-hangman-game-with-a-new-approach-backbone-js/]]
+
 ## Tutorials and Blog Posts
 * Backbone Fundamentals (an open-source book) [addyosmani.github.com](https://github.com/addyosmani/backbone-fundamentals)
 * Part 1: Backbone.js + Require.js – [developer.teradata.com](http://developer.teradata.com/blog/jasonstrimpel/2011/12/part-1-backbone-js-require-js)
@@ -100,7 +104,6 @@
 * Building a shared calendar with Backbone.js and FullCalendar: A step-by-step tutorial - [shinetech.com](http://blog.shinetech.com/2011/08/05/building-a-shared-calendar-with-backbone-js-and-fullcalendar-a-step-by-step-tutorial/)
 * How to switch views with Backbone.js – [blog.viison.com](http://blog.viison.com/post/11097185009/how-to-switch-views-using-backbonejs)
 * Backbone.js Screencast - Introduction and Views - [joeybeninghove.com](http://joeybeninghove.com/2011/08/16/backbone-screencast-introduction-views)
-* Redo the classic Hangman game with a new approach: Backbone JS - [trivektor.wordpress.com](http://trivektor.wordpress.com/2012/01/15/redo-the-classic-hangman-game-with-a-new-approach-backbone-js/)
 
 ## In other languages
 
