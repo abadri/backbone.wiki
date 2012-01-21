@@ -58,8 +58,9 @@
  * Sample : [[https://github.com/k33g/ossicle/blob/master/index-bb-github-api.html]]
 
 ### Backbone Hangman
-* Demo: [[http://trivektor.wordpress.com/2012/01/15/redo-the-classic-hangman-game-with-a-new-approach-backbone-js/]]
-* Source: [[http://trivektor.wordpress.com/2012/01/15/redo-the-classic-hangman-game-with-a-new-approach-backbone-js/]]
+* Demo: [[http://backbone-hangman.heroku.com/]]
+* Source: [[https://github.com/trivektor/Backbone-Hangman]]
+* Tutorial: [[http://trivektor.wordpress.com/2012/01/15/redo-the-classic-hangman-game-with-a-new-approach-backbone-js/]]
 
 ## Tutorials and Blog Posts
 * Backbone Fundamentals (an open-source book) [addyosmani.github.com](https://github.com/addyosmani/backbone-fundamentals)
