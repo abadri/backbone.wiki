@@ -98,6 +98,10 @@ Simple helper function that makes it easy to work with nested Backbone collectio
 
 * Source: https://gist.github.com/1610397
 
+### Query API for Backbone Collections
+* Search for models using an API similar to MongoDB
+* Github: [[https://github.com/davidgtonge/backbone_query]]
+
 View
 ====
 
