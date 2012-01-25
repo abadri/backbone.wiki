@@ -1,3 +1,24 @@
+Dependencies
+------------
+
+### Underscore.js
+
+Backbone's only hard dependency. [[http://underscorejs.org]]
+
+### JSON2.js
+
+Needed if you'd like to parse and serialize JSON in older browsers (read Internet Explorer) [[https://github.com/douglascrockford/JSON-js]]
+
+### jQuery
+
+Recommended for DOM manipulation and Ajax. [[http://jquery.com]]
+
+### Zepto
+
+Recommended as a jQuery alternative for mobile apps [[http://zeptojs.com]]
+
+
+
 Model
 -----
 
@@ -203,6 +224,9 @@ Routing
 
 Frameworks
 ==========
+
+### Backbone Boilerplate
+* [[https://github.com/tbranyen/backbone-boilerplate]] - A set of best practices and utilities for building Backbone.js applications 
 
 ### Backbone.CQRS
 * [[https://github.com/jamuhl/backbone.CQRS]] - Backbone extension to provide CQRS integration down to clientside
