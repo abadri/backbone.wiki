@@ -253,7 +253,10 @@ Frameworks
 Other
 =====
 
-### Backbone.jFeed: RSS/ATOM Feeds for Collections
+### Backbone.Analytics: Drop-In Google Analytics For Backbone's Router
+* [[https://github.com/kendagriff/backbone.analytics]]
+
+### Backbone.jFeed: RSS/ATOM Feeds For Collections
 * [[https://github.com/kendagriff/backbone.jfeed]]
 
 ### Cleaning Up And Preventing Memory Leaks With Your Views
