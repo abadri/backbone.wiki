@@ -22,6 +22,12 @@ Recommended as a jQuery alternative for mobile apps [[http://zeptojs.com]]
 Model
 -----
 
+### Backbone-Nested
+
+A plugin to make Backbone keep track of nested attributes.
+
+* [http://afeld.github.com/backbone-nested/]
+
 ### Backbone.Memento
 
 Create undo points to store / restore your model's state.
