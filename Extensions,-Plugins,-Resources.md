@@ -190,6 +190,15 @@ Knockout bindings for Backbone.js models and collections.
 * Github: [[https://github.com/kmalakoff/knockback]]
 * jsFiddle sample: [[http://jsfiddle.net/kmalakoff/QSkpv/]]
 
+### Backbone on the Couch
+
+A little plugin for use in leanback apps, where someone is sat on the couch using a remote control to use your app.
+
+* Simple use - keypad.bind("key:up", function(){//do something on up});
+* Events can be triggered on anything that extends Backbone.Events
+* Extensible to capture other key events
+* [[http://tomphilip.me/index.php/backbone-on-the-couch/]]
+
 Templates
 ---------
 
