@@ -288,3 +288,9 @@ Other
 ### Backbone-Factory
 * Easily create Backbone models in unit tests.
 * [[https://github.com/SupportBee/Backbone-Factory]]
+
+
+### Backbone.StateMachine
+* Make a finite-state machine out of any object.
+* Backbone stateful views.
+* [[https://github.com/sebpiq/backbone.statemachine]]
