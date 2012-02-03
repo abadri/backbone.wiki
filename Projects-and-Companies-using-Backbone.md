@@ -376,3 +376,9 @@ The following is a list of companies and projects using Backbone.js in productio
    * Ruby on Rails
    * Node.js
    * Redis
+
+
+## PagerDuty
+* _Link:_ [[http://www.pagerduty.com]] 
+* _Description:_ PagerDuty is re-writing their web application (that manages on-call alerting and scheduling for IT teams) to use a standard public API rendered with Backbone.js
+* _Authors:_ [Ian](https://github.com/ienders) & [Simon](https://github.com/smathieu) 
