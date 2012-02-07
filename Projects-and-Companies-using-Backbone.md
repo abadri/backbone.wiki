@@ -382,3 +382,11 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Link:_ [[http://www.pagerduty.com]] 
 * _Description:_ PagerDuty is re-writing their web application (that manages on-call alerting and scheduling for IT teams) to use a standard public API rendered with Backbone.js
 * _Authors:_ [Ian](https://github.com/ienders) & [Simon](https://github.com/smathieu) 
+
+
+
+## HNterest
+* _Link:_ [[http://hnterest.com]] 
+* _Description:_ HNterest.com uses Backbone.js to collect Hacker News API feeds, [Twitter Bootstrap 2.0](http://bootstrap.io/) for layout design, and [Mustache.js](http://mustache.github.com/) ([[http://icanhazjs.com]]) for rendering template. Design concept inspired by [Pinterest.com](http://pinterest.com/)
+
+* _Author:_ [Bryan](https://github.com/bry4n)
