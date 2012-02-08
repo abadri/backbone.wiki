@@ -390,3 +390,7 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Description:_ HNterest.com uses Backbone.js to collect Hacker News API feeds, [Twitter Bootstrap 2.0](http://bootstrap.io/) for layout design, and [Mustache.js](http://mustache.github.com/) ([[http://icanhazjs.com]]) for rendering template. Design concept inspired by [Pinterest.com](http://pinterest.com/)
 
 * _Author:_ [Bryan](https://github.com/bry4n)
+
+## ToolPart Team
+* _Link:_ [[http://www.toolpart.hu]] 
+* _Description:_ At ToolPart Team we use backbone for any not minimalistic client side javascript coding. Moreover, we try to use it as a server-side package for a [Node.js](http://nodejs.org) based game. You can follow the game development at [our feature blog](http://jatek.toolpart.hu).
