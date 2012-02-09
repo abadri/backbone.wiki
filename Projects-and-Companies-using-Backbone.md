@@ -394,3 +394,18 @@ The following is a list of companies and projects using Backbone.js in productio
 ## ToolPart Team
 * _Link:_ [[http://www.toolpart.hu]] 
 * _Description:_ At ToolPart Team we use backbone for any not minimalistic client side javascript coding. Moreover, we try to use it as a server-side package for a [Node.js](http://nodejs.org) based game. You can follow the game development at [our feature blog](http://jatek.toolpart.hu).
+
+
+## Airbnb Mobile 
+* _Link:_ [[http://m.airbnb.com]]
+* _Company:_ Airbnb [[http://airbnb.com/]]
+* _Description:_ Airbnb used Backbone.js and CoffeeScript to quickly build the new Airbnb mobile website in 2 months. You can discover and book unique spaces in 19,000+ cities in 192 countries right from your phone. 
+* _Authors:_
+   * **Harrison Shoff** [[https://github.com/h4rry]] [[http://twitter.com/hshoff]]
+   * **Dave Augustine** [[https://github.com/daveaugustine]] [[http://twitter.com/daveaugustine]]
+   * **Andrew Vilcsak** [[https://github.com/vilcsak]] [[http://twitter.com/vilcsak]]
+* _Other Technologies Used:_
+   * CoffeeScript
+   * Handlebars
+   * SASS
+   * Backpack.js
