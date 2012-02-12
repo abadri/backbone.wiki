@@ -49,6 +49,13 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Description:_ DocumentCloud's fellow Knight Foundation News Challenge winners, MapBox, created an open-source map design studio with Backbone.js: TileMill. TileMill lets you manage map layers based on shapefiles and rasters, and edit their appearance directly in the browser with the Carto styling language.
 * _Other Technologies Used:_
    * Carto Styling Language
+
+## Bookmarkly by Dan Grossman
+* _Link:_ [[http://bookmarkly.com/]]
+* _Company:_ [[http://www.awio.com/]]
+* _Description:_ Bookmarkly is a visual bookmark organizer with tagging and search that can import from all major browsers.
+* _Other Technologies Used:_
+   * Node.js
  
 ## autohaus24.de
 * _Link:_ [[http://www.autohaus24.de]]
