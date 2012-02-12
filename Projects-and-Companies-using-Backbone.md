@@ -423,3 +423,13 @@ The following is a list of companies and projects using Backbone.js in productio
    * Underscore
    * OOCSS
    * PHP + Yii framework
+
+## Advanced Poker Clock
+* _Link:_ [[http://pokerclock.herokuapp.com]] 
+* _Description:_ Fully customizable free poker tournament manager, which works on all the platforms and doesn't require any plugins or installation. Most complete statistics for rounds, blinds, chips, players and prizes.
+* _Author:_
+   * **Dmitry Zhelnin** [[https://github.com/whitered]]
+* _Other Technologies Used:_
+   * CoffeeScript
+   * Ruby on Rails
+   * Twitter Bootstrap
