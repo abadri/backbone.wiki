@@ -13,6 +13,10 @@
 * Demo: [[http://cloudedit.jamesyu.org/]]
 * Source: [[https://github.com/jamesyu/CloudEdit]]
 
+### Bookmarkly by Dan Grossman
+* Demo: [[http://bookmarkly.com/]]
+* Source: [[https://github.com/dangrossman/Bookmarkly]]
+
 ### Wine Cellar App by Christophe Coenraets
 * Tutorial: [Part 1: Getting Started](http://coenraets.org/blog/2011/12/backbone-js-wine-cellar-tutorial-part-1-getting-started/), 
 [Part 2: CRUD](http://coenraets.org/blog/2011/12/backbone-js-wine-cellar-tutorial-part-2-crud/), [Part 3: Deep Linking and Application States](http://coenraets.org/blog/2011/12/backbone-js-wine-cellar-tutorial-part-3-deep-linking-and-application-states/) 
