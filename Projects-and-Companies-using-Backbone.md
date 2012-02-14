@@ -444,3 +444,10 @@ The following is a list of companies and projects using Backbone.js in productio
    * CoffeeScript
    * Ruby on Rails
    * Twitter Bootstrap
+
+## Backbone Module for Drupal
+* _Link:_ [[http://drupal.org/project/backbone]]
+* _Description:_ The Backbone module provides a foundation for the development of Backbone.js apps with Drupal. It contains classes for working with Drupal nodes, node listings and views in Backbone Apps, with more to come. Backbone's model/collection interface maps onto Drupal's node/view architecture transparently...it's a marriage made in web development heaven.
+* _Other Technologies Used:_
+   * [Drupal](http://drupal.org/)
+   * [QUnit](http://docs.jquery.com/QUnit)
