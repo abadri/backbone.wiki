@@ -74,6 +74,10 @@ Simple helpers to configure your models from one configuration object.
 Pretty much just a collection and model id reference. Simple, but useful.  
 * [[https://github.com/kmalakoff/backbone-modelref]]
 
+### workflow.js
+
+* Finite-state machine (FSM) for for Backbone.Model. Elegant syntax, and very short. Patterned after the Ruby [workflow gem](https://github.com/geekq/workflow).
+* [[https://github.com/kendagriff/workflow.js]]
 
 Storage
 -------
