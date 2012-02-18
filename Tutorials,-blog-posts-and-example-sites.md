@@ -36,7 +36,6 @@
 
 ### nodechat.js – Using node.js, backbone.js, socket.io, and redis to make a real time chat app
 * Tutorial: [[http://fzysqr.com/2011/02/28/nodechat-js-using-node-js-backbone-js-socket-io-and-redis-to-make-a-real-time-chat-app/]]
-* Demo: [[http://fzysqr.no.de:8000/]]
 * Source: [[https://github.com/jslatts/nodechat]]
 
 ### Backbone, Express, Mongoose and SocketIO
