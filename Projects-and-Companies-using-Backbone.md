@@ -451,3 +451,7 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Other Technologies Used:_
    * [Drupal](http://drupal.org/)
    * [QUnit](http://docs.jquery.com/QUnit)
+
+## Cloudnoi.se
+* _Link:_ [[http://cloudnoi.se]]
+* _Description:_ A browser based web radio that fetches Soundcloud popular tracks and generates playlists
