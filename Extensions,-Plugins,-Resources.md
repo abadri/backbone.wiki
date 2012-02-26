@@ -298,3 +298,9 @@ Other
 * Make a finite-state machine out of any object.
 * Backbone stateful views.
 * [[https://github.com/sebpiq/backbone.statemachine]]
+
+
+### Backbone.Shortcuts
+* Defines and dispatches keyboard shortcuts
+* leverages [keymaster.js](https://github.com/madrobby/keymaster)
+* [[https://github.com/bry4n/backbone-shortcuts]]
