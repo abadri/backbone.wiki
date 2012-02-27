@@ -459,3 +459,12 @@ The following is a list of companies and projects using Backbone.js in productio
 ## Cloudnoi.se
 * _Link:_ [[http://cloudnoi.se]]
 * _Description:_ A browser based web radio that fetches Soundcloud popular tracks and generates playlists
+
+
+## Paydirt 
+* _Link:_ [[https://paydirtapp.com]]
+* _Description:_ Online time tracking and invoicing software for browser-based freelancers. Paydirt uses Backbone.js for their time tracker, with the same code shared between the in-app time tracker and the Firefox and Chrome extensions.
+* _Other Technologies Used:_
+   * Ruby on Rails
+   * CoffeeScript
+   * jQuery
