@@ -468,3 +468,12 @@ The following is a list of companies and projects using Backbone.js in productio
    * Ruby on Rails
    * CoffeeScript
    * jQuery
+
+
+## Cloudwords 
+* _Link:_ [[http://www.cloudwords.com]]
+* _Description:_ The Cloudwords Translation Management Automation platform brings ease, transparency, and cost reduction to businesses looking for translation services. Using Backbone.js as the foundation, we've built a modern front-end architecture that is well-structured and delivers a fast and responsive user experience.
+* _Other Technologies Used:_
+   * Underscore.js
+   * Require.js
+   * jQuery
