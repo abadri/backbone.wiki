@@ -477,3 +477,13 @@ The following is a list of companies and projects using Backbone.js in productio
    * Underscore.js
    * Require.js
    * jQuery
+
+
+## Later Dude 
+* _Link:_ [[http://janpunktde.de/later-dude]]
+* _Description:_ Later Dude is a drag and drop based URI remembering tool living on Mac OS X's Dashboard. You just start dragging your item of choice, fire up the dashboard, and drop it on the widget. Later Dude stores a reference to the item for later use.
+* _Author:_
+   * **Jan Raasch** [[https://github.com/janraasch]]
+* _Other Technologies Used:_
+   * Underscore.js
+   * jQuery
