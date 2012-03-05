@@ -111,7 +111,7 @@ Storage
 * [[https://github.com/lstak/Backbone.SharePoint]] 
 
 ### Backbone.SAP
-* Connect Backbone Models and Collections to SAP business data through SAP Gateway.
+* Connect to SAP business data through SAP Gateway.
 * [[https://github.com/lstak/Backbone.SAP]] 
 
 
