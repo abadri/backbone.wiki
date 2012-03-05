@@ -48,6 +48,10 @@
 ### Grizzly - a Google wave clone using only backbone.js and couchdb.
 * Source: [[https://github.com/pyronicide/backbone.couchdb.js/tree/master/examples/grizzly]]
 
+### Bomberman - a multiplayer bomberman clone using backbone.js, node.js, socket.io, sass, canvas
+* Demo: [[http://bit.ly/html5bomb]]
+* Source: [[https://github.com/cri5ti/html5-bomberman]]
+
 ### Very simple backbone site example
 * Demo: [[http://beyondtheclouds.net/Projects/backboneapp]]
 * Source: [[https://github.com/L0stSoul/Training/tree/master/Backboneapp]]
