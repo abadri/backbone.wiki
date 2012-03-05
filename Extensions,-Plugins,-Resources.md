@@ -110,6 +110,11 @@ Storage
 * Work with SharePoint items and list as Backbone Models and Collections.
 * [[https://github.com/lstak/Backbone.SharePoint]] 
 
+### Backbone.SAP
+* Connect Backbone Models and Collections to SAP business data through SAP Gateway.
+* [[https://github.com/lstak/Backbone.SAP]] 
+
+
 Relations
 ---------
 
