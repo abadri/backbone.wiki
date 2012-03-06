@@ -91,6 +91,12 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Author:_
    * **James Yu** [[https://github.com/jamesyu]] [[http://twitter.com/jamesjyu]] [[http://www.jamesyu.org/]];
 
+## Projector PM
+* _Link:_ [[http://www.projectorpm.com/]]
+* _Description:_ Projector is a project management tool built specifically for web developers who freelance or consult for clients. It's our first heavy application that uses a "dumb" backend where the majority of business logic and templating code is client-side.
+* _Author:_
+   * **Brennan Dunn** [[http://twitter.com/brennandunn]]
+
 ## Tzigla
 * _Link:_ [[http://tzigla.com/]]
 * _Description:_ Cristi Balan and Irina Dumitrascu created Tzigla, a collaborative drawing application where artists make tiles that connect to each other to create surreal drawings. Backbone models help organize the code, controllers provide bookmarkable deep links, and the views are rendered with haml.js and Zepto. Tzigla is written in Ruby (Rails) on the backend, and CoffeeScript on the frontend, with Jammit prepackaging the static assets.
