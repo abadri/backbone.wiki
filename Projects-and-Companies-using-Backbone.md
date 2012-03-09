@@ -1,5 +1,21 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Radio Deejay Birthday
+* _Link:_ [[http://www.deejay.it/D5/30-anni-radio-deejay/]]
+* _Video:_ [[http://youtu.be/y0miyepJEJI]]
+* _Company:_ [[http://www.deejay.it/dj/home]]
+* _Description:_ This project uses Facebook and Twitter API to connect users to our application. It allows users to post comments about Radio Deejay and to share them on the social networks.
+* _Authors:_
+   * **Gianluca Guarini** Frontend || Design [[https://twitter.com/#!/gianlucaguarini]]
+   * **Luca La Tegola** Backend || Social Networks Integration [[https://twitter.com/#!/lategolaluca]]
+* _Other Technologies Used:_
+   * jQuery
+   * Underscore.js
+   * Facebook JavaScript SDK
+   * Twitter @Anywhere
+   * PHP
+   * MySQL
+
 ## SQLFiddle
 * _Link:_ [[http://sqlfiddle.com/]] 
 * _Description:_ Application for database developers to build, test and share their SQL quickly.
