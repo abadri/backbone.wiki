@@ -8,6 +8,8 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Authors:_
    * **Gianluca Guarini** Frontend || Design [[https://twitter.com/#!/gianlucaguarini]]
    * **Luca La Tegola** Backend || Social Networks Integration [[https://twitter.com/#!/lategolaluca]]
+   * **Lorenzo Pace** Art Director [[https://twitter.com/#!/lorenzopace]]
+   * **Marco Viganò** Project Manager [[https://twitter.com/#!/Sasha0423]]
 * _Other Technologies Used:_
    * jQuery
    * Underscore.js
