@@ -511,12 +511,3 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Other Technologies Used:_
    * Underscore.js
    * jQuery
-
-## Pacifico Home Online Shop
-* _Link:_ [[https://www.pacificohome.ch]]
-* _Description:_ online shop.
-* _Author:_ Pacifico Home GmbH
-* _Other Technologies Used:_
-   * Ruby, Sinatra, Mustache
-   * CouchDB    
-   * jQuery
