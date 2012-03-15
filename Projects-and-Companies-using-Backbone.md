@@ -520,3 +520,8 @@ The following is a list of companies and projects using Backbone.js in productio
    * Ruby, Sinatra, Mustache
    * CouchDB    
    * jQuery
+
+## Rdio
+* _Link:_ [[http://www.rdio.com]]
+* _Description:_ Rdio lets you listen to millions of songs ad-free wherever you are – on the web and on your phone, even offline.
+* _Author:_ Rdio, Inc.
