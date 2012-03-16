@@ -22,6 +22,18 @@ Recommended as a jQuery alternative for mobile apps [[http://zeptojs.com]]
 Model
 -----
 
+### Backbone Forms
+
+Generate customisable forms from your model schema. Features include custom editors, nested forms, editable lists and validation.
+
+* [https://github.com/powmedia/backbone-forms]
+
+### backbone-deep-model
+
+Improved support for models with nested attributes. Get and set attributes and listen to changes on them using a path, e.g. get('user.address.ln1').
+
+* [https://github.com/powmedia/backbone-deep-model]
+
 ### Backbone-Nested
 
 A plugin to make Backbone keep track of nested attributes.
