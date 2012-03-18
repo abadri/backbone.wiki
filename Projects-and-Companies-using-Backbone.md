@@ -525,3 +525,8 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Link:_ [[http://www.rdio.com]]
 * _Description:_ Rdio lets you listen to millions of songs ad-free wherever you are – on the web and on your phone, even offline.
 * _Author:_ Rdio, Inc.
+
+## Yay!Support
+* _Link:_ [[https://www.yaysupport.com]]
+* _Description:_ Yay!Support is why your customer thinks they're the only one.
+* _Author:_ [Mysterious Trousers, LLC](http://mysterioustrousers.com)
