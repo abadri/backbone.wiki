@@ -37,6 +37,9 @@
 * Demo: [[http://addyosmani.com/resources/backbonegallery/index.php]]
 * Source: [[https://github.com/addyosmani/backbonejs-gallery]]
 
+### Facebook NewsFeed App by Serdar Yildirim
+* Tutorial: [[http://serdaryildirim.net/js/backbone-js-facebook-news-feed-example.html]]
+* Source: [[https://github.com/serdary/backbone-facebook-newsfeed]]
 
 ### nodechat.js – Using node.js, backbone.js, socket.io, and redis to make a real time chat app
 * Tutorial: [[http://fzysqr.com/2011/02/28/nodechat-js-using-node-js-backbone-js-socket-io-and-redis-to-make-a-real-time-chat-app/]]
