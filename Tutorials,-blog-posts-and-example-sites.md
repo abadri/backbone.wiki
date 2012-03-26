@@ -77,6 +77,8 @@
 * Tutorial: [[http://trivektor.wordpress.com/2012/01/15/redo-the-classic-hangman-game-with-a-new-approach-backbone-js/]]
 
 ## Tutorials and Blog Posts
+* Backbone on Rails Part 1 - [railscasts.com/episodes/323-backbone-on-rails-part-1](http://railscasts.com/episodes/323-backbone-on-rails-part-1)
+* Backbone on Rails Part 2 - [railscasts.com/episodes/325-backbone-on-rails-part-2](http://railscasts.com/episodes/325-backbone-on-rails-part-2)
 * Backbone Fundamentals (an open-source book) [addyosmani.github.com](https://github.com/addyosmani/backbone-fundamentals)
 * Part 1: Backbone.js + Require.js – [developer.teradata.com](http://developer.teradata.com/blog/jasonstrimpel/2011/12/part-1-backbone-js-require-js)
 * Part 2: Backbone.js + Require.js, Further Modularization and Just in Time Dependency Loading – [developer.teradata.com](http://developer.teradata.com/blog/jasonstrimpel/2012/01/part-2-backbone-js-require-js-further-modularization-and-just-in-time-dep)
