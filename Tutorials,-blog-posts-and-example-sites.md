@@ -88,7 +88,7 @@
 * Testing Backbone Apps with Jasmine and Sinon – [tinnedfruit.com](http://tinnedfruit.com/2011/03/03/testing-backbone-apps-with-jasmine-sinon.html)
 * Reusing Backbone.js Models on the server with Node.js and Socket.io to Build Real-time Apps – [andyet.net](http://andyet.net/blog/2011/feb/15/re-using-backbonejs-models-on-the-server-with-node/)
 * How to Share Backbone.js models with Node.js – [amir.unoc.net](http://amir.unoc.net/how-to-share-backbonejs-models-with-nodejs)
-* Introducing the Backbone Store – [elfsternberg.com](http://www.elfsternberg.com/2010/12/08/backbonejs-introducing-backbone-store/)
+* Introducing the Backbone Store – [elfsternberg.com](http://www.elfsternberg.com/2011/08/08/backbone-store-version-20-regular-edition/) ([Coffeescript version](http://www.elfsternberg.com/2011/08/22/backbone-store-version-20-backbonejs-coffeescript-haml-stylus-edition/)) ([Demo](http://elfsternberg.com/projects/backbone_store/))
 * Backbone.js demo app with Sinatra backend – [ryandotsmith.heroku.com](http://ryandotsmith.heroku.com/2010/10/a-backbone-js-demo-app-sinatra-backend.html)
 * LiquidMedia - An Intro to Backbone.js –  
 [part1](http://liquidmedia.ca/blog/2011/01/backbone-js-part-1/), 
