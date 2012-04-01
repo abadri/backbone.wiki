@@ -7,6 +7,12 @@
 * Source (annotated): [[http://documentcloud.github.com/backbone/docs/todos.html]]
 * CoffeeScript version (+annotated): [[https://github.com/JasonGiedymin/backbone-todojs-coffeescript]]
 
+### Employee Directory App by Christophe Coenraets
+* [Backbone.js + Twitter Bootstrap](http://coenraets.org/blog/2012/02/sample-app-with-backbone-js-and-twitter-bootstrap/) version 
+* Mobile version: [Backbone.js + jQuery Mobile](http://coenraets.org/blog/2012/03/employee-directory-sample-app-with-backbone-js-and-jquery-mobile/) 
+* Mobile version: [Backbone.js + native-looking iPhone skins](http://coenraets.org/blog/2012/03/crafting-native-looking-ios-apps-with-html-backbone-js-and-phonegap/)
+* Source: [[https://github.com/ccoenraets/backbone-directory]]
+
 ### CloudEdit by James Yu
 * Tutorial: [Part 1](http://www.jamesyu.org/2011/01/27/cloudedit-a-backbone-js-tutorial-by-example/), 
 [Part 2](http://www.jamesyu.org/2011/02/09/backbone.js-tutorial-with-rails-part-2/)
