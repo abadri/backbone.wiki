@@ -530,3 +530,15 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Link:_ [[https://www.yaysupport.com]]
 * _Description:_ Yay!Support is why your customer thinks they're the only one.
 * _Author:_ [Mysterious Trousers, LLC](http://mysterioustrousers.com)
+
+## LeFeed 
+* _Link:_ [[https://www.lefeed.com]]
+* _Description:_ LeFeed is a facebook news feed organizer and recommendation application.
+It uses ANN algorithms to organize users news feed and creates recommended contents for the user by using Collaborative Filtering techniques.
+* _Author:_ [Serdar Yildirim](http://serdaryildirim.com)
+* _Other Technologies Used:_
+   * Ruby on Rails 3.2
+   * CoffeeScript
+   * Underscore.js
+   * jQuery
+   * Sass
