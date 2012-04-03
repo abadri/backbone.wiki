@@ -532,7 +532,7 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Author:_ [Mysterious Trousers, LLC](http://mysterioustrousers.com)
 
 ## LeFeed 
-* _Link:_ [[https://www.lefeed.com]]
+* _Link:_ [[http://www.lefeed.com]]
 * _Description:_ LeFeed is a facebook news feed organizer and recommendation application.
 It uses ANN algorithms to organize users news feed and creates recommended contents for the user by using Collaborative Filtering techniques.
 * _Author:_ [Serdar Yildirim](http://serdaryildirim.com)
