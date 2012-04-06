@@ -211,6 +211,13 @@ Knockout bindings for Backbone.js models and collections.
 * Github: [[https://github.com/kmalakoff/knockback]]
 * jsFiddle sample: [[http://jsfiddle.net/kmalakoff/QSkpv/]]
 
+### Backbone.ModelBinder.js 
+
+Very simple and flexible model binding for backbone. The binding mechanism is very similar to backbone's event block syntax - simple JQuery.
+
+* Handles nested views, partial view binding, formatting, type conversion and binding to arbitrary html attributes.
+* Github: [[https://github.com/theironcook/Backbone.ModelBinder]]
+
 ### Backbone on the Couch
 
 A little plugin for use in leanback apps, where someone is sat on the couch using a remote control to use your app.
