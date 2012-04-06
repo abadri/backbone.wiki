@@ -280,9 +280,6 @@ Frameworks
 ### Capt by Ben Nolan
 * [[http://bennolan.com/2010/12/13/capt-a-tool-for-backbone.html]]
 
-### Cinco
-* 37Signals framework based on Backbone.js. Still unreleased.
-
 ### Mixin.js
 * Provides mixin classes for a local collections (not stored on a server) and for mixing Backbone.Events into any class (including a check if they are mixed-in).
 * Provides a facility to use Backbone.Events trigger('destroy') to do memory cleanup instead of a destroy method (event-based instance life-cycles).  
