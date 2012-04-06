@@ -132,6 +132,7 @@
 
 ### Russian
 
+* Русская версия документации Backbone.js [backbonejs.ru](http://backbonejs.ru/)
 * Написание сложных интерфейсов с Backbone.js [habrahabr.ru](http://habrahabr.ru/blogs/javascript/118782/)
 
 ### French
