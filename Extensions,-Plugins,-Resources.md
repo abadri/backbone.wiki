@@ -269,7 +269,7 @@ Frameworks
 ==========
 
 ### Backbone Boilerplate
-* [[https://github.com/tbranyen/backbone-boilerplate]] - A set of best practices and utilities for building Backbone.js applications 
+* [[https://github.com/backbone-boilerplate/backbone-boilerplate]] - A set of best practices and utilities for building Backbone.js applications 
 
 ### Backbone.CQRS
 * [[https://github.com/jamuhl/backbone.CQRS]] - Backbone extension to provide CQRS integration down to clientside
