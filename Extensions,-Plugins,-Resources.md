@@ -26,19 +26,19 @@ Model
 
 Generate customisable forms from your model schema. Features include custom editors, nested forms, editable lists and validation.
 
-* [https://github.com/powmedia/backbone-forms]
+* [[https://github.com/powmedia/backbone-forms]]
 
 ### backbone-deep-model
 
 Improved support for models with nested attributes. Get and set attributes and listen to changes on them using a path, e.g. get('user.address.ln1').
 
-* [https://github.com/powmedia/backbone-deep-model]
+* [[https://github.com/powmedia/backbone-deep-model]]
 
 ### Backbone-Nested
 
 A plugin to make Backbone keep track of nested attributes.
 
-* [http://afeld.github.com/backbone-nested/]
+* [[http://afeld.github.com/backbone-nested/]]
 
 ### Backbone.Memento
 
