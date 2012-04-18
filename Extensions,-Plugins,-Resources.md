@@ -144,7 +144,7 @@ Collection
 ### nesting.js
 Simple helper function that makes it easy to work with nested Backbone collections
 
-* Source: https://gist.github.com/1610397
+* Source: [[https://gist.github.com/1610397]]
 
 ### Query API for Backbone Collections
 * Search for models using an API similar to MongoDB
@@ -166,8 +166,8 @@ Make your BackboneJS apps dance with a composite application structure!
 * Better application startup structure through application initializers
 * Built in event aggregator, for convenient application level events
 * RegionManagers to properly display / remove view instances, including memory leak cleanup
-* Source: https://github.com/derickbailey/backbone.marionette
-* Reference application: http://bbclonemail.heroku.com
+* Source: [[https://github.com/derickbailey/backbone.marionette]]
+* Reference application: [[http://bbclonemail.heroku.com]]
 
 ### Synapse
 
@@ -178,14 +178,14 @@ jQuery (and thus DOM elements or via CSS selectors), Zepto and plain objects
 it will return the `object` with `observe`, `notify` and `sync` methods for more
 transparent usage.
 * Define your own hooks for custom behavior or to support other types of objects
-    * Minimal example: https://github.com/bruth/synapse/blob/master/src/synapse/hooks/object.coffee
-    * Robust example: https://github.com/bruth/synapse/blob/master/src/synapse/hooks/jquery.coffee
-    * Docs here: https://github.com/bruth/synapse/blob/master/src/synapse/hooks/README.md
+    * Minimal example: [[https://github.com/bruth/synapse/blob/master/src/synapse/hooks/object.coffee]]
+    * Robust example: [[https://github.com/bruth/synapse/blob/master/src/synapse/hooks/jquery.coffee]]
+    * Docs here: [[https://github.com/bruth/synapse/blob/master/src/synapse/hooks/README.md]]
     * Register your hooks `Synapse.addHooks(hook1, hook2, hook3, ...)`
 
-* Source: https://github.com/bruth/synapse
-* Docs & Examples: http://bruth.github.com/synapse/docs/
-* Interactive Demo: http://jsfiddle.net/bruth/bufeK/
+* Source: [[https://github.com/bruth/synapse]]
+* Docs & Examples: [[http://bruth.github.com/synapse/docs/]]
+* Interactive Demo: [[http://jsfiddle.net/bruth/bufeK/]]
 
 ### Backbone.ModelBinding
 
