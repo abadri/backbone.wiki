@@ -264,6 +264,9 @@ Routing
 ### Before/After Filters
 * [[https://github.com/angelo0000/backbone_filters]] - provide Rails-like before & after filters on your Routers; especially useful for user access control
 
+### Query Parameters
+* [[https://github.com/jhudson8/backbone-query-parameters]] - provides query parameter support to backbone routes; especially useful for routes with optional parameters.  Traditional parameters *can* be used in conjunction with query parameters.
+
 
 Frameworks
 ==========
