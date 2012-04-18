@@ -156,8 +156,8 @@ View
 ### LayoutManager
 
 * A manager for templates & layouts in Backbone.js
-* Source: https://github.com/tbranyen/backbone.layoutmanager
-* Screencast: http://tbranyen.com/post/announcing-backbonejs-layoutmanager
+* Source: [[https://github.com/tbranyen/backbone.layoutmanager]]
+* Screencast: [[http://tbranyen.com/post/announcing-backbonejs-layoutmanager]]
 
 ### Backbone.Marionette
 
