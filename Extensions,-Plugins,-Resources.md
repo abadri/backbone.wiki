@@ -7,7 +7,7 @@ Backbone's only hard dependency. [[http://underscorejs.org]]
 
 ### JSON2.js
 
-Needed if you'd like to parse and serialize JSON in older browsers (read Internet Explorer) [[https://github.com/douglascrockford/JSON-js]]
+Needed if you'd like to parse and serialize JSON in older browsers (read: "Internet Explorer") [[https://github.com/douglascrockford/JSON-js]]
 
 ### jQuery
 
