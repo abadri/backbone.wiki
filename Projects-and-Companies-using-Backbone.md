@@ -18,6 +18,11 @@ The following is a list of companies and projects using Backbone.js in productio
    * PHP
    * MySQL
 
+## KANO/GAMES
+* _Link:_ [[http://www.kanogames.com/]] 
+* _Company:_ [[http://www.kanoapps.com/]]
+* _Description:_ [KANO/APPS](http://www.kanoapps.com/) used Backbone.js to create [KANO/GAMES](http://www.kanogames.com/), a social gaming web app. Backbone.js is used in almost every aspect of the app, relying on it for seamless page loading and to construct menus, game listings and game canvases, an interactive HTML5 avatar builder, user and developer profiles, and live feeds.
+
 ## SQLFiddle
 * _Link:_ [[http://sqlfiddle.com/]] 
 * _Description:_ Application for database developers to build, test and share their SQL quickly.
