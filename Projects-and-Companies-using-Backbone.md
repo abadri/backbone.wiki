@@ -547,3 +547,13 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
    * Underscore.js
    * jQuery
    * Sass
+
+## Clickonero Mexico 
+* _Link:_ [[http://www.clickonero.com.mx]]
+* _Description:_ ClickOnero is a Mexican website that features new offers every day for products and services from different companies.
+* _Author:_ [Tomas Salazar](https://github.com/atomsfat)
+* _Other Technologies Used:_
+   * Grails
+   * Handlebars.js
+   * jQuery
+   * RequireJS
