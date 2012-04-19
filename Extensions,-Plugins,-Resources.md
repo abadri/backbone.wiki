@@ -213,10 +213,11 @@ Knockout bindings for Backbone.js models and collections.
 
 ### Backbone.ModelBinder.js 
 
-Simple, flexible and powerful model binding for backbone. A javascript only solution (no markup in html) that relies on jQuery delegates for binding. Very similar to how backbone view event blocks work.
+Simple, flexible and powerful bidirectional view-model binding for backbone. A javascript only solution (no markup in html) that relies on jQuery delegates for binding. Similar to how backbone view event blocks work.
 
-* Handles nested views, partial view binding, formatting, type conversion, arbitrary html attributes and most html element types.
-* Github: [[https://github.com/theironcook/Backbone.ModelBinder]]
+* Handles partial view binding, nested views, formatting, type conversion, arbitrary html attributes and most html element types.
+* [JS Weekly Article](https://github.com/theironcook/Backbone.ModelBinder/wiki/A-Simple-But-Powerful-Backbone-View-Model-Binder-:-Javascript-Weekly-April-13th.)
+* [Git](https://github.com/theironcook/Backbone.ModelBinder)
 
 ### Backbone on the Couch
 
