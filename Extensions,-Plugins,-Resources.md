@@ -126,6 +126,9 @@ Storage
 * Connect to SAP business data through SAP Gateway.
 * [[https://github.com/lstak/Backbone.SAP]] 
 
+### Backbone.Offline
+* Allows your Backbone.js app to work offline
+* [[https://github.com/Ask11/backbone.offline]] 
 
 Relations
 ---------
