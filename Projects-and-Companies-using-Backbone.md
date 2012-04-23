@@ -557,3 +557,19 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
    * Handlebars.js
    * jQuery
    * RequireJS
+
+## Nextdays
+* _Link:_ [[http://www.nextdays.com]]
+* _Company:_ Social Ark / Nextdays [[http://www.nextdays.com/about.html]]
+* _Description:_ Nextdays uses Backbone in its social event planning service. Our MongoDb-based models are mapped into Backbone.js Models and UI presented using Backbone Views. As its name tells, Backbone brings us order and structure to our web application.
+
+* _Authors:_
+   * **Lauri Svan** [[https://github.com/laurisvan]] [[http://twitter.com/laurisvan]] [[http://www.linkedin.com/in/laurisvan]]
+   * **Roope Rainisto** [[http://twitter.com/rainisto]] [[http://www.linkedin.com/in/rainisto/]]
+   * **Joonas Tunturi** [[http://www.linkedin.com/pub/joonas-tunturi/31/666/1b8]]
+* _Other Technologies Used:_
+   * MongoDB
+   * Node.js (Express, Mongoose)
+   * jQuery
+   * Isotope.js
+   * glDatePicker, dragdealer
