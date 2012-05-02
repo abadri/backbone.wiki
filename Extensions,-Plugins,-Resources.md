@@ -149,9 +149,22 @@ Simple helper function that makes it easy to work with nested Backbone collectio
 
 * Source: [[https://gist.github.com/1610397]]
 
-### Query API for Backbone Collections
-* Search for models using an API similar to MongoDB
-* Github: [[https://github.com/davidgtonge/backbone_query]]
+### Queries, Filters, Backbone Collections
+* There are two projects that provides this:
+  * [Backbone Query](https://github.com/davidgtonge/backbone_query)
+    * good readme documentation
+    * runs on node.js and in the browser
+    * supports NoSQL queries (similar to MongoDB etc)
+  * [Query Engine](https://github.com/bevry/query-engine)
+    * includes live interactive demo
+    * source-code documentation only
+    * runs on node.js and in the browser
+    * supports NoSQL queries (similar to MongoDB etc)
+    * supports filters (applying a filter function to a collection)
+    * supports search strings (useful for turning search input fields into useful queries)
+    * supports pills for search strings (e.g. `author:ben priority:important`)
+    * supports optional live collections (when a model is changed, added or removed, it can automatically be tested against the collections queries, filters, and search string, if it fails, remove it from the collection)
+    * supports parent and child collections (when a parent collection has a model removed, it is removed from the child collection too, when a parent collection has a model added or changed, it is retested against the child collection)
 
 View
 ====
