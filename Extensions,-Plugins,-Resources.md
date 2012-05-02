@@ -155,7 +155,7 @@ Provides NoSQL queries (like MongoDB) for backbone.js collections
 * [[https://github.com/davidgtonge/backbone_query]]
 
 ### Query Engine
-Provides extensive querying, filtering, searching functionality for backbone.js collections
+Provides extensive querying, filtering, and searching functionality for backbone.js collections
 * includes live interactive demo
 * source-code documentation only
 * runs on node.js and in the browser
