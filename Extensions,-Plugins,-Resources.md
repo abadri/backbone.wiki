@@ -135,7 +135,7 @@ Relations
 
 ### Ligament
 * Relational associations for Backbone
-* Github: [[https://github.com/dbrady/ligament.js]]
+* [[https://github.com/dbrady/ligament.js]]
 
 ### Backbone-relational
 * Get and set relations (one-to-one, one-to-many, many-to-one) for Backbone models
@@ -144,28 +144,28 @@ Relations
 Collection
 ====
 
-### nesting.js
-Simple helper function that makes it easy to work with nested Backbone collections
-
+### Nesting.js
+* Simple helper function that makes it easy to work with nested Backbone collections
 * Source: [[https://gist.github.com/1610397]]
 
-### Queries, Filters, Backbone Collections
-* There are two projects that provides this:
+### Backbone Query
+* provides NoSQL queries (like MongoDB) for backbone.js collections
+* good readme documentation
+* runs on node.js and in the browser
+* [[https://github.com/davidgtonge/backbone_query]]
 
-    * [Backbone Query](https://github.com/davidgtonge/backbone_query)
-        * good readme documentation
-        * runs on node.js and in the browser
-        * supports NoSQL queries (similar to MongoDB etc)
-    * [Query Engine](https://github.com/bevry/query-engine)
-        * includes live interactive demo
-        * source-code documentation only
-        * runs on node.js and in the browser
-        * supports NoSQL queries (similar to MongoDB etc)
-        * supports filters (applying a filter function to a collection)
-        * supports search strings (useful for turning search input fields into useful queries)
-        * supports pills for search strings (e.g. `author:ben priority:important`)
-        * supports optional live collections (when a model is changed, added or removed, it can automatically be tested against the collections queries, filters, and search string, if it fails, remove it from the collection)
-        * supports parent and child collections (when a parent collection has a model removed, it is removed from the child collection too, when a parent collection has a model added or changed, it is retested against the child collection)
+### Query Engine
+* provides extensive querying, filtering, searching functionality for backbone.js collections
+* includes live interactive demo
+* source-code documentation only
+* runs on node.js and in the browser
+* supports NoSQL queries (like MongoDB)
+* supports filters (applying a filter function to a collection)
+* supports search strings (useful for turning search input fields into useful queries)
+* supports pills for search strings (e.g. `author:ben priority:important`)
+* supports optional live collections (when a model is changed, added or removed, it can automatically be tested against the collections queries, filters, and search string, if it fails, remove it from the collection)
+* supports parent and child collections (when a parent collection has a model removed, it is removed from the child collection too, when a parent collection has a model added or changed, it is retested against the child collection)
+* [[https://github.com/bevry/query-engine]]
 
 View
 ====
