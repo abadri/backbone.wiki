@@ -145,17 +145,17 @@ Collection
 ====
 
 ### Nesting.js
-* Simple helper function that makes it easy to work with nested Backbone collections
+Simple helper function that makes it easy to work with nested Backbone collections
 * Source: [[https://gist.github.com/1610397]]
 
 ### Backbone Query
-* provides NoSQL queries (like MongoDB) for backbone.js collections
+Provides NoSQL queries (like MongoDB) for backbone.js collections
 * good readme documentation
 * runs on node.js and in the browser
 * [[https://github.com/davidgtonge/backbone_query]]
 
 ### Query Engine
-* provides extensive querying, filtering, searching functionality for backbone.js collections
+Provides extensive querying, filtering, searching functionality for backbone.js collections
 * includes live interactive demo
 * source-code documentation only
 * runs on node.js and in the browser
