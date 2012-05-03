@@ -573,3 +573,9 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
    * jQuery
    * Isotope.js
    * glDatePicker, dragdealer
+
+## Ginger
+* _Link:_ [[https://gingerhq.com/]] 
+* _Company:_ [[http://lincolnloop.com/]]
+* _Description:_ Ginger is a group discussion tool that uses Backbone.js coupled with a Django API and realtime updates using Node.js.
+* _Other Technologies Used:_ [Our tech stack](http://lincolnloop.com/blog/2012/apr/23/ginger-tech-stack/)
