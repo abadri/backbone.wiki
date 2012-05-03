@@ -5,8 +5,7 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Code:_ [[https://github.com/meemoo]]
 * _Video:_ [[http://youtu.be/T_tCyYGLWKM]]
 * _Description:_ Meemoo is a visual programming / patching environment for modular hackable creative web apps.
-* _Authors:_
-   * **Forrest Oliphant** code, thesis [[https://github.com/forresto]]
+* _Author:_ [Forrest Oliphant](https://github.com/forresto) code, design, thesis [@forresto](https://twitter.com/#!/forresto)
 * _Other Technologies Used:_
    * jQueryUI
 
