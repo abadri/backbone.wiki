@@ -1,5 +1,17 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Mixture.fm - Mixes for the Masses
+* _Link:_ [[http://mixture.fm/]] 
+* _Description:_ Mixture.fm gives you access all the best DJ mixes from around the world. Including BBC Radio 1's famous Essential Mix.
+* _Authors:_
+   * **Eric Kreutzer** [[http://dribbble.com/erickreutz]] [[http://twitter.com/erickreutz]]
+   * **Jordan Brown** [[https://twitter.com/jordanbrown]]
+* _Other Technologies Used:_
+   * Rails
+   * LESS
+   * Pictos font server
+   * jQuery
+
 ## Meemoo hackable web apps
 * _Link:_ [[http://meemoo.org/iframework/]]
 * _Code:_ [[https://github.com/meemoo]]
