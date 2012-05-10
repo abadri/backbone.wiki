@@ -42,7 +42,7 @@ The following is a list of companies and projects using Backbone.js in productio
    * CoffeeScript
    * Ruby
    * Sinatra
-   * Haml
+   * Haml-js
 
 ## SQLFiddle
 * _Link:_ [[http://sqlfiddle.com/]] 
