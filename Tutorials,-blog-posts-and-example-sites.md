@@ -7,6 +7,10 @@
 * Source (annotated): [[http://documentcloud.github.com/backbone/docs/todos.html]]
 * CoffeeScript version (+annotated): [[https://github.com/JasonGiedymin/backbone-todojs-coffeescript]]
 
+### Strut - An ImpressJS GUI by Matt Crinklaw
+* Demo: [[http://tantaman.github.com/Strut/client/web/index.html]]
+* Source: [[https://github.com/tantaman/Strut]]
+
 ### Employee Directory App by Christophe Coenraets
 * [Backbone.js + Twitter Bootstrap](http://coenraets.org/blog/2012/02/sample-app-with-backbone-js-and-twitter-bootstrap/) version 
 * Mobile version: [Backbone.js + jQuery Mobile](http://coenraets.org/blog/2012/03/employee-directory-sample-app-with-backbone-js-and-jquery-mobile/) 
