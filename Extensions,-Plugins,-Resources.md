@@ -91,6 +91,11 @@ Pretty much just a collection and model id reference. Simple, but useful.
 * Finite-state machine (FSM) for for Backbone.Model. Elegant syntax, and very short. Patterned after the Ruby [workflow gem](https://github.com/geekq/workflow).
 * [[https://github.com/kendagriff/workflow.js]]
 
+### Backbone Dotattr
+* Lets you model attributes with dot-syntax.
+* e.g. song.get('album.title')
+* [[https://github.com/amccloud/backbone-dotattr]]
+
 Storage
 -------
 
