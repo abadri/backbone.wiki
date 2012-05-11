@@ -357,3 +357,8 @@ Other
 * Defines and dispatches keyboard shortcuts
 * leverages [keymaster.js](https://github.com/madrobby/keymaster)
 * [[https://github.com/bry4n/backbone-shortcuts]]
+
+
+### Backbone Tastypie
+* Modifications to Backbone's Model an Collection so that they play nice with django-tastypie. Includes a way to easily paginate over a resource list and a way to access the associated meta information.
+* [[https://github.com/amccloud/backbone-tastypie]]
