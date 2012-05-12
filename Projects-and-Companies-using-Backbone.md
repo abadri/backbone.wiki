@@ -2,7 +2,7 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ## Mixture.fm - Mixes for the Masses
 * _Link:_ [[http://mixture.fm/]] 
-* _Description:_ Mixture.fm gives you access all the best DJ mixes from around the world. Including BBC Radio 1's famous Essential Mix.
+* _Description:_ Mixture.fm gives you access to all the best DJ mixes from around the world. Including BBC Radio 1's famous Essential Mix.
 * _Authors:_
    * **Eric Kreutzer** [[http://dribbble.com/erickreutz]] [[http://twitter.com/erickreutz]]
    * **Jordan Brown** [[https://twitter.com/jordanbrown]]
