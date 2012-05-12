@@ -322,6 +322,10 @@ Frameworks
 * Load JS without worrying about load sequence and dependencies between modules.
 * Source: [[https://github.com/juggy/backbone-module]]
 
+### Singool.js
+
+* [http://fahad19.github.com/singool/](http://fahad19.github.com/singool/) - lightweight framework on top of Backbone for developing single-page web applications.
+
 Other
 =====
 
