@@ -209,7 +209,7 @@ transparent usage.
 * Docs & Examples: [[http://bruth.github.com/synapse/docs/]]
 * Interactive Demo: [[http://jsfiddle.net/bruth/bufeK/]]
 
-### Backbone.Bindings
+### Backbone Bindings
 
 Bi-directional bindings between Backbone.View elements and Backbone.Model attributes.
 
