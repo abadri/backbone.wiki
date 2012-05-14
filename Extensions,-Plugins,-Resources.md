@@ -209,6 +209,16 @@ transparent usage.
 * Docs & Examples: [[http://bruth.github.com/synapse/docs/]]
 * Interactive Demo: [[http://jsfiddle.net/bruth/bufeK/]]
 
+### Backbone.Bindings
+
+Bi-directional bindings between Backbone.View elements and Backbone.Model attributes.
+
+* Simple binding definitions like Backbone.View.events
+* Bind to any element with by selector
+* Bi-directional transformation
+* Tested
+* [[https://github.com/amccloud/backbone-bindings]]
+
 ### Backbone.ModelBinding
 
 Awesome model binding between models and form input elements, and more
