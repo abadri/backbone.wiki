@@ -1,5 +1,19 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Digital Pigeon by Sixty Digits
+* _Link:_ [[https://digitalpigeon.com/]]
+* _Company:_ Sixty Digits [[http://sixtydigits.com/]]
+* _Description:_ Sixty Digits used Backbone.js to create Digital Pigeon, a large file sending service designed for creative professionals. Internally a single page app fully utilising Backbone.js as well as jQuery templates.
+* _Authors:_
+   * **Dan Washusen** [[https://github.com/danwashusen]]
+   * **Stu Clayton** [[https://github.com/stuartclayton]]
+* _Other Technologies Used:_
+   * Apache Cassandra
+   * Scale7 Pelops [[https://github.com/s7/scale7-pelops]]
+   * jQuery
+   * MySQL
+   * Spring MVC
+
 ## Mixture.fm - Mixes for the Masses
 * _Link:_ [[http://mixture.fm/]] 
 * _Description:_ Mixture.fm gives you access to all the best DJ mixes from around the world. Including BBC Radio 1's famous Essential Mix.
