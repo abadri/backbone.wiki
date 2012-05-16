@@ -1,5 +1,23 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+
+
+## dooloop.tv by Clipfish
+* _Link:_ [[http://www.dooloop.tv]]
+* _Company:_ Clipfish GmbH & Co. KG [[http://www.clipfish.de]]
+* _Description:_ dooloop.tv is the "second brand" site of Clipfish.de. Watch musicvideos, search in over 40000 videos, choose musicvideos from favourited artists in your facebook stream, share with your friends and post  to your Facebook timeline. This is a one-page-app which communicates with the Clipfish.de JSON API. 
+* _Author:_
+   * **Ralf Geschke** [[http://geschke.name]]  [[http://twitter.com/geschke]] 
+* _Other Technologies Used:_
+   * Bootstrap Framework
+   * Underscore.js
+   * Facebook JavaScript SDK
+   * jQuery
+   * PHP
+* _Restrictions:_
+   * Due to geoip blocking the site is viewable in Germany only. Sorry!
+
+
 ## Digital Pigeon by Sixty Digits
 * _Link:_ [[https://digitalpigeon.com/]]
 * _Company:_ Sixty Digits [[http://sixtydigits.com/]]
