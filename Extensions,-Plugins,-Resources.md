@@ -149,6 +149,10 @@ Relations
 Collection
 ====
 
+### Backbone.actAs.Paginatable
+Load your collections peace by piece. Very usefull for large model sets.
+* [[https://github.com/iVariable/Backbone.actAs.Paginatable]]
+
 ### Nesting.js
 Simple helper function that makes it easy to work with nested Backbone collections
 * Source: [[https://gist.github.com/1610397]]
