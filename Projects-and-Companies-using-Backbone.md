@@ -352,12 +352,16 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ## rround
 * _Link:_ [[http://www.rround.me]]
+* _Repo:_ [[https://github.com/elving/rround]]
 * _Description_: rround is a simple and fun way to discover people and things happening around you.
 * _Author:_
-   * **Elving Rodriguez** [[http://twitter.com/elving]]
+   * **Elving Rodriguez** [[http://twitter.com/elving]], [[https://github.com/elving]]
 * _Other Technologies Used:_
+   * Coffeescript
+   * Eco
+   * Stitch
+   * Stylus
    * jQuery
-   * Handlebars.js
    * Modernizr
 
 ## Battlefield Play4Free
