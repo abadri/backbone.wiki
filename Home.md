@@ -1,7 +1,7 @@
 # Backbone.js Wiki
 
 ##  Resources
-* Homepage - [[http://backbonejs.org]]
+* Homepage - [[http://documentcloud.github.com/backbone/]]
 * [[Tutorials, blog posts and example sites]]
 * [[Projects and Companies using Backbone]]
 * [[Extensions, Plugins, Resources]]
