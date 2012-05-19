@@ -648,3 +648,21 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
 * _Company:_ [[http://lincolnloop.com/]]
 * _Description:_ Ginger is a group discussion tool that uses Backbone.js coupled with a Django API and realtime updates using Node.js.
 * _Other Technologies Used:_ [Our tech stack](http://lincolnloop.com/blog/2012/apr/23/ginger-tech-stack/)
+
+
+
+## LocalEver & RentalEver by LocalEver 
+* _Link:_ [[http://www.localever.com]]
+* _Link:_ [[http://www.rentalever.com]]
+* _Company:_  LocalEver Info Solutions Private Limited
+* _Description:_ LocalEver is a location based online market place to buy & sell residential/commercial properties, Automobiles and host of other products.
+* _Author:_
+   * **Ramesh kumar v** [[https://github.com/Rameshv]]  [[http://twitter.com/rameshvel]] 
+* _Other Technologies Used:_
+   * Ruby on Rails
+   * Bootstrap Framework
+   * Underscore.js
+   * jQuery
+   * MongoDB
+   * solr
+   * node.js & juggernaut
