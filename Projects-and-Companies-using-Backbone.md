@@ -666,3 +666,4 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
    * MongoDB
    * solr
    * node.js & juggernaut
+![LocalEver in Action](https://fbcdn-sphotos-a.akamaihd.net/hphotos-ak-ash2/150757_421999754479541_296409087038609_1608052_1499088619_n.jpg)
