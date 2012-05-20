@@ -17,6 +17,10 @@
 * Mobile version: [Backbone.js + native-looking iPhone skins](http://coenraets.org/blog/2012/03/crafting-native-looking-ios-apps-with-html-backbone-js-and-phonegap/)
 * Source: [[https://github.com/ccoenraets/backbone-directory]]
 
+### Employee Directory App with Node JS, MongoDB - Serves web, mobile or iPhone versions based on user-agent
+* Demo:  [[http://nodebackbone-vinkaga.dotcloud.com/]]
+* Source: [[https://github.com/vinkaga/node-backbone]]
+
 ### CloudEdit by James Yu
 * Tutorial: [Part 1](http://www.jamesyu.org/2011/01/27/cloudedit-a-backbone-js-tutorial-by-example/), 
 [Part 2](http://www.jamesyu.org/2011/02/09/backbone.js-tutorial-with-rails-part-2/)
