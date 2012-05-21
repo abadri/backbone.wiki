@@ -213,6 +213,14 @@ transparent usage.
 * Docs & Examples: [[http://bruth.github.com/synapse/docs/]]
 * Interactive Demo: [[http://jsfiddle.net/bruth/bufeK/]]
 
+### Backbone.ModelBinder.js 
+
+Simple, flexible and powerful bidirectional view-model binding for backbone. A javascript only solution (no markup in html) that relies on jQuery delegates for binding. Similar to how backbone view event blocks work.
+
+* Handles partial view binding, nested views, formatting, type conversion, arbitrary html attributes and most html element types.
+* [JS Weekly Article](https://github.com/theironcook/Backbone.ModelBinder/wiki/A-Simple-But-Powerful-Backbone-View-Model-Binder-:-Javascript-Weekly-April-13th.)
+* [Git](https://github.com/theironcook/Backbone.ModelBinder)
+
 ### Backbone Bindings
 
 Bi-directional bindings between Backbone.View elements and Backbone.Model attributes.
@@ -246,14 +254,6 @@ Knockout bindings for Backbone.js models and collections.
 
 * Github: [[https://github.com/kmalakoff/knockback]]
 * jsFiddle sample: [[http://jsfiddle.net/kmalakoff/QSkpv/]]
-
-### Backbone.ModelBinder.js 
-
-Simple, flexible and powerful bidirectional view-model binding for backbone. A javascript only solution (no markup in html) that relies on jQuery delegates for binding. Similar to how backbone view event blocks work.
-
-* Handles partial view binding, nested views, formatting, type conversion, arbitrary html attributes and most html element types.
-* [JS Weekly Article](https://github.com/theironcook/Backbone.ModelBinder/wiki/A-Simple-But-Powerful-Backbone-View-Model-Binder-:-Javascript-Weekly-April-13th.)
-* [Git](https://github.com/theironcook/Backbone.ModelBinder)
 
 ### Backbone on the Couch
 
