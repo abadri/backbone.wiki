@@ -667,3 +667,17 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
    * solr
    * node.js & juggernaut
 ![LocalEver in Action](https://fbcdn-sphotos-a.akamaihd.net/hphotos-ak-ash2/150757_421999754479541_296409087038609_1608052_1499088619_n.jpg)
+
+## Flowdock
+* _Link:_ [[https://www.flowdock.com/]]
+* _Link:_ [[http://itunes.apple.com/us/app/flowdock/id528568363]]
+* _Description:_ Flowdock is a communication tool for teams. It's replaces a group chat (such as Skype chat or IRC), and connects to email, project management systems, version control systems and others. Flowdock uses Backbone.js to power the mobile client.
+* _Other Technologies Used:_
+   * jQuery and jQuery UI
+   * Ruby on Rails
+   * Ruby/EventMachine
+   * Node.js
+   * Socket.io
+   * Redis
+   * PostgreSQL
+   * MongoDB
