@@ -21,6 +21,10 @@
 * Demo:  [[http://nodebackbone-vinkaga.dotcloud.com/]]
 * Source: [[https://github.com/vinkaga/node-backbone]]
 
+### Password locker by Al B - Share passwords between colleagues using Django, Django REST framework and backbone.js
+* Tutorial: [[http://10kblogger.wordpress.com/2012/05/25/a-restful-password-locker-with-django-and-backbone-js/]]
+* Source: [[https://github.com/boosh/pwlocker]]
+
 ### CloudEdit by James Yu
 * Tutorial: [Part 1](http://www.jamesyu.org/2011/01/27/cloudedit-a-backbone-js-tutorial-by-example/), 
 [Part 2](http://www.jamesyu.org/2011/02/09/backbone.js-tutorial-with-rails-part-2/)
