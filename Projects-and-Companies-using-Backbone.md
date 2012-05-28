@@ -684,7 +684,9 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
 
 
 ## Trackthisforme
-* _Link:_ [[http://www.trackthisfor.me/]] [[https://chrome.google.com/webstore/detail/idhnbkgipnoeleceefjpekblfpcnjlcl?utm_source=chrome-ntp-icon]]
+![Trackthisforme](https://lh4.googleusercontent.com/MeLc6zFoQuQ6IxZSyqzXjLfWsVg1zZwqqm_oPlEuO6ueG7OyB-BuTuTlneKfp3ScHKu6Siq9=s640-h400-e365)
+* _Link:_ [[http://www.trackthisfor.me/]] 
+ [[https://chrome.google.com/webstore/detail/idhnbkgipnoeleceefjpekblfpcnjlcl]]
 * _Description:_ Trackthisforme is a simple way to track whatever you want, like hours slept, cups of waters that you drink everyday, n° of pushups... It's free and easy to use.
 * _Other Technologies Used:_ 
    * Ruby on Rails
@@ -692,5 +694,6 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
    * Flot (jQuery plugin)
    * Heroku
    * Twitter Bootstrap
+   * CoffeeScript
 * _Author:_
    * **Francesco Marassi** [[https://github.com/urcoilbisurco]] [[http://twitter.com/urcoilbisurco]] [[http://urco.me/]];
