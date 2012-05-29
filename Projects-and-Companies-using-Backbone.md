@@ -1,7 +1,7 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
 ## Taxi
-* _Link:_ [[taximeeting.com]]
+* _Link:_ (taximeeting.com)[http://taximeeting.com]
 * _Description:_ Taxi is browser-based web meeting software that gets out of your way. Upload unlimited presentations, and remotely host presentations with scores of visitors right in the browser. Supports all major browsers including for mobile devices.
 
 ## dooloop.tv by Clipfish
