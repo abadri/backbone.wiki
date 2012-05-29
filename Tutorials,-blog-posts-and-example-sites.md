@@ -157,3 +157,8 @@
     * [Partie IV : Backbone.Router](http://k33g.github.com/2011/08/20/BB-4-ROUTER.html)
 * [Organiser son code Backbone JS en modules](http://www.atinux.fr/2011/12/10/organiser-son-code-backbone-js-en-modules/)
     * [Démonstration](http://www.atinux.fr/demos/personnages/)
+
+### Portuguese
+
+* Série Backbone.js:
+    * [Parte 1 - Introdução](http://fernandomantoan.com/javascript/serie-backbone-js-parte-1-introducao/)
