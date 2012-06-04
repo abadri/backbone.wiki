@@ -150,7 +150,7 @@ Collection
 ====
 
 ### Backbone.actAs.Paginatable
-Load your collections peace by piece. Very usefull for large model sets.
+Load your collections piece by piece. Very useful for large model sets.
 * [[https://github.com/iVariable/Backbone.actAs.Paginatable]]
 
 ### Nesting.js
