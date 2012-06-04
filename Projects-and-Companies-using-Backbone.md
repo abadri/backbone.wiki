@@ -4,6 +4,14 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Link:_ [[http://taximeeting.com]]
 * _Description:_ Taxi is browser-based web meeting software that gets out of your way. Upload unlimited presentations, and remotely host presentations with scores of visitors right in the browser. Supports all major browsers including for mobile devices.
 
+## HTML5 Grooveshark
+* _Link:_ [[http://html5.grooveshark.com]]
+* _Description:_ A HTML5 Mobile version of Grooveshark online streaming music player
+* _Other technologies used:_
+  * Underscore.js
+  * jQuery
+  * PHP
+
 ## dooloop.tv by Clipfish
 * _Link:_ [[http://www.dooloop.tv]]
 * _Company:_ Clipfish GmbH & Co. KG [[http://www.clipfish.de]]
