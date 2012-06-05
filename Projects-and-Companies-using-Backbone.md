@@ -3,7 +3,7 @@ The following is a list of companies and projects using Backbone.js in productio
 ## Nokia Profiles by Nokia
 * _Link:_ [[http://profiles.nokia.com/]]
 * _Company:_ [[http://www.nokia.com]]
-* _Description:_ Nokia Profiles lets you build simple and elegant personal profile page that highlights your favorite places around the world and let you access other Nokia Location and Commerce services: Nokia Maps and Nokia Pulse.
+* _Description:_ Nokia Profiles lets you build simple and elegant personal profile page that highlights your favorite places around the world and access other Nokia Location and Commerce services: Nokia Maps and Nokia Pulse.
 * _Authors:_
    * **Andrei Zharau** [[https://twitter.com/#!/zharau]]
    * **David Graves** [[https://twitter.com/#!/dagraves]]
