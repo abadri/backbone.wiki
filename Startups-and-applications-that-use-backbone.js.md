@@ -5,3 +5,4 @@
 * [Shortmail](http://shortmail.com) - Length limited email
 * [BitTorrent](http://bittorrent.com) - Desktop torrent download client
 * [HALL.com](http://hall.com) - More than a chat room, the War Room is the future of team collaboration where co-workers communicate and work in one place. Real-time collaborative features include team chat, file sharing, notepads, and video conferencing.
+* [Zuberance Self-Service](http://zuberancess.com) - Zuberance helps marketers identify and energize brand advocates and track the results via social marketing campaigns. The public facing component of the Self-Service app is written in Backbone.js fronting a service API written in Scala on MongoDB.
