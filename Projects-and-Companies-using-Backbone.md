@@ -7,11 +7,12 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Authors:_
    * **Andrei Zharau** [[https://twitter.com/#!/zharau]]
    * **David Graves** [[https://twitter.com/#!/dagraves]]
+   * **Misha Bove** [[http://mishabove.com]]
 * _Other Technologies Used:_
    * Ruby on Rails
    * Nokia Maps API
-   * Nokia Places API
-![center](http://i.imgur.com/kd7Y2.png)
+   * Nokia Places API  
+![center](http://i.imgur.com/vTit8.png)
 
 ## Taxi
 * _Link:_ [[http://taximeeting.com]]
