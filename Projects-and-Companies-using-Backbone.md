@@ -1,5 +1,18 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Nokia Profiles by Nokia
+* _Link:_ [[http://profiles.nokia.com/]]
+* _Company:_ [[http://www.nokia.com]]
+* _Description:_ Nokia Profiles lets you build simple and elegant personal profile page that highlights your favorite places around the world and let you access other Nokia Location and Commerce services: Nokia Maps and Nokia Pulse.
+* _Authors:_
+   * **Andrei Zharau** [[https://twitter.com/#!/zharau]]
+   * **David Graves** [[https://twitter.com/#!/dagraves]]
+* _Other Technologies Used:_
+   * jQuery
+   * Ruby on Rails
+   * Nokia Maps API
+   * Nokia Places API
+
 ## Taxi
 * _Link:_ [[http://taximeeting.com]]
 * _Description:_ Taxi is browser-based web meeting software that gets out of your way. Upload unlimited presentations, and remotely host presentations with scores of visitors right in the browser. Supports all major browsers including for mobile devices.
