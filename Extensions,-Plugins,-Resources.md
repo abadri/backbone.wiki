@@ -346,6 +346,11 @@ Other
 ### Backbone.Analytics: Drop-In Google Analytics For Backbone's Router
 * [[https://github.com/kendagriff/backbone.analytics]]
 
+### Backbone-Callbacks: Node.js style callbacks for asynchronous methods
+* Homepage: [[http://lorenwest.github.com/backbone-callbacks]]
+* Github: [[https://github.com/lorenwest/backbone-callbacks]]
+* Works in the browser and in node.js (commonJS)
+
 ### Backbone.jFeed: RSS/ATOM Feeds For Collections
 * [[https://github.com/kendagriff/backbone.jfeed]]
 
