@@ -195,6 +195,12 @@ Make your BackboneJS apps dance with a composite application structure!
 * Source: [[https://github.com/derickbailey/backbone.marionette]]
 * Reference application: [[http://bbclonemail.heroku.com]]
 
+### Yabbe (Yet Another Backbone Binding Exension)
+
+* Data binding that's designed to feel familiar to Backbone users
+* Examples: http://tantaman.github.com/yabbe/examples/YabbeViewExamples.html
+* Project: https://github.com/tantaman/yabbe
+
 ### Synapse
 
 * Data binding between any object, bundled support for Backbone views, models,
