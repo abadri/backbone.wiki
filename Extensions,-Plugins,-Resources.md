@@ -96,6 +96,14 @@ Pretty much just a collection and model id reference. Simple, but useful.
 * e.g. song.get('album.title')
 * [[https://github.com/amccloud/backbone-dotattr]]
 
+### Backbone.Mutators
+* Enables you to override getters and setters with logic
+* [[https://github.com/asciidisco/Backbone.Mutators]]
+
+### Backbone.Chosen
+* One Collection, different model objects, mapped easy via configuration
+* [[https://github.com/asciidisco/Backbone.Chosen]]
+
 Storage
 -------
 
@@ -134,6 +142,10 @@ Storage
 ### Backbone.Offline
 * Allows your Backbone.js app to work offline
 * [[https://github.com/Ask11/backbone.offline]] 
+
+### Backbone.Rpc
+* Allows your Backbone.js app to fetch and store data based on the JSON-RPC protocol
+* [[https://github.com/asciidisco/Backbone.Rpc]]
 
 Relations
 ---------
