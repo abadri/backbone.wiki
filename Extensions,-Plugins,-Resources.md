@@ -410,3 +410,8 @@ Other
 ### Backbone Tastypie
 * Modifications to Backbone's Model an Collection so that they play nice with django-tastypie. Includes a way to easily paginate over a resource list and a way to access the associated meta information.
 * [[https://github.com/amccloud/backbone-tastypie]]
+
+### Backbone Interface 
+* Errors are thrown when Backbone instance does not have all the required methods of the interface.
+* Better organized code. Keep your interfaces separate, with comments - a well-documented reference point for the methods in your Models, Collections, Views, and Routers. (Not for production). 
+* [[https://github.com/luke-siedle/backbone-interface]]
