@@ -288,6 +288,13 @@ Plugin that proxies jQuery/Zepto/$ functions for Backbone Views.
 
 * [https://github.com/h4rry/backbone-proxyDollar](https://github.com/h4rry/backbone-proxyDollar)
 
+### Backbone.declarative
+
+A small plugin that adds declarative model and collection event binding to Backbone Views.
+
+* [[https://github.com/Codecademy/backbone.declarative]]
+* Tested and passes all Backbone tests.
+
 Templates
 ---------
 
