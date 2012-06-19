@@ -721,3 +721,19 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
    * CoffeeScript
 * _Author:_
    * **Francesco Marassi** [[https://github.com/urcoilbisurco]] [[http://twitter.com/urcoilbisurco]] [[http://urco.me/]];
+
+## Percolate
+* _Link:_ [[http://percolate.com/]]
+* _Company:_ [[http://percolate.com/]]
+* _Description:_ Percolate helps brands create content at social scale.
+* _Authors:_
+   * **Guillaume Mathieu** [[http://guillaumemathieu.com/]]
+* _Other Technologies Used:_
+   * Python
+   * Django
+   * Redis
+   * MySQL
+   * Memcache
+   * RabbitMQ
+
+![center](http://percolate.com/media/images/press_images/downloads_percolateapp_thumb.png)
