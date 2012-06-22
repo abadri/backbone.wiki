@@ -9,7 +9,8 @@ The following is a list of companies and projects using Backbone.js in productio
    * **Joe Stump** [[https://twitter.com/joestump]]
 * _Other Technologies Used:_
    * Django
-   * jQuery d3
+   * jQuery 
+   * d3
 
 
 ## Nokia Profiles by Nokia
