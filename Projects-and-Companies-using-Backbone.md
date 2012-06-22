@@ -1,5 +1,17 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Sprint.ly
+* _Link:_ [[http://sprint.ly]]
+* _Description:_ Sprint.ly is an innovative collaboration tool for companies that build software products. We provide an open, transparent, and easy way for the entire team to participate in the creation process.
+* _Image:_ http://i.imgur.com/f1f09l.jpg
+* _Authors:_
+   * **Graham Blache** [[https://twitter.com/gblache]]
+   * **Joe Stump** [[https://twitter.com/joestump]]
+* _Other Technologies Used:_
+   * Django
+   * jQuery d3
+
+
 ## Nokia Profiles by Nokia
 * _Link:_ [[http://profiles.nokia.com/]]
 * _Company:_ [[http://www.nokia.com]]
