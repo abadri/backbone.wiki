@@ -759,3 +759,5 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
    * [FireBreath](http://firebreath.org)
    * [bootstrap](http://twitter.github.com/bootstrap) 
    * Speech recognition
+
+![center](http://ispikit.com/img/ispikit_screenshot.png)
