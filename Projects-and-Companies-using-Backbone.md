@@ -69,6 +69,18 @@ The following is a list of companies and projects using Backbone.js in productio
    * MySQL
    * Spring MVC
 
+## Jellibug
+* _Link:_ [[http://jellibug.com/]] 
+* _Description:_ Jellibug aggregates pictures that popular celebrities, athletes, and influential people post on Twitter, Instagram, Facebook, Tumblr, and other social media sites into feeds that are easy to browse.  Jellibug aims to make it easier for those who like to stay on top of what your favorite celebrities are doing, seeing, and experiencing.
+* _Authors:_
+   * **James Hu** [[http://github.com/axsuul]] [[http://twitter.com/axsuul]]
+* _Other Technologies Used:_
+   * Handlebars.js
+   * Ruby on Rails
+   * ElasticSearch
+   * PostgreSQL
+   * jQuery
+
 ## Mixture.fm - Mixes for the Masses
 * _Link:_ [[http://mixture.fm/]] 
 * _Description:_ Mixture.fm gives you access to all the best DJ mixes from around the world. Including BBC Radio 1's famous Essential Mix.
