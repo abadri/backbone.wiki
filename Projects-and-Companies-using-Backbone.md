@@ -7,6 +7,7 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Authors:_
    * **Todd Mohney** 
    * **Justin Reynard** [[https://twitter.com/framerate]]
+   * **Fourth Wall Studios** [[http://www.fourthwallstudios.com]]
 * _Other Technologies Used:_
    * jQuery
    * underscore 
