@@ -1,5 +1,17 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Rides.tv
+* _Link:_ [[http://rides.tv]]
+* _Description:_ Rides.tv is a new type of interactive video experience. It bridges the devices and connections you already have to create a digitally immersive experience. The entire interactive video player is powered by backbone.js leveraging the strength of HTML5.
+* _Image:_ http://i.imgur.com/R1sLl.png
+* _Authors:_
+   * **Todd Mohney** 
+   * **Justin Reynard** [[https://twitter.com/framerate]]
+* _Other Technologies Used:_
+   * jQuery
+   * underscore 
+   * many others
+
 ## Sprint.ly
 * _Link:_ [[http://sprint.ly]]
 * _Description:_ Sprint.ly is an innovative collaboration tool for companies that build software products. We provide an open, transparent, and easy way for the entire team to participate in the creation process.
