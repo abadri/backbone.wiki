@@ -302,6 +302,17 @@ A small plugin that adds declarative model and collection event binding to Backb
 * [[https://github.com/Codecademy/backbone.declarative]]
 * Tested and passes all Backbone tests.
 
+### outback.js
+
+KnockoutJS-inspired declarative binding solution for Backbone Views.
+
+* KnockoutJS-compatible binding handler API
+* Explicit control over dependencies (e.g. cascading select boxes)
+* Unobtrusive (i.e. code-based) and declarative (i.e. markup-based) configuration
+* Multiple binding contexts for separating transient and persistent models.
+* Tests, TodosMVC, and examples.
+* [[https://github.com/politician/outback]]
+
 Templates
 ---------
 
