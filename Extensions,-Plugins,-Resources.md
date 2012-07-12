@@ -388,6 +388,9 @@ Frameworks
 
 * [http://fahad19.github.com/singool/](http://fahad19.github.com/singool/) - lightweight framework on top of Backbone for developing single-page web applications.
 
+### Backbone-Traversal
+* [[https://github.com/dgreisen/Backbone-Traversal]]
+* Quickly write single-page apps following a hierarchical design pattern. 
 Other
 =====
 
