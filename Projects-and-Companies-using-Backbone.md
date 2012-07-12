@@ -786,3 +786,8 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
    * Speech recognition
 
 ![center](http://ispikit.com/img/ispikit_screenshot.png)
+
+
+## Nike+ Website
+* _Link:_ [[http://nikeplus.nike.com/plus/]]
+* _Description:_ In June 2012, Nike launched a totally redesigned Nike+ website. The Nike+ website allows users to track various activities like running and share this data with people in the Nike+ community or with Twitter and Facebook. Nike switched from an all flash based site to a HTML5 powered site. By doing this, the site loads much faster and it works on a wider range of mobile devices. Backbone is used all over the place; from the user preferences and profile screens, to the page that allows users to see a list of their friends. 
