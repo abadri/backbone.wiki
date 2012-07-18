@@ -4,7 +4,7 @@ The following is a list of companies and projects using Backbone.js in productio
 ## RebelMouse.com
 * _Link:_ [[http://www.rebelmouse.com]]
 * _Description:_ RebelMouse powers social front pages and publishing. Launched in beta with incredible reviews [[http://pandodaily.com/2012/06/08/rebelmouse-is-the-social-media-aggregator-weve-all-been-waiting-for/]] in June 2012. Adding to the team so please reach out if interested, location doesn't matter, its a distributed team.
-* _Image:_ http://i.imgur.com/R1sLl.png
+* _Image:_ http://static4.businessinsider.com/image/4ff5b51369bedd5f76000002/rebelmouse-alyson.png
 * _Authors:_
    * **Paul Berry** [[https://twitter.com/teamreboot]]
    * **RebelMouse Team** [[http://www.rebelmouse.com/RebelMouse]]
