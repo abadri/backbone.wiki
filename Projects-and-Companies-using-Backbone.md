@@ -11,7 +11,7 @@ The following is a list of companies and projects using Backbone.js in productio
    * Python/Django
    * Memcache/Membase/Redis/Mysql/Mongo
    * many others
-![center](http://static4.businessinsider.com/image/4ff5b51369bedd5f76000002/rebelmouse-alyson.png
+![center](http://static4.businessinsider.com/image/4ff5b51369bedd5f76000002/rebelmouse-alyson.png)
 
 ## Rides.tv
 * _Link:_ [[http://rides.tv]]
