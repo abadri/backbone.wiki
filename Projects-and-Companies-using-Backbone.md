@@ -1,5 +1,18 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+
+## RebelMouse.com
+* _Link:_ [[http://www.rebelmouse.com]]
+* _Description:_ RebelMouse powers social front pages and publishing. Launched in beta with incredible reviews [[http://pandodaily.com/2012/06/08/rebelmouse-is-the-social-media-aggregator-weve-all-been-waiting-for/]] in June 2012. Adding to the team so please reach out if interested, location doesn't matter, its a distributed team.
+* _Image:_ http://i.imgur.com/R1sLl.png
+* _Authors:_
+   * **Paul Berry** [[https://twitter.com/teamreboot]]
+   * **RebelMouse Team** [[http://www.rebelmouse.com/RebelMouse]]
+* _Other Technologies Used:_
+   * Python/Django
+   * Memcache/Membase/Redis/Mysql/Mongo
+   * many others
+
 ## Rides.tv
 * _Link:_ [[http://rides.tv]]
 * _Description:_ Rides.tv is a new type of interactive video experience. It bridges the devices and connections you already have to create a digitally immersive experience. The entire interactive video player is powered by backbone.js leveraging the strength of HTML5.
