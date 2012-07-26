@@ -1,5 +1,30 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Star Slot City
+* Link: [www.starslotcity.co.uk](https://www.starslotcity.co.uk)
+
+* Description: Star Slot City is an online gambling site for UK users only, made as a single page app for speed and best user experience, flash free so works across all devices.
+
+* Authors:
+  * Sean Williams [@srawilliams](http://twitter.com/srawilliams)
+  * Michael Bearne [@michaelbearne](http://twitter.com/michaelbearne)
+  * Geoff Meakin [@gmsharky](http://twitter.com/gmsharky)
+  * Daniel Stenger [@acidstenger](http://twitter.com/AcidStenger)
+  * Annabel Ledger [@annabelledger](http://twitter.com/annabelledger)
+
+* Other Technologies Used:
+  * BackboneJS
+  * Coffee-script
+  * nodeJS
+  * Ruby on Rails
+  * MongoDB
+  * Many others
+
+***
+
+![Star Slot City](http://www.candyfloss.me/starslotcity.png)
+
+***
 
 ## RebelMouse.com
 * _Link:_ [[http://www.rebelmouse.com]]
