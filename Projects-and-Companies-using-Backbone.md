@@ -829,3 +829,16 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
 ## Nike+ Website
 * _Link:_ [[http://nikeplus.nike.com/plus/]]
 * _Description:_ In June 2012, Nike launched a totally redesigned Nike+ website. The Nike+ website allows users to track various activities like running and share this data with people in the Nike+ community or with Twitter and Facebook. Nike switched from an all flash based site to a HTML5 powered site. By doing this, the site loads much faster and it works on a wider range of mobile devices. Backbone is used all over the place; from the user preferences and profile screens, to the page that allows users to see a list of their friends. 
+
+
+## Team Dashboard
+* _Link:_ [[http://http://fdietz.github.com/team_dashboard/]]
+* _Description:_ Team Dashboard lets you visualize your team's metrics all in one place. It is build to be shown on a big screen in your team's space.
+* _Image:_ http://fdietz.github.com/team_dashboard/images/team_dashboard1_medium.png
+* _Authors:_
+   * **Frederik Dietz** [[https://twitter.com/fdietz]]
+* _Other Technologies Used:_
+   * Rails
+   * jQuery 
+   * d3
+   * rickshaw.js
