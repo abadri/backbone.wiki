@@ -842,3 +842,14 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
    * jQuery 
    * d3
    * rickshaw.js
+
+## HipDial Easy Conference Calls
+* _Link:_ [[https://www.hipdial.com]]
+* _Description:_ HipDial is the easiest way to do conference calls, both for you and for the participants. Dial a normal phone number and you’re in. There’s no reservation, no setup, no PIN codes and no software installation.
+* _Authors:_
+   * **Jonas Huckestein** [[https://twitter.com/jonas]]
+* _Other Technologies Used:_
+   * Rails
+   * jQuery 
+   * nodejs
+   * Twilio
