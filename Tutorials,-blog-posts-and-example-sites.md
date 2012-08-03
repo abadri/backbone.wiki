@@ -167,3 +167,4 @@
 * Série Backbone.js:
     * [Parte 1 - Introdução](http://fernandomantoan.com/javascript/serie-backbone-js-parte-1-introducao/)
     * [Parte 2 - View](http://fernandomantoan.com/javascript/serie-backbone-js-parte-2-view/)
+    * [Parte 3 - Model](http://fernandomantoan.com/javascript/serie-backbone-js-parte-3-model/)
