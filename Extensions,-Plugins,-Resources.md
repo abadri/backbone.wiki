@@ -390,7 +390,8 @@ Frameworks
 
 ### Backbone-Traversal
 * [[https://github.com/dgreisen/Backbone-Traversal]]
-* Quickly write single-page apps following a hierarchical design pattern. 
+* Quickly write single-page apps following a hierarchical design pattern.
+
 Other
 =====
 
