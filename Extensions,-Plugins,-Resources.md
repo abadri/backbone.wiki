@@ -165,6 +165,11 @@ Relations
 * Get and set relations (one-to-one, one-to-many, many-to-one) for Backbone models
 * [[https://github.com/PaulUithol/Backbone-relational]]
 
+### Backbone-associations
+* Inspired by Backbone-relational. Provides a lightweight and performant implementation of setting up associations between models
+* [[https://github.com/dhruvaray/backbone-associations]]
+
+
 Collection
 ====
 
