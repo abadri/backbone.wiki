@@ -1,5 +1,26 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Urtak
+* Link: [urtak.com](https://urtak.com)
+
+* Description: Conversation powered by questions: bring simplicity and structure to any online conversation by allowing your users to ask each other questions. Urtak's embedded application uses Backbone.js.
+
+* Authors:
+  * Aaron Gibralter (https://github.com/agibralter)
+  * Paul Mollet-Padier (https://github.com/magni-)
+  * Daniel Sudol (https://github.com/danielspaniel)
+
+* Other Technologies Used:
+  * Ruby on Rails
+  * Coffee-script
+  * Many others
+
+***
+
+![Urtak on TheBlaze.com](http://f.cl.ly/items/2c0L151j001a1p3T0h2R/Screen%20Shot%202012-09-17%20at%203.55.44%20PM.png)
+
+***
+
 ## Star Slot City
 * Link: [www.starslotcity.co.uk](https://www.starslotcity.co.uk)
 
