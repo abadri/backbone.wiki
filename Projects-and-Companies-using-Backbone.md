@@ -1,5 +1,16 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Songbird.me
+* _Link:_ [www.songbird.me](http://www.songbird.me)
+* _Description:_ Songbird.me is a music discovery app that gives you personalized content from the music artists you love.
+* _Other Technologies Used:_
+   * Ruby on Rails
+   * Redis
+   * MongoDB
+   * jQuery/Underscore
+
+![center](http://getsongbird.com/images/screenshots/info_1.jpeg)
+
 ## Urtak
 * Link: [urtak.com](https://urtak.com)
 
