@@ -899,3 +899,16 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
    * RequiredJS
    * NodeJs
    * PHP + Hiphop
+
+## backstitch
+* _Link:_ [[http://backstit.ch/]]
+* _Description:_ [backstitch](http://backstit.ch/) is your personal web and it's all of your favorite websites & services working together in a beautifully consistant way.
+* _Other Technologies Used:_
+   * Ruby on Rails
+   * CoffeeScript
+   * jQuery/Underscore.js
+   * MongoDB
+   * PostgreSQL
+   * Redis
+
+![center](http://images-backstitch.s3.amazonaws.com/press/patterns.png)
