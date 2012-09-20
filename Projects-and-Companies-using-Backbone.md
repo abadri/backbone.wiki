@@ -13,10 +13,13 @@ The following is a list of companies and projects using Backbone.js in productio
   * Marc Ignacio
   * Nestor Pestelos
 
+
 * _Other Technologies Used:_
     * Ruby on Rails
     * MongoDB
     * PusherApp
+
+![Scenar.io Screenshot](https://s3.amazonaws.com/scenario/scenario-assets/scenario-screenshot.png)
 
 ## tutorialize.me
 
