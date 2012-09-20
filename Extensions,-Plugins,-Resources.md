@@ -185,6 +185,10 @@ Load your collections piece by piece. Very useful for large model sets.
 Simple helper function that makes it easy to work with nested Backbone collections
 * Source: [[https://gist.github.com/1610397]]
 
+### Backbone.CollectionSubset
+Create subsets of collections using filter functions that automatically update allowing you to create a tree of collections that is always in sync. 
+* [[https://github.com/anthonyshort/backbone.collectionsubset]]
+
 ### Backbone Query
 Provides NoSQL queries (like MongoDB) for backbone.js collections
 * good readme documentation
