@@ -1,5 +1,23 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## scenar.io by aelogica
+
+* _Link:_ [scenar.io](http://scenar.io/)
+* _Company:_ [AELOGICA LLC](http://aelogica.com/)
+
+* _Description:_ scenar.io helps agile teams collaborate to create and maintain user story maps for their software applications during the application concept and planning phase.  Users can collaborate in real time  while using external voice or video conferencing to discuss user stories and behavior.  Stories can be synced automatically with Pivotal Tracker.
+
+* Authors:
+  * Steven Talcott Smith (https://github.com/stalcottsmith)
+  * Krist Menina
+  * Marc Ignacio
+  * Nestor Pestelos
+
+* _Other Technologies Used:_
+    * Ruby on Rails
+    * MongoDB
+    * PusherApp
+
 ## tutorialize.me
 
 * _Link:_ [tutorialize.me](https://tutorialize.me)
