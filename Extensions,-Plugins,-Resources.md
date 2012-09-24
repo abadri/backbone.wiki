@@ -107,10 +107,6 @@ Pretty much just a collection and model id reference. Simple, but useful.
 * Enables you to override getters and setters with logic
 * [[https://github.com/asciidisco/Backbone.Mutators]]
 
-### Backbone.Accessors
-* Allow you control access to model attributes through custom getters and setters
-* [[https://github.com/DreamTheater/Backbone.Accessors]]
-
 ### Backbone.Chosen
 * One Collection, different model objects, mapped easy via configuration
 * [[https://github.com/asciidisco/Backbone.Chosen]]
