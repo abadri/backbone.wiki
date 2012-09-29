@@ -154,6 +154,11 @@ Storage
 * Allows your Backbone.js app to fetch and store data based on the JSON-RPC protocol
 * [[https://github.com/asciidisco/Backbone.Rpc]]
 
+### Backbone.Safe
+* Allows your Backbone.js app to store data in local storage when using 'set', as well
+as reloading on recreation with the same local storage key.
+* [[https://github.com/orizens/Backbone.Safe]]
+
 Relations
 ---------
 
