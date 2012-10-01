@@ -442,6 +442,9 @@ Other
 * Backbone stateful views.
 * [[https://github.com/sebpiq/backbone.statemachine]]
 
+### Backbone-FSM
+* Finite-state machine for Backbone Views and Models
+* [[https://github.com/fragphace/backbone-fsm]]
 
 ### Backbone.Shortcuts
 * Defines and dispatches keyboard shortcuts
