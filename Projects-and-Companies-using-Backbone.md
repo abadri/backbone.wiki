@@ -950,3 +950,14 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
    * Redis
 
 ![center](http://images-backstitch.s3.amazonaws.com/press/patterns.png)
+
+## official.fm
+* _Link:_ [[http://official.fm]]
+* _Description:_ Official.fm is a music management and promotion platform for artist and labels. Official.fm makes it easy to manage a few tracks or a large catalog, create customized pages and players to shared across social and promotional platforms and collect statistics on fan activity.
+* _Other Technologies Used:_
+   * Ruby on Rails
+   * jQuery
+   * Underscore.js
+   * PostgreSQL
+
+![center](https://dl.dropbox.com/s/9dqpt7n94g65i0i/Officialfm.png)
