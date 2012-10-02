@@ -143,6 +143,7 @@
 * Building a shared calendar with Backbone.js and FullCalendar: A step-by-step tutorial - [shinetech.com](http://blog.shinetech.com/2011/08/05/building-a-shared-calendar-with-backbone-js-and-fullcalendar-a-step-by-step-tutorial/)
 * How to switch views with Backbone.js – [blog.viison.com](http://blog.viison.com/post/11097185009/how-to-switch-views-using-backbonejs)
 * Backbone.js Screencast - Introduction and Views - [joeybeninghove.com](http://joeybeninghove.com/2011/08/16/backbone-screencast-introduction-views)
+* Master Space and Time With JavaScript, Book 3: Backbone - <http://www.noelrappin.com/mstwjs>
 
 ## In other languages
 
