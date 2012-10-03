@@ -144,6 +144,7 @@
 * How to switch views with Backbone.js – [blog.viison.com](http://blog.viison.com/post/11097185009/how-to-switch-views-using-backbonejs)
 * Backbone.js Screencast - Introduction and Views - [joeybeninghove.com](http://joeybeninghove.com/2011/08/16/backbone-screencast-introduction-views)
 * Master Space and Time With JavaScript, Book 3: Backbone - <http://www.noelrappin.com/mstwjs>
+* Backbone.js Tips and Tricks - [jules.boussekeyt.org](http://jules.boussekeyt.org/2012/backbonejs-tips-tricks.html)
 
 ## In other languages
 
