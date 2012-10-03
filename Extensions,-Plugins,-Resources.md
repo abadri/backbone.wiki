@@ -356,8 +356,8 @@ Widgets
 
 ### Backbone.Aura
 Backbone.Aura is a decoupled, event-driven architecture on top of Backbone.js for developing widget-based applications
-* Homepage: [[http://addyosmani.github.com/backbone-aura/]]
-* Source: [[https://github.com/addyosmani/backbone-aura]]
+* Homepage: [[http://addyosmani.github.com/aura/]]
+* Source: [[https://github.com/addyosmani/aura]]
 
 
 Routing
