@@ -961,3 +961,17 @@ It uses ANN algorithms to organize users news feed and creates recommended conte
    * PostgreSQL
 
 ![center](https://dl.dropbox.com/s/9dqpt7n94g65i0i/Officialfm.png)
+
+
+## Notism
+* _Link:_ [[https://www.notismapp.com]]
+* _Description:_ [Notism](https://www.notismapp.com) - A new way to discuss visual content with your team.
+Notism is a design feedback and online prototyping tool. You simply upload your design layouts, add interactions via hotspots, link screens and discuss your creative work with others. 
+
+* _Other Technologies Used:_
+   * Ruby on Rails
+   * jQuery
+   * MongoDB
+   * NodeJS
+
+![center](http://notism-screens.s3.amazonaws.com/notism-screen1.jpg)
