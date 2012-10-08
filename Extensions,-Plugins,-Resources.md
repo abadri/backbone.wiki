@@ -327,6 +327,13 @@ KnockoutJS-inspired declarative binding solution for Backbone Views.
 * Tests, TodosMVC, and examples.
 * [[https://github.com/politician/outback]]
 
+### Backbone.BindTo
+
+Extension for automatic binding and unbinding of model events to views.
+It defines two special view attributes  - bindToModel and bindToCollection. They are handled similar to events attribute, but instead of binding to dom events they bind to model/collection. Also this plugin takes care of cleaning events after the view is removed.
+
+[[https://github.com/RStankov/backbone-bind-to]]
+
 Templates
 ---------
 
