@@ -176,7 +176,7 @@ Relations
 
 
 Collection
-====
+----------
 
 ### Backbone.actAs.Paginatable
 Load your collections piece by piece. Very useful for large model sets.
@@ -210,7 +210,7 @@ Provides extensive querying, filtering, and searching functionality for backbone
 * [[https://github.com/bevry/query-engine]]
 
 View
-====
+----
 
 ### LayoutManager
 
