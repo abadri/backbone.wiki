@@ -341,14 +341,12 @@ Make jQuery plugins from your Backbone Views.
 * Create Backbone.Views with jQuery syntax: `$('.example').myView([options])`
 * https://github.com/meleyal/backbone.pluginview
 
-
 Templates
 ---------
 
 ### Backrub
 * [[https://github.com/juggy/backrub]]
 * Uses Handlebars.js and Backbone.View to keep your template updated on the page. Based on Sproutcore TemplateView.
-
 
 Helpers
 -------
@@ -374,9 +372,8 @@ Backbone.Aura is a decoupled, event-driven architecture on top of Backbone.js fo
 * Homepage: [[http://addyosmani.github.com/aura/]]
 * Source: [[https://github.com/addyosmani/aura]]
 
-
 Routing
-=======
+-------
 
 ### jQuery Mobile Routing
 * [[https://github.com/azicchetti/jquerymobile-router]] - a replacement for Backbone's routing, which is compatible with jQuery Mobile
@@ -388,9 +385,8 @@ Routing
 ### Query Parameters
 * [[https://github.com/jhudson8/backbone-query-parameters]] - provides query parameter support to backbone routes; especially useful for routes with optional parameters.  Traditional parameters *can* be used in conjunction with query parameters.
 
-
 Frameworks
-==========
+----------
 
 ### Backbone Boilerplate
 * [[https://github.com/tbranyen/backbone-boilerplate]] - A set of best practices and utilities for building Backbone.js applications 
@@ -423,7 +419,7 @@ Frameworks
 * Quickly write single-page apps following a hierarchical design pattern.
 
 Other
-=====
+-----
 
 ### Backbone.Analytics: Drop-In Google Analytics For Backbone's Router
 * [[https://github.com/kendagriff/backbone.analytics]]
