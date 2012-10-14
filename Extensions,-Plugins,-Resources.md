@@ -334,6 +334,14 @@ It defines two special view attributes  - bindToModel and bindToCollection. They
 
 [[https://github.com/RStankov/backbone-bind-to]]
 
+### Backbone.PluginView
+
+Make jQuery plugins from your Backbone Views.
+
+* Create Backbone.Views with jQuery syntax: `$('.example').myView([options])`
+* https://github.com/meleyal/backbone.pluginview
+
+
 Templates
 ---------
 
