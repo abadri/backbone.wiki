@@ -231,10 +231,12 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Link:_ [[http://meemoo.org/iframework/]]
 * _Code:_ [[https://github.com/meemoo]]
 * _Video:_ [[http://youtu.be/T_tCyYGLWKM]]
+* _Thesis:_ [[http://meemoo.org/blog/2012-04-23-finished-writing-back-to-code/]]
 * _Description:_ Meemoo is a visual programming / patching environment for modular hackable creative web apps.
 * _Author:_ [Forrest Oliphant](https://github.com/forresto) code, design, thesis [@forresto](https://twitter.com/#!/forresto)
 * _Other Technologies Used:_
    * jQueryUI
+* Also working on a generic data flow graph editor: [[https://github.com/meemoo/dataflow/]]
 
 ## Radio Deejay Birthday
 * _Link:_ [[http://www.deejay.it/D5/30-anni-radio-deejay/]]
