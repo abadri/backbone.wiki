@@ -1,7 +1,7 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
 ## Checklist.com
-* _Link:_ [Checklist.com](http://checklist.com)
+* _Link:_ [Checklist](http://checklist.com)
 * _Company:_ [Checklist.com B.V.](http://checklist.com/docs/about-us)
 * _Description_: Checklist is a smart to do application than not only provides you with a great Task Management application but also allows you to bootstrap your project with thousands of pre-made checklist templates. The Checklist web application is built using backbone which maps to our backend through a RESTful API. Performance is great and so is the user experience!
 * _API:_ [Checklist API](http://checklist.com/docs/developers)
