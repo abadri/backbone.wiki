@@ -1,11 +1,17 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
-## ReclineJS by Open Knowledge Foundation Labs
+## Checklist.com
+* _Link:_ [Checklist.com](http://checklist.com)
+* _Company:_ [Checklist.com B.V.](http://checklist.com/docs/about-us)
+* _Description_: Checklist is a smart to do application than not only provides you with a great Task Management application but also allows you to bootstrap your project with thousands of pre-made checklist templates. The Checklist web application is built using backbone which maps to our backend through a RESTful API. Performance is great and so is the user experience!
+* _API:_ [Checklist API](http://checklist.com/docs/developers)
+* _Other technologies used:_ MongoDB, Java, Spring
+
+![Checklist](http://src.checklist.com/prod/common/v1/img/tour.jpg)
 
 * _Link:_ [ReclineJS](http://reclinejs.com/)
 * _Company:_ [Open Knowledge Foundation Labs](http://okfnlabs.org/)
 * _Description_: ReclineJS is a a simple but powerful library for building data applications in pure Javascript and HTML. Building on Backbone, Recline supplies components and structure to data-heavy applications by providing a set of models (Dataset, Record/Row, Field), views (Grid, Map, Graph etc) and data connectors (to Google Docs, CSV, SOLR etc). It has a clean and modular design which makes it easy to integrate and extend. The Open Knowledge Foundation originally developed Recline to power the data explorer in their open-source [CKAN data management software](http://ckan.org/).
-
 * Authors:
   * [Rufus Pollock](https://github.com/rgrp)
   * [Max Ogden](https://github.com/maxogden)
