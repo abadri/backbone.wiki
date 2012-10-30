@@ -341,6 +341,15 @@ Make jQuery plugins from your Backbone Views.
 * Create Backbone.Views with jQuery syntax: `$('.example').myView([options])`
 * https://github.com/meleyal/backbone.pluginview
 
+### Backbone.ViewKit
+
+View management and transitions geared toward mobile applications.
+
+* manage multiple views through a single "view port"
+* create stacks of views and selectable lists of views
+* transition between views (slide, fade, etc.)
+* https://github.com/scttnlsn/backbone.viewkit
+
 Templates
 ---------
 
