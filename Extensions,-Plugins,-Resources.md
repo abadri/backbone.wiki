@@ -228,6 +228,15 @@ Make your BackboneJS apps dance with a composite application structure!
 * Source: [[https://github.com/derickbailey/backbone.marionette]]
 * Reference application: [[http://bbclonemail.heroku.com]]
 
+### Backbone.Stickit
+
+Model-View binding in Backbone style.
+
+* JavaScript configuration - clean up your templates.
+* Seamlessly integrates into the lifecycle and style of Backbone Views.
+* Read More: [[http://nytimes.github.com/backbone.stickit/]]
+* Source: [[https://github.com/NYTimes/backbone.stickit]]
+
 ### Yabbe (Yet Another Backbone Binding Exension)
 
 * Data binding that's designed to feel familiar to Backbone users
