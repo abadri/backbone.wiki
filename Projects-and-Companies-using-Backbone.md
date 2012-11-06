@@ -1,5 +1,15 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Web Audio Sequencer
+* _Link:_ [[http://webaudiosequencer.stuartkeith.com]]
+* _Author:_ Stuart Keith [[https://github.com/stuartkeith/]]
+* _Description:_ Web Audio Sequencer is an HTML5 web application used to compose music. It sources sounds from external websites, such as FreeSound and SoundCloud, using their APIs.
+* _Other Technologies Used:_
+   * Underscore.js
+   * jQuery
+   * RequireJS
+   * Web Audio API
+
 ## Clevertim.com
 * _Link:_ [[http://www.clevertim.com]]
 * _Company:_ Clevertim Ltd. [[http://www.clevertim.com/about/]]
