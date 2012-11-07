@@ -489,3 +489,7 @@ Other
 * Errors are thrown when Backbone instance does not have all the required methods of the interface.
 * Better organized code. Keep your interfaces separate, with comments - a well-documented reference point for the methods in your Models, Collections, Views, and Routers. (Not for production). 
 * [[https://github.com/luke-siedle/backbone-interface]]
+
+### Backbone.Service
+* Aims to help with the cases when restul API is not an option.
+* [[https://github.com/mkuklis/backbone.service]]
