@@ -1,5 +1,17 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Themeshaker.com
+* _Link:_ [Themeshaker.com](http://www.themeshaker.com)
+* _Description_: Find WordPress themes quickly and easily. Themeshaker is a powerful filtering tool that delivers exactly what you are looking for.
+* _Other technologies used:_ 
+   * Ruby on Rails
+   * PostgreSQL
+   * Underscore.js
+   * jQuery
+   * Sass
+
+![Themeshaker.com](http://i.imgur.com/Rczip.jpg)
+
 ## Web Audio Sequencer
 * _Link:_ [[http://webaudiosequencer.stuartkeith.com]]
 * _Author:_ Stuart Keith [[https://github.com/stuartkeith/]]
