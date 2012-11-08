@@ -1028,3 +1028,15 @@ Notism is a design feedback and online prototyping tool. You simply upload your 
    * NodeJS
 
 ![center](http://notism-screens.s3.amazonaws.com/notism-screen1.jpg)
+
+## Election Results -- The Huffington Post
+* _Link:_ [[http://elections.huffingtonpost.com/2012/results]]
+* _Description:_ The Huffington Post's live election dashboard included results for presidential, senate and house races at national and state levels.
+* _Other Technologies Used:_
+    * Ruby on Rails
+    * Underscore.js
+    * jQuery
+    * RaphaelJS
+    * Twitter Bootstrap
+
+![center](http://bycoffe.s3.amazonaws.com/Screen%20shot%202012-11-08%20at%205.12.18%20PM.png)
