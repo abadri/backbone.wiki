@@ -149,6 +149,7 @@
 * Backbone.js Tips and Tricks - [jules.boussekeyt.org](http://jules.boussekeyt.org/2012/backbonejs-tips-tricks.html)
 * Memory free Backbone.Router [jules.boussekeyt.org](http://jules.boussekeyt.org/2012/memory-free-backbone-router.html)
 * Model is stateful [smagch.github.com](http://smagch.github.com/posts/2012-11-20-model-is-stateful.html)
+* Integrating Backbone with Laravel PHP framework [maxoffsky blog](http://maxoffsky.com/maxoffsky-blog/building-restful-api-in-laravel-part-3-integration-with-backbonejs/)
 
 ## In other languages
 
