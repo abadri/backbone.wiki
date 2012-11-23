@@ -10,7 +10,7 @@
 * TodoMVC app source: [[https://github.com/addyosmani/todomvc/tree/gh-pages/architecture-examples/backbone]]
 
 ### Strut - An ImpressJS GUI by Matt Crinklaw
-* Demo: [[http://tantaman.github.com/Strut/web/index.html]]
+* Demo: [[http://tantaman.github.com/Strut/web-dist/index.html]]
 * Source: [[https://github.com/tantaman/Strut]]
 
 ### Ostio — open-source forum for GitHub projects
