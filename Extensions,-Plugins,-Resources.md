@@ -218,16 +218,6 @@ View
 * Source: [[https://github.com/tbranyen/backbone.layoutmanager]]
 * Screencast: [[http://tbranyen.com/post/announcing-backbonejs-layoutmanager]]
 
-### Backbone.Marionette
-
-Make your BackboneJS apps dance with a composite application structure!
-
-* Better application startup structure through application initializers
-* Built in event aggregator, for convenient application level events
-* RegionManagers to properly display / remove view instances, including memory leak cleanup
-* Source: [[https://github.com/derickbailey/backbone.marionette]]
-* Reference application: [[http://bbclonemail.heroku.com]]
-
 ### Backbone.Stickit
 
 Model-View binding in Backbone style.
@@ -417,6 +407,16 @@ Frameworks
 
 ### Chaplin
 * [[https://github.com/chaplinjs/chaplin]] - An opinionated, full-featured architecture framework for creating complex single-page applications with a strong emphasis on memory management and class heirarchies. Includes a powerful CollectionView class, rails-style routing with proper params hash, and controller patterns. 
+
+### Backbone.Marionette
+
+Make your BackboneJS apps dance with a composite application structure!
+
+* Better application startup structure through application initializers
+* Built in event aggregator, for convenient application level events
+* RegionManagers to properly display / remove view instances, including memory leak cleanup
+* Source: [[https://github.com/derickbailey/backbone.marionette]]
+* Reference application: [[http://bbclonemail.heroku.com]]
 
 ### Mixin.js
 * Provides mixin classes for a local collections (not stored on a server) and for mixing Backbone.Events into any class (including a check if they are mixed-in).
