@@ -412,11 +412,11 @@ Frameworks
 ### Backbone.CQRS
 * [[https://github.com/jamuhl/backbone.CQRS]] - Backbone extension to provide CQRS integration down to clientside
 
-### Brunch
-* [[http://brunch.io]] - provides a powerful, rails-like directory structure & includes great "wheels" (eco, stitch, jasmine)
-
 ### Capt by Ben Nolan
 * [[http://bennolan.com/2010/12/13/capt-a-tool-for-backbone.html]]
+
+### Chaplin
+* [[https://github.com/chaplinjs/chaplin]] - An opinionated, full-featured architecture framework for creating complex single-page applications with a strong emphasis on memory management and class heirarchies. Includes a powerful CollectionView class, rails-style routing with proper params hash, and controller patterns. 
 
 ### Mixin.js
 * Provides mixin classes for a local collections (not stored on a server) and for mixing Backbone.Events into any class (including a check if they are mixed-in).
@@ -480,6 +480,8 @@ Other
 * leverages [keymaster.js](https://github.com/madrobby/keymaster)
 * [[https://github.com/bry4n/backbone-shortcuts]]
 
+### Brunch
+* [[http://brunch.io]] - provides a powerful, rails-like directory structure and a powerful, extensible set of component generators (for working with Jade, handlebars, sass, less, stylus, etc.)
 
 ### Backbone Tastypie
 * Modifications to Backbone's Model an Collection so that they play nice with django-tastypie. Includes a way to easily paginate over a resource list and a way to access the associated meta information.
