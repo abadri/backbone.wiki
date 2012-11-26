@@ -1,5 +1,16 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+
+## 20 Minutes
+* _Company:_ [20 Minutes](http://20minutes.fr)
+* _Description:_ 20 Minutes is a French newspaper, it uses Backbone.js to power its new back-office.  
+* _Other technologies used:_
+   * Handlebars.js
+   * VisualSearch.js
+   * Python (Django)
+
+![backoffice](https://dl.dropbox.com/u/22322760/backoffice.png)   
+
 ## Webmon.com
 * _Link:_ [webmon.com](http://webmon.com/)
 * _Description_: Webmon is a web availability monitoring and escalation service that allows you to monitor your online services and get notified upon downtime and error conditions. Webmon also offers realtime dashboards to compare service performances in realtime and take action when needed.
