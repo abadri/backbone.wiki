@@ -1,5 +1,10 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Stripe
+* _Company:_ [Stripe](https://stripe.com/)
+* _Description:_ Stripe makes it easy to start accepting credit cards on the web today.  
+
+![dashboard](https://dl.dropbox.com/u/7743293/dashboard.png)
 
 ## 20 Minutes
 * _Company:_ [20 Minutes](http://20minutes.fr)
