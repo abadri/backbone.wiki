@@ -1,5 +1,11 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Belly
+* _Company:_ [Belly](http://bellycard.com/)
+* _Description:_ Belly is loyalty the way it should be.
+
+![Merchant App](http://f.cl.ly/items/2g0Z1k2z3Q2h2a0q2i2Y/Screen%20Shot%202012-11-28%20at%206.58.45%20PM.png)
+
 ## Stripe
 * _Company:_ [Stripe](https://stripe.com/)
 * _Description:_ Stripe makes it easy to start accepting credit cards on the web today.  
