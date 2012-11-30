@@ -12,6 +12,17 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ![dashboard](https://dl.dropbox.com/u/7743293/dashboard.png)
 
+## Bitdeli
+* _Company:_ [Bitdeli](https://bitdeli.com)
+* _Description:_ The easiest way to create custom analytics. Backed by open-source Python and GitHub.
+* _Other technologies used:_
+   * Handlebars.js
+   * d3.js
+   * Python (Tornado)
+   * Erlang
+
+![Bitdeli Home Screen](http://i.imgur.com/iO3pQ.png)  
+
 ## 20 Minutes
 * _Company:_ [20 Minutes](http://20minutes.fr)
 * _Description:_ 20 Minutes is a French newspaper, it uses Backbone.js to power its new back-office.  
