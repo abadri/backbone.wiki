@@ -85,6 +85,11 @@ Simple helpers to configure your models from one configuration object.
 * Provides the replacement of out-of-range values with data from the defaults hash
 * [[http://github.com/toddself/Backbone.Validator]]
 
+### backbone-view-model
+
+* Store view related attributes on a Backbone.ViewModel and keep your Backbone.Model to persistance/state attributes
+* [[http://github.com/tommyh/backbone-view-model]]
+
 ### Backbone.ModelRef
 * Lets you build your views while you wait for models to load.
 * Notifies you when a model unloads so you can change your view state.
