@@ -8,6 +8,14 @@ The following is a list of companies and projects using Backbone.js in productio
 ![shortcutFoo](http://d2r64hzyhllbrg.cloudfront.net/shortcutfoohomepage.png)
 
 
+## JSLogger
+
+* _Company:_ [JSLogger](http://jslogger.com/)
+* _Description:_ Log Javascript errors and events in the cloud
+
+![JSLogger](http://jslogger.com/images/screenshots/screen_9.png)
+
+
 ## Hipset
 
 * _Company:_ [Hipset](http://hipset.com/)
