@@ -1,5 +1,13 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## ShortcutFoo
+
+* _Company:_ [ShortcutFoo](https://www.shortcutfoo.com)
+* _Description:_ ShortcutFoo Helps You Master Keyboard Shortcuts
+
+![shortcutFoo](http://d2r64hzyhllbrg.cloudfront.net/shortcutfoohomepage.png)
+
+
 ## Hipset
 
 * _Company:_ [Hipset](http://hipset.com/)
