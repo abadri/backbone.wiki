@@ -12,6 +12,13 @@ The following is a list of companies and projects using Backbone.js in productio
 
 * _Company:_ [JSLogger](http://jslogger.com/)
 * _Description:_ Log Javascript errors and events in the cloud
+* _Other Technologies Used:_
+  * Underscore.js
+  * jQuery Mobile
+  * NodeJS
+  * ExpressJS
+  * MongoDB
+  * Redis
 
 ![JSLogger](http://jslogger.com/images/screenshots/screen_9.png)
 
