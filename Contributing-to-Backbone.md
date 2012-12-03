@@ -13,7 +13,7 @@ $ git clone git://github.com/documentcloud/backbone.git
 $ cd backbone
 ```
 
-Next, open `test/test.html` to run the [QUnit](http://docs.jquery.com/Qunit) test suite.  If you see all the tests passing, you're ready to contribute!
+Next, open `test/index.html` to run the [QUnit](http://docs.jquery.com/Qunit) test suite.  If you see all the tests passing, you're ready to contribute!
 
 ## Contributing to the Backbone documentation
 
