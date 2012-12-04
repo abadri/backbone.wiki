@@ -1,5 +1,12 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## My Brick Builds
+* _Company:_ [My Brick Builds](http://mybrickbuilds.com/)
+* _Description:_ Share your favorite LEGO builds with friends
+
+![My Brick Builds](http://i.imgur.com/gXkyq.png)
+
+
 ## ShortcutFoo
 
 * _Company:_ [ShortcutFoo](https://www.shortcutfoo.com)
