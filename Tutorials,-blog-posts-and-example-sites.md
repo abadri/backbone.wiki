@@ -94,6 +94,9 @@
 * Backbone.sync + GitHub API : read markdown files from your GitHub Repository
  * Source : [[https://github.com/k33g/ossicle/blob/master/js/backbone.sync/backbone-sync-github.js]]
  * Sample : [[https://github.com/k33g/ossicle/blob/master/index-bb-github-api.html]]
+* override `.sync()` + LRUCache : return [Promise](http://api.jquery.com/promise/) when there is a cache
+ * Source : <https://github.com/smagch/backbone-examples/tree/gh-pages/filter>
+ * Sample : <http://smagch.github.com/backbone-examples/filter/#comment/create_ts>
 
 ### Backbone Hangman
 * Demo: [[http://backbone-hangman.heroku.com/]]
