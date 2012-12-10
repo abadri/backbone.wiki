@@ -500,3 +500,8 @@ Other
 ### Backbone.Service
 * Aims to help with the cases when restul API is not an option.
 * [[https://github.com/mkuklis/backbone.service]]
+
+### Backbone.GoogleMaps
+* A Backbone JS extension for interacting with the Google Maps API (v3.10)
+* Bind Google Maps Markers and InfoWindow overlays to Backbone Models / Collections
+* [[https://github.com/eschwartz/backbone.googlemaps]]
