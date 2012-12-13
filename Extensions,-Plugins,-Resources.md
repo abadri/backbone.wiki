@@ -127,9 +127,6 @@ Storage
 * Making it easy to use backbone with couchdb.
 * [[https://github.com/pyronicide/backbone.couchdb.js]]
 
-### Small Backbone ORM 
-* [[https://github.com/juggy/backbone-orm]]
-
 ### Backbone.ioBind
 * Bind Socket.io events to backbone models & collections.
 * Includes optional replacement for Backbone.sync for use with Socket.io.
@@ -141,7 +138,7 @@ Storage
 
 ### Backbone-slet
 * Get and set local variables that won't persist on save() calls
-* [[https://github.com/jrs2ea/backbone.slet]]
+* [[https://github.com/itsjoesullivan/Backbone.slet]]
 
 ### Backbone.SharePoint
 * Work with SharePoint items and list as Backbone Models and Collections.
@@ -182,6 +179,8 @@ Relations
 * Relational associations for Backbone
 * [[https://github.com/dbrady/ligament.js]]
 
+### backbone-orm
+* [[https://github.com/juggy/backbone-orm]]
 
 Collection
 ----------
