@@ -1,5 +1,14 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Close.io
+* _Company:_ [Close.io](http://close.io/) by [Elastic](https://elasticsales.com/) (we're hiring!)
+* _Description:_ Sales communication software that combines a CRM, phone system, and emailing in one beautiful workflow.
+* _Other technologies used:_
+  * Frontend: handlebars.js, backbone-declarative, backbone-forms, RequireJS, grunt, LESS
+  * Backend: Python, Flask, MongoDB, AWS
+![Close.io](http://f.cl.ly/items/373N0F1m3k1A2P3o3n3L/Image%202012.12.13%203:03:24%20PM.png)
+
+
 ## My Brick Builds
 * _Company:_ [My Brick Builds](http://mybrickbuilds.com/)
 * _Description:_ Share your favorite LEGO builds with friends
