@@ -167,10 +167,6 @@ as reloading on recreation with the same local storage key.
 Relations
 ---------
 
-### Ligament
-* Relational associations for Backbone
-* [[https://github.com/dbrady/ligament.js]]
-
 ### Backbone-relational
 * Get and set relations (one-to-one, one-to-many, many-to-one) for Backbone models
 * [[https://github.com/PaulUithol/Backbone-relational]]
@@ -178,6 +174,13 @@ Relations
 ### Backbone-associations
 * Inspired by Backbone-relational. Provides a lightweight and performant implementation of setting up associations between models
 * [[https://github.com/dhruvaray/backbone-associations]]
+
+### Backbone.Rel
+[[https://github.com/masylum/Backbone.Rel]]
+
+### Ligament
+* Relational associations for Backbone
+* [[https://github.com/dbrady/ligament.js]]
 
 
 Collection
