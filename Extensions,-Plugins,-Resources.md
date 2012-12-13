@@ -176,7 +176,7 @@ Relations
 * [[https://github.com/dhruvaray/backbone-associations]]
 
 ### Backbone.Rel
-[[https://github.com/masylum/Backbone.Rel]]
+* [[https://github.com/masylum/Backbone.Rel]]
 
 ### Ligament
 * Relational associations for Backbone
