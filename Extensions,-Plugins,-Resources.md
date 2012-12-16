@@ -116,6 +116,10 @@ Pretty much just a collection and model id reference. Simple, but useful.
 * One Collection, different model objects, mapped easy via configuration
 * [[https://github.com/asciidisco/Backbone.Chosen]]
 
+### Backbone fetch cache
+* Cache calls to `fetch` in memory and localStorage. Handy when you don't control the cache headers on the API you're calling.
+* [[https://github.com/mrappleton/backbone-fetch-cache]]
+
 Storage
 -------
 
@@ -219,6 +223,10 @@ Provides extensive querying, filtering, and searching functionality for backbone
 * supports optional live collections (when a model is changed, added or removed, it can automatically be tested against the collections queries, filters, and search string, if it fails, remove it from the collection)
 * supports parent and child collections (when a parent collection has a model removed, it is removed from the child collection too, when a parent collection has a model added or changed, it is retested against the child collection)
 * [[https://github.com/bevry/query-engine]]
+
+### Backbone fetch cache
+* Cache calls to `fetch` in memory and localStorage. Handy when you don't control the cache headers on the API you're calling.
+* [[https://github.com/mrappleton/backbone-fetch-cache]]
 
 View
 ----
