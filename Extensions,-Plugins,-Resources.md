@@ -379,7 +379,7 @@ Helpers
 -------
 
 ### Builder (DOM Builder for Backbone Views)
-* Source: [[https://github.com/creationix/builder]]
+* Source: [[https://github.com/creationix/dombuilder]]
 
 Widgets
 -------
