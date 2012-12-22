@@ -1,5 +1,17 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## hoteldepot.in
+* _Link:_ [[http://www.hoteldepot.in/]]
+* _Description:_ [hoteldepot.in](http://www.hoteldepot.in/) compares widest range of hotels all over India from multiple sites at once and book at the cheapest rates.Smarter hotel research by starring,tagging and noting hotels
+* _Other Technologies Used:_
+   * Play Framework
+   * Elasticsearch
+   * jQuery
+   * MongoDB
+   * Zurb Foundation
+![](http://www.hoteldepot.in/public/images/screenshot221212.jpeg)
+
+
 ## Close.io
 * _Company:_ [Close.io](http://close.io/) by [Elastic](https://elasticsales.com/) (we're hiring!)
 * _Description:_ Sales communication software that combines a CRM, phone system, and emailing in one beautiful workflow.
