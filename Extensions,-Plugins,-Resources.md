@@ -173,7 +173,7 @@ Relations
 * [[https://github.com/PaulUithol/Backbone-relational]]
 
 ### Backbone-associations
-* Inspired by Backbone-relational. Provides a lightweight and performant implementation of setting up associations between models
+* Provides a lightweight and performant implementation of setting up associations between Backbone models
 * [[https://github.com/dhruvaray/backbone-associations]]
 
 ### Backbone.Rel
