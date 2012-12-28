@@ -1,5 +1,16 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## dbpatterns.com
+* _Link:_ [[http://www.dbpatterns.com/]]
+* _Source:_ [[http://github.com/fatiherikli/dbpatterns]]
+* _Description:_ Dbpatterns is a service that allows you to create, share, explore database models on the web. And also you can fork already created database models.
+* _Other Technologies Used:_
+    * Django
+    * MongoDB
+    * Tastypie
+
+![Dbpatterns](http://i.imgur.com/3RZuW.png)
+
 ## hoteldepot.in
 * _Link:_ [[http://www.hoteldepot.in/]]
 * _Description:_ [hoteldepot.in](http://www.hoteldepot.in/) compares widest range of hotels all over India from multiple sites at once and book at the cheapest rates.Smarter hotel research by starring,tagging and noting hotels
