@@ -368,6 +368,17 @@ View management and transitions geared toward mobile applications.
 * transition between views (slide, fade, etc.)
 * https://github.com/scttnlsn/backbone.viewkit
 
+### Backbone.ViewDSL
+
+[[http://andreypopp.github.com/backbone.viewdsl/]]
+
+Backbone.ViewDSL is a tiny library which provides a DSL for defining Backbone.View hierarchies. If you are tired of manually composing views in your Backbone application and want to get rid of all accompanying boilerplate then this library could help a bit.
+
+Backbone.ViewDSL provides a DSL built on top of HTML with the following features:
+* view instantiation (optionally loaded from AMD modules)
+* conditional exclusion of DOM elements from a final result
+* string and DOM node values interpolation
+
 Templates
 ---------
 
