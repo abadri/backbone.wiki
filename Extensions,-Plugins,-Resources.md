@@ -466,6 +466,13 @@ Make your BackboneJS apps dance with a composite application structure!
 * [[https://github.com/dgreisen/Backbone-Traversal]]
 * Quickly write single-page apps following a hierarchical design pattern.
 
+### Backbone.Brace
+* [[https://bitbucket.org/atlassian/backbone-brace]]
+* [[http://blogs.atlassian.com/2012/11/add-some-strength-to-your-backbone/]]
+* Models declare what attributes they expose, and all classes declare what events they expose
+* Mixins allow mixing in methods / initializers / attributes / events to backbone classes
+* Lightweight relational structure for creating cascading model / collection hierarchies
+
 Other
 -----
 
