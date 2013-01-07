@@ -233,9 +233,9 @@ View
 
 ### LayoutManager
 
-* A manager for templates & layouts in Backbone.js
+* A layout and template manager for Backbone.js applications.
 * Source: [[https://github.com/tbranyen/backbone.layoutmanager]]
-* Screencast: [[http://tbranyen.com/post/announcing-backbonejs-layoutmanager]]
+* Docs: [[http://layoutmanager.org]]
 
 ### Backbone.Stickit
 
