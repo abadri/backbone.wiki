@@ -1,5 +1,19 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Figurepool
+* _Link:_ [[http://figurepool.com/]]
+* _Description:_ Figurepool is an online HTML5 diagramming tool and platform for browsing & sharing diagrams. Figurepool uses Backbone.js on both the client and server sides.
+* _Other Technologies Used:_
+    * NodeJS
+    * ExpressJS
+    * CouchDB
+    * MongoDB (GridFS)
+    * ElasticSearch
+    * Redis
+
+
+![Figurepool](http://i.imgur.com/n5Cqd.jpg)
+
 ## dbpatterns.com
 * _Link:_ [[http://www.dbpatterns.com/]]
 * _Source:_ [[http://github.com/fatiherikli/dbpatterns]]
