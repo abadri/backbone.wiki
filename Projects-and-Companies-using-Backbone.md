@@ -1,5 +1,9 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Del.icio.us
+* _Link:_ [[http://delicious.com/]]
+* _Description:_ Delicious is a free service designed to be the best place to save what you love on the web, whether it's a video, picture, product, blog post, article or music. We then help you remember and find it later. It’s using [Brunch](http://brunch.io) as application builder and [Chaplin](http://chaplinjs.org) as a framework on top of backbone.js.
+
 ## Figurepool
 * _Link:_ [[http://figurepool.com/]]
 * _Description:_ Figurepool is an online HTML5 diagramming tool and platform for browsing & sharing diagrams. Figurepool uses Backbone.js on both the client and server sides.
