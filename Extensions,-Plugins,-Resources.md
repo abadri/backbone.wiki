@@ -392,6 +392,13 @@ Helpers
 ### Builder (DOM Builder for Backbone Views)
 * Source: [[https://github.com/creationix/dombuilder]]
 
+Events
+-------
+
+### Namespaced Events
+jQuery style namespacing ([[http://docs.jquery.com/Namespaced_Events]]) of Backbone's Events object
+* Source: [[https://github.com/wheresrhys/backbone.namespaced-events]]
+
 Widgets
 -------
 
