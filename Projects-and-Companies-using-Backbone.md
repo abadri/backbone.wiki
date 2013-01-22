@@ -98,9 +98,22 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ## Stripe
 * _Company:_ [Stripe](https://stripe.com/)
-* _Description:_ Stripe makes it easy to start accepting credit cards on the web today.  
+* _Description:_ Stripe makes it easy to start accepting credit cards on the web today. 
 
 ![dashboard](https://dl.dropbox.com/u/7743293/dashboard.png)
+
+## LearnVest Money Center
+* _Company:_ [LearnVest](http://www.learnvest.com/)
+* _Description:_ LearnVest makes hard financial decisions easy, with dedicated experts, intuitive budgeting, brilliant advice. The LearnVest Money Center uses backbone models and collections to give you fast access to your financial big picture.
+* _Other technologies used:_
+   * Handlebars.js
+   * Marionette.js
+   * HighCharts
+   * RequireJS
+   * Compass CSS
+
+![Money Center](https://dl.dropbox.com/u/4101237/lv-money-center-cc-goal.png)
+
 
 ## Bitdeli
 * _Company:_ [Bitdeli](https://bitdeli.com)
