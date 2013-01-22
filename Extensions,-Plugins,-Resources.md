@@ -246,6 +246,14 @@ Model-View binding in Backbone style.
 * Read More: [[http://nytimes.github.com/backbone.stickit/]]
 * Source: [[https://github.com/NYTimes/backbone.stickit]]
 
+### Backbone.Courier
+
+Provides an easy to use message path through which views can communicate up and down your view hierarchy.
+
+* Bubble events from views to their parents, grandparents, etc.
+* Alternative to explicit dependencies, trigger chains, and event aggregators.
+* Project: https://github.com/dgbeck/backbone.courier
+
 ### Yabbe (Yet Another Backbone Binding Exension)
 
 * Data binding that's designed to feel familiar to Backbone users
