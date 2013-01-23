@@ -410,6 +410,11 @@ jQuery style namespacing ([[http://docs.jquery.com/Namespaced_Events]]) of Backb
 Widgets
 -------
 
+### Backgrid
+A semantic, easily stylable, light weight and yet extremely flexible set of widgets for building data grids.
+* Source: [[https://github.com/wyuenho/backgrid]]
+* Documentation: [[http://wyuenho.github.com/backgrid/]]
+
 ### Slickback (integration with SlickGrid)
 
 * Source: [[http://github.com/teleological/slickback]]
