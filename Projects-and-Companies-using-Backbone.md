@@ -1,5 +1,11 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Readlet
+* _Link:_ [[http://rdlet.com/]]
+* _Description:_ Readlet is a browser-based Wikipedia reader that works completely client-side. You can share collections of articles, and read offline. It features a horizontally scrollable reading area suitable for navigating across articles faster. And it's completely [open source](https://github.com/juliocesar/readlet). Built using [Hopla](http://hopla.io).
+
+![Readlet](http://i.imgur.com/TQaDOVk.jpg)
+
 ## Del.icio.us
 * _Link:_ [[http://delicious.com/]]
 * _Description:_ Delicious is a free service designed to be the best place to save what you love on the web, whether it's a video, picture, product, blog post, article or music. We then help you remember and find it later. It’s using [Brunch](http://brunch.io) as application builder and [Chaplin](http://chaplinjs.org) as a framework on top of backbone.js.
