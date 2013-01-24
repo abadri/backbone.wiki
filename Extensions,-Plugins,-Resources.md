@@ -421,6 +421,11 @@ A semantic, easily stylable, light weight and yet extremely flexible set of widg
 * Example: [[http://teleological.github.com/slickback]]
 * Documentation: [[https://github.com/teleological/slickback/wiki]]
 
+### bbGrid 
+That's an extendable grid system (jqGrid like) developed on Backbone, Twitter Bootstrap and jQuery.
+* Source: [[http://github.com/direct-fuel-injection/bbGrid]]
+* Documentation && Examples: [[http://direct-fuel-injection.github.com/bbGrid]]
+
 ### Vienna IKS Editables
 * Homepage: [[http://wiki.iks-project.eu/index.php/VIE]]
 * Annotated Source: [[http://bergie.github.com/VIE/]]
