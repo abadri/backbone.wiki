@@ -2,7 +2,7 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ## Readlet
 * _Link:_ [[http://rdlet.com/]]
-* _Description:_ Readlet is a browser-based Wikipedia reader that works completely client-side. You can share collections of articles, and read offline. It features a horizontally scrollable reading area suitable for navigating across articles faster. And it's completely [open source](https://github.com/juliocesar/readlet). Built using [Hopla](http://hopla.io).
+* _Description:_ Readlet is a Wikipedia reader. You can share collections of articles, and read offline. It features a horizontally scrollable reading area suitable for navigating across articles faster. And it's completely [open source](https://github.com/juliocesar/readlet). Built using [Hopla](http://hopla.io).
 
 ![Readlet](http://i.imgur.com/TQaDOVk.jpg)
 
