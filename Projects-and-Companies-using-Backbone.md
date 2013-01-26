@@ -1,5 +1,11 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## ZingProject
+* _Link:_ [[https://zingproject.com]]
+* _Description:_ ZingProject is a real-time collaboration and project management tool that offers ticket tracking, time management, project organization, streaming updates, and much more. With Zing, you create the workflow that works best for you and your team. Built using the latest technologies, taking full advantage of [Backbone.js](http://backbonejs.org), [NodeJS](http://nodejs.org), and [MongoDB](http://www.mongodb.org), ZingProject is not only smart, but wickedly fast. From software developers to project managers to writers and wedding planners, it has been dubbed “project management for everyone.”
+
+![ZingProject](https://zingproject.com/css/images/zing_for_backbone.png)
+
 ## Readlet
 * _Link:_ [[http://rdlet.com/]]
 * _Description:_ Readlet is a Wikipedia reader. You can share collections of articles, and read offline. It features a horizontally scrollable reading area suitable for navigating across articles faster. And it's completely [open source](https://github.com/juliocesar/readlet). Built using [Hopla](http://hopla.io).
