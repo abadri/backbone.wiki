@@ -237,6 +237,21 @@ View
 * Source: [[https://github.com/tbranyen/backbone.layoutmanager]]
 * Docs: [[http://layoutmanager.org]]
 
+### Backbone.Courier
+
+Easily bubble events up your view hierarchy.
+
+* Provides an intuitive message path through which views can communicate, free of explicit dependencies.
+* Project: https://github.com/rotundasoftware/backbone.courier
+
+### Backbone.Subviews
+
+A minimalist view mixin for creating and managing subviews in your Backbone.js applications.
+
+* Use a clear and consistent syntax to insert subviews in your templates.
+* Can be mixed into any view class, including the base views in Marionette, LayoutManager, etc.
+* Project: https://github.com/rotundasoftware/backbone.subviews
+
 ### Backbone.Stickit
 
 Model-View binding in Backbone style.
@@ -245,14 +260,6 @@ Model-View binding in Backbone style.
 * Seamlessly integrates into the lifecycle and style of Backbone Views.
 * Read More: [[http://nytimes.github.com/backbone.stickit/]]
 * Source: [[https://github.com/NYTimes/backbone.stickit]]
-
-### Backbone.Courier
-
-Provides an easy to use message path through which views can communicate up and down your view hierarchy.
-
-* Bubble events from views to their parents, grandparents, etc.
-* Alternative to explicit dependencies, trigger chains, and event aggregators.
-* Project: https://github.com/dgbeck/backbone.courier
 
 ### Yabbe (Yet Another Backbone Binding Exension)
 
