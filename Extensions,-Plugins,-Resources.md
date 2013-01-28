@@ -193,6 +193,10 @@ Collection
 A pageable, drop-in replacement for Backbone.Collection. Supports client-side and server-side pagination,  single page and global sorting, and client-side bi-directional event handling. Inspired by Backbone.Paginator, but much better.
 * [[https://github.com/wyuenho/backbone-pageable]]
 
+### backbone-cappedcollection
+Capped Collections for BackboneJS. 
+* [[https://github.com/FGRibreau/backbone-cappedcollection]]
+
 ### Backbone.actAs.Paginatable
 Load your collections piece by piece. Very useful for large model sets.
 * [[https://github.com/iVariable/Backbone.actAs.Paginatable]]
