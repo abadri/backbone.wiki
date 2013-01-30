@@ -1,5 +1,11 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Verbling
+* _Link:_ [[https://verbling.com]]
+* _Description:_ Verbling is a language learning app built on Backbone and Node. It connects language learners for 1-on-1 practice sessions through live video chat (currently over flash, soon to be WebRTC), and hosts live English classes 24 / 7.
+
+![Verbling](https://s3.amazonaws.com/verbling-static/verbling-screenshot.png)
+
 ## ZingProject
 * _Link:_ [[https://zingproject.com]]
 * _Description:_ ZingProject is a real-time collaboration and project management tool that offers ticket tracking, time management, project organization, streaming updates, and much more. With Zing, you create the workflow that works best for you and your team. Built using the latest technologies, taking full advantage of [Backbone.js](http://backbonejs.org), [NodeJS](http://nodejs.org), and [MongoDB](http://www.mongodb.org), ZingProject is not only smart, but wickedly fast. From software developers to project managers to writers and wedding planners, it has been dubbed “project management for everyone.”
