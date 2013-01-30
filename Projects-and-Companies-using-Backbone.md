@@ -1,5 +1,13 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Soribada
+* _Link:_ [[http://soribada.com]]
+* _Description:_ New ‘Soribada 2.0’ which based on ‘Backbone’, is developed as flexible framework to fit an external environment. Through the overall renovation which changing a parts of ‘iFrame’ to fully ‘Ajax’ based, ‘Soribada 2.0’ make a visitor's usability extremely higher than before. Especially, many developers can utilize work standardization together by making ‘Component’ through ‘Model’ and ‘View’ from ‘Backbone’, 
+realizing the ‘View’ on framework through embodying Delegate Methods into Soribada own ‘App Framework’.
+Now Soribada 2.0 only can be accessed in Korea, but the web-site which accessible from foreign country will be developed soon.
+
+![Soribada](http://image.soribada.com/image/devteam/screenforbb.png)
+
 ## Verbling
 * _Link:_ [[https://verbling.com]]
 * _Description:_ Verbling is a language learning app built on Backbone and Node. It connects language learners for 1-on-1 practice sessions through live video chat (currently over flash, soon to be WebRTC), and hosts live English classes 24 / 7.
