@@ -1,5 +1,11 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Sandglaz
+* _Link:_ [[http://sandglaz.com]]
+* _Description:_ Sandglaz is the simplest way for teams to collaborate and plan on their tasks. The Sandglaz Mobile Web App is built on Backbone. 1. It is designed for a fast, silky smooth design and user experience. 2. Fluid task input so you can add tasks quickly into your grids. 3. Easy grid sharing with collaborators and coworkers. 4. Ability to set or change due dates for regular and recurring tasks. 
+
+![Verbling](https://s3.amazonaws.com/sandglaz/images/106/large.png)
+
 ## Soribada
 * _Link:_ [[http://soribada.com]]
 * _Description:_ New ‘Soribada 2.0’ which based on ‘Backbone’, is developed as flexible framework to fit an external environment. Through the overall renovation which changing a parts of ‘iFrame’ to fully ‘Ajax’ based, ‘Soribada 2.0’ make a visitor's usability extremely higher than before. Especially, many developers can utilize work standardization together by making ‘Component’ through ‘Model’ and ‘View’ from ‘Backbone’, 
