@@ -396,7 +396,7 @@ View management and transitions geared toward mobile applications.
 
 ### Backbone.ViewDSL
 
-[[http://andreypopp.github.com/backbone.viewdsl/]]
+[[http://andreypopp.github.com/backbone.viewdsl/]] or install via bower `bower install backbone.viewdsl`
 
 Backbone.ViewDSL is a tiny library which provides a DSL for defining Backbone.View hierarchies. If you are tired of manually composing views in your Backbone application and want to get rid of all accompanying boilerplate then this library could help a bit.
 
