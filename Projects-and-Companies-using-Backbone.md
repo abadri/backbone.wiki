@@ -1232,3 +1232,14 @@ Notism is a design feedback and online prototyping tool. You simply upload your 
     * jQuery
     * Cucumber
     * Twitter Bootstrap
+
+## SnapPea
+* _Link:_ [[http://www.snappea.com]]
+* _Description:_ SnapPea is a windows desktop application used to manage your Android devices. It's from a Chinese startup company. We build a framework called OneRing, OneRing extended JavaScript running context and we can interactive with system just like communicating with a web server through a URL with a specific protocol.
+* _Other Technologies Used:_
+    * RequireJS
+    * jQuery
+    * doT.js
+    * Compass
+
+![center](http://s.wdjimg.com/style/images/wdj/single/windows_home_1_23.jpg)
