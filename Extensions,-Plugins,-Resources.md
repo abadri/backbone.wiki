@@ -241,6 +241,13 @@ View
 * Source: [[https://github.com/tbranyen/backbone.layoutmanager]]
 * Docs: [[http://layoutmanager.org]]
 
+### Backbone.ViewEvents
+
+An alternative Events implementation for the Backbone.View which provides events which bubble up through a view hierarchy while the latter is inferred from the DOM and the views' position in it.
+
+* Installable via bower: `bower install backbone.viewevents`
+* Project: https://github.com/andreypopp/backbone.viewevents
+
 ### Backbone.Courier
 
 Easily bubble events up your view hierarchy.
