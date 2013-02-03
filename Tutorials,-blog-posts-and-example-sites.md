@@ -87,6 +87,9 @@
 * Demo: [[http://beyondtheclouds.net/Projects/backboneapp]]
 * Source: [[https://github.com/L0stSoul/Training/tree/master/Backboneapp]]
 
+### Articulated Vertebrae - very very simple backbone examples.  Minimalist, requires no other plugins, languages or modules
+* Source: [[https://github.com/allan-bonadio/bbexamples]]
+
 ### Backbone.sync Examples
 * Backbone.sync + localStorage : one key -> one model
  * Source : [[https://github.com/k33g/ossicle/blob/master/js/backbone.sync/backbone-sync-localstorage.js]]
