@@ -586,3 +586,7 @@ Other
 * A Backbone JS extension for interacting with the Google Maps API (v3.10)
 * Bind Google Maps Markers and InfoWindow overlays to Backbone Models / Collections
 * [[https://github.com/eschwartz/backbone.googlemaps]]
+
+### Grunt Init Backbone Plugin
+* Create Backbone plugin project templates with ease.
+* [[https://github.com/gsamokovarov/grunt-init-backbone-plugin]]
