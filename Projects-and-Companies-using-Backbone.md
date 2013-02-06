@@ -4,7 +4,7 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Link:_ [[http://groupme.com]]
 * _Description:_ GroupMe is "the best way to chat with everyone you know." We are a cross-platform messaging application on iPhone, Android, Windows Phone, BlackBerry, and the web, which is implemented with Backbone. Backbone allows us to treat our web app just like any other client running on our API, which improves development time and allows for prototyping of new features before we undertake them on native mobile platforms.
 
-![GroupMe](https://www.evernote.com/shard/s244/sh/d89ca4ab-1353-4baa-a80c-3753d86f76fe/4af78c183202051b7162acc82b14f06f/res/7b5752a5-9643-4865-a4c9-59d1a98d3913/skitch.png)
+![GroupMe](https://www.evernote.com/shard/s244/sh/002e9cce-62e7-4918-a53e-ff30eb1c087c/6fd3a32d23e148e2e1d1aed6a2360ca2/res/7159c441-3c1a-407d-8bc1-8ba793439fbf/skitch.png)
 
 ## Sandglaz
 * _Link:_ [[http://sandglaz.com]]
