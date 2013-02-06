@@ -472,6 +472,10 @@ Routing
 ### Query Parameters
 * [[https://github.com/jhudson8/backbone-query-parameters]] - provides query parameter support to backbone routes; especially useful for routes with optional parameters.  Traditional parameters *can* be used in conjunction with query parameters.
 
+### AppRouter
+
+* [[https://github.com/michael-lefebvre/Backbone-AppRouter]] - Extends Backbone.Router to find back a route pattern and construct an URL with arguments.
+
 Frameworks
 ----------
 
