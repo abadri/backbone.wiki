@@ -1,5 +1,11 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## GroupMe
+* _Link:_ [[http://groupme.com]]
+* _Description:_ GroupMe is "the best way to chat with everyone you know." We are a cross-platform messaging application on iPhone, Android, Windows Phone, BlackBerry, and the web, which is implemented with Backbone. Backbone allows us to treat our web app just like any other client running on our API, which improves development time and allows for prototyping of new features before we undertake them on native mobile platforms.
+
+![GroupMe](https://www.evernote.com/shard/s244/sh/d89ca4ab-1353-4baa-a80c-3753d86f76fe/4af78c183202051b7162acc82b14f06f/res/7b5752a5-9643-4865-a4c9-59d1a98d3913/skitch.png)
+
 ## Sandglaz
 * _Link:_ [[http://sandglaz.com]]
 * _Description:_ Sandglaz is the simplest way for teams to collaborate and plan on their tasks. The Sandglaz Mobile Web App is built on Backbone. 1. It is designed for a fast, silky smooth design and user experience. 2. Fluid task input so you can add tasks quickly into your grids. 3. Easy grid sharing with collaborators and coworkers. 4. Ability to set or change due dates for regular and recurring tasks. 
