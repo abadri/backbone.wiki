@@ -565,6 +565,11 @@ Other
 * Finite-state machine for Backbone Views and Models
 * [[https://github.com/fragphace/backbone-fsm]]
 
+### Backbone.Mousetrap
+* Declarative syntax for keyboard shortcuts on Views
+* leverages [Mousetrap](https://github.com/ccampbell/mousetrap)
+* [[https://github.com/elasticsales/backbone.mousetrap]]
+
 ### Backbone.Shortcuts
 * Defines and dispatches keyboard shortcuts
 * leverages [keymaster.js](https://github.com/madrobby/keymaster)
