@@ -120,6 +120,10 @@ Pretty much just a collection and model id reference. Simple, but useful.
 * Cache calls to `fetch` in memory and localStorage. Handy when you don't control the cache headers on the API you're calling.
 * [[https://github.com/mrappleton/backbone-fetch-cache]]
 
+### Backbone.Schema
+* The plugin is for defining model's properties with type specifying
+* [[https://github.com/DreamTheater/Backbone.Schema]]
+
 Storage
 -------
 
