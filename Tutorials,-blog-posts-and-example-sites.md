@@ -112,7 +112,7 @@
 * Backbone on Rails Part 2 - [railscasts.com/episodes/325-backbone-on-rails-part-2](http://railscasts.com/episodes/325-backbone-on-rails-part-2)
 * Hands On Backbone.js (paid) - [http://pragprog.com/screencasts/v-dback/hands-on-backbone-js](http://pragprog.com/screencasts/v-dback/hands-on-backbone-js)
 * BackboneRails.com - Building real apps in depth. Advanced material. (free + paid) - [http://www.backbonerails.com](http://www.backbonerails.com)
-* Tekpub - Plugging into MarionetteJS. (free + paid) - [http://tekpub.com/view/backbone/10](http://tekpub.com/view/backbone/10)
+* Tekpub - Plugging into MarionetteJS. (free + paid) - [http://tekpub.com/view/backbone/10](http://tekpub.com/products/backbone)
 * Advanced Backbone Patterns and Techniques. (paid) - [http://tutsplus.com/course/advanced-backbone-patterns-and-techniques/](http://tutsplus.com/course/advanced-backbone-patterns-and-techniques/)
 * Backbone.js Fundamentals (paid) - [http://pluralsight.com/training/Courses/TableOfContents/backbone-fundamentals](http://pluralsight.com/training/Courses/TableOfContents/backbone-fundamentals)
 * Backbone.js Basics (paid) - [https://peepcode.com/products/backbone-js](https://peepcode.com/products/backbone-js)
