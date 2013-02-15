@@ -2,7 +2,7 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ##Stitcher
 * _Link:_ [[http://stitcher.com/webapp]]
-* _Description:_ Stitcher's web app delivers on demand listening for over 15,000 radio shows an podcasts.  Listeners can find their favorite news, sports, entertainment and talk radio shows from sources like NPR, CNN, Fox, BBC, Adam Carolla and more and then create their own playlists to listen the the latest episodes anytime. 
+* _Description:_ Stitcher's web app delivers on demand listening for over 15,000 radio shows and podcasts.  Listeners can find their favorite news, sports, entertainment and talk radio shows from sources like NPR, CNN, Fox, BBC, Adam Carolla and more and then create their own playlists to listen the the latest episodes anytime. 
 * _Other Technologies Used:_
    * jQuery
    * Backbone.LayoutManager
