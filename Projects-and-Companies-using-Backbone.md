@@ -1,6 +1,22 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
-#AdRoll
+##Stitcher
+* _Link:_ [[http://stitcher.com/webapp]]
+* _Description:_ Stitcher's web app delivers on demand listening for over 15,000 radio shows an podcasts.  Listeners can find their favorite news, sports, entertainment and talk radio shows from sources like NPR, CNN, Fox, BBC, Adam Carolla and more and then create their own playlists to listen the the latest episodes anytime. 
+* _Other Technologies Used:_
+   * jQuery
+   * Backbone.LayoutManager
+   * Require.JS
+   * Modernizr
+   * jPlayer
+   * Grunt
+   * Compass
+
+![Stitcher Smart Radio](http://stitcher.assets.s3.amazonaws.com/webapp/img/webapp_promo_topshows.jpg)
+
+
+
+##AdRoll
 * _Link:_ [[http://adroll.com]]
 * _Description:_ AdRoll is the most effective retargeting platform in the world. We’re trusted by more companies than anyone else. We we're recently named Fastest Growing Advertising Company by Inc. Magazine. 
 
