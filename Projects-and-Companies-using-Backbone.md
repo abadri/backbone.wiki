@@ -1273,3 +1273,11 @@ Notism is a design feedback and online prototyping tool. You simply upload your 
     * Compass
 
 ![center](http://s.wdjimg.com/style/images/wdj/single/windows_home_1_23.jpg)
+
+## Markafoni
+* _Link:_ [[http://html5.markafoni.com]]
+* _Description:_ Markafoni, the leading e-commerce group, incorporates 6 companies in Turkey; Markafoni, EnModa, MissPera, PayU, Ucuzu, Zizigo, and 3 flash sales companies in Ukraine, Australia and Poland. The flagship of the Markafoni Group, markafoni.com was founded in September 2008 and today it is the world no.2 flash sales site after Vente-Privee (ranked by visits per month on comScore 12/2011). Every day, Markafoni offers its 5 million members a new selection of fashion products including apparel, accessories, footwear and lifestyle products along with home entertaining and decor in its online boutiques that open daily and stay open for 4 days. 600 thousand articles of the world’s most desirable brands sold per month in this online private sale space.
+* _Other Technologies Used:_
+    * Python/Django
+    * Modernizr
+    * jQuery
