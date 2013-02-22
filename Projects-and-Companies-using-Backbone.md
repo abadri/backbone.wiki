@@ -1281,3 +1281,15 @@ Notism is a design feedback and online prototyping tool. You simply upload your 
     * Python/Django
     * Modernizr
     * jQuery
+
+
+## Cozy Cloud
+
+* _Link:_ [[https://cozycloud.cc]]
+* _Description:_ Cozy Cloud is a whole new paradigm for web services: it is your own private personal cloud. Cozy gives you a personal server, a place you can trust to store all your personal data and host  your web apps. You can hack it, you can host it and you can delete it. You are in control and your privacy is respected.
+
+All Cozy Cloud app front ends are built on top of Backbone (we make only single-page apps). Moreover, anyone can build its own application for Cozy Cloud and Backbone.js is the technology that we recommend to do it.
+
+* _Other Technologies Used:_
+    * Railway/CompoundJS
+    * CouchDB
