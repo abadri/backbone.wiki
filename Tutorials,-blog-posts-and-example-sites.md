@@ -193,3 +193,8 @@
     * [Parte 2 - View](http://fernandomantoan.com/javascript/serie-backbone-js-parte-2-view/)
     * [Parte 3 - Model](http://fernandomantoan.com/javascript/serie-backbone-js-parte-3-model/)
     * [Parte 4 - Collection](http://fernandomantoan.com/javascript/serie-backbone-js-parte-4-collection/)
+
+### Japanese
+
+* [Backbone.js Advent Calendar 2011](http://qiita.com/advent-calendar/2011/backbone)
+* [Backbone.js Advent Calendar 2012](http://www.adventar.org/calendars/15)
