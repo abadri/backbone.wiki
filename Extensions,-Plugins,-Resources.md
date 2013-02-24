@@ -22,6 +22,10 @@ Recommended as a jQuery alternative for mobile apps [[http://zeptojs.com]]
 Model
 -----
 
+### Backbone.Schema
+* The plugin is for defining model's properties with type specifying
+* [[https://github.com/DreamTheater/Backbone.Schema]]
+
 ### Backbone Forms
 
 Generate customisable forms from your model schema. Features include custom editors, nested forms, editable lists and validation.
@@ -119,10 +123,6 @@ Pretty much just a collection and model id reference. Simple, but useful.
 ### Backbone fetch cache
 * Cache calls to `fetch` in memory and localStorage. Handy when you don't control the cache headers on the API you're calling.
 * [[https://github.com/mrappleton/backbone-fetch-cache]]
-
-### Backbone.Schema
-* The plugin is for defining model's properties with type specifying
-* [[https://github.com/DreamTheater/Backbone.Schema]]
 
 Storage
 -------
@@ -266,6 +266,10 @@ A minimalist view mixin for creating and managing subviews in your Backbone.js a
 * Use a clear and consistent syntax to insert subviews in your templates.
 * Can be mixed into any view class, including the base views in Marionette, LayoutManager, etc.
 * Project: https://github.com/rotundasoftware/backbone.subviews
+
+### Backbone.DataBinding
+* The plugin is for bidirectional binding between views and models
+* [[https://github.com/DreamTheater/Backbone.DataBinding]]
 
 ### Backbone.Stickit
 
