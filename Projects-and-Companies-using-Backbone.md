@@ -1293,3 +1293,20 @@ Notism is a design feedback and online prototyping tool. You simply upload your 
     * CouchDB
 
 ![center](https://www.cozycloud.cc/media/images/applications/home.png)
+
+## My Skill Space
+* _Link:_ [[http://www.myskillspace.com]]
+* _Description:_ The place to learn, teach, and advance your career
+* _Other Technologies Used:_
+    * Require.js
+    * Underscore.js
+    * jQuery
+    * CKEditor
+    * file-uploader
+    * json2
+    * SyntaxHighlighter
+    * Video.js
+    * PHP's Yii framework
+    * Apache Solr
+    * Casper.js (for SEO snapshots)
+![center](https://www.myskillspace.com/resources/images/scs/landing.png)
