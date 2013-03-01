@@ -419,6 +419,13 @@ It is an extension for Backbone.View, which adds views management logic and stru
 
 [[https://github.com/steverandy/backbone.managedview]]
 
+### Backbone.Notifications
+
+Global notification mechanism for Backbone.
+
+- Source: [[https://github.com/fatiherikli/backbone-notifications]]
+- Demo: [[http://fatiherikli.github.com/backbone-notifications/]]
+
 Templates
 ---------
 
