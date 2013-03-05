@@ -474,6 +474,13 @@ Backbone.Aura is a decoupled, event-driven architecture on top of Backbone.js fo
 * Homepage: [[http://addyosmani.github.com/aura/]]
 * Source: [[https://github.com/addyosmani/aura]]
 
+### Backbone Package Template
+This is not framework. It's just Backbone.js + Require.js + CoffeeScript application structure.
+The most cool thing in Backbone.js that it's very easy. You can read docs 1 day and you're ready to start. It's awersome!
+The main idea of this structure that you don't need learn any new framework. You can clone this project and start develop your Backbone.js application.
+https://github.com/artyomtrityak/backbone-package-template
+
+
 Routing
 -------
 
