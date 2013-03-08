@@ -149,8 +149,7 @@ Now Soribada 2.0 only can be accessed in Korea, but the web-site which accessibl
 * _Company:_ [Hipset](http://hipset.com/)
 * _Description:_ Your Personal Music Magazine
 
-![Your Music Magazine](https://dl.dropbox.com/u/7743293/hipset.png)
-
+![Your Music Magazine](http://img7.imageshack.us/img7/408/hipset.png)
 
 ## Belly
 * _Company:_ [Belly](http://bellycard.com/)
@@ -162,7 +161,7 @@ Now Soribada 2.0 only can be accessed in Korea, but the web-site which accessibl
 * _Company:_ [Stripe](https://stripe.com/)
 * _Description:_ Stripe makes it easy to start accepting credit cards on the web today. 
 
-![dashboard](https://dl.dropbox.com/u/7743293/dashboard.png)
+![dashboard](http://img837.imageshack.us/img837/5148/dashboardp.png)
 
 ## LearnVest Money Center
 * _Company:_ [LearnVest](http://www.learnvest.com/)
