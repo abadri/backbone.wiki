@@ -1,5 +1,13 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+##DropTask 
+
+* _Link:_ [[https://www.droptask.com/]]
+* _Description:_ DropTask is a visual task management app designed for teams and individuals. It uses beautiful visuals to help users organise their tasks, and collaborate with other DropTask users. It works on the desktop, on the iPad, and in all major mobile phone browsers. DropTask is written entirely in CoffeeScript, using Node.js on the server and Backbone.js on the client. DropTask uses a number of other awesome libraries including d3.js and hammer.js 
+
+![DropTask](https://d2s1r226pk2gla.cloudfront.net/31dbf50a25b00e213ec61ece11e0df79/website/assets/img/homepage.png)
+
+
 ##Stitcher
 * _Link:_ [[http://stitcher.com/webapp]]
 * _Description:_ Stitcher's web app delivers on demand listening for over 15,000 radio shows and podcasts.  Listeners can find their favorite news, sports, entertainment and talk radio shows from sources like NPR, CNN, Fox, BBC, Adam Carolla and more and then create their own playlists to listen the the latest episodes anytime. 
