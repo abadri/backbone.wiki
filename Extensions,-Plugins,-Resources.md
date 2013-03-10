@@ -446,6 +446,10 @@ Events
 jQuery style namespacing ([[http://docs.jquery.com/Namespaced_Events]]) of Backbone's Events object
 * Source: [[https://github.com/wheresrhys/backbone.namespaced-events]]
 
+### backbone-structured-events
+Use delimited notation to reorganize the flat Backbone event stack into a nested hierarchy in order to allow easier implementation of grouped event actions.
+* Source: [[https://github.com/holt/backbone-structured-events]]
+
 Widgets
 -------
 
