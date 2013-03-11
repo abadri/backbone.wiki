@@ -426,6 +426,18 @@ Global notification mechanism for Backbone.
 - Source: [[https://github.com/fatiherikli/backbone-notifications]]
 - Demo: [[http://fatiherikli.github.com/backbone-notifications/]]
 
+### Backbone.touch
+
+Monkey patch Backbone.View to enable fast tap events on touch devices.
+
+[[https://github.com/nervetattoo/backbone.touch]]
+
+### Backbone.keys
+
+Easily add keyboard support in your Backbone views
+
+[[https://github.com/nervetattoo/backbone.keys]]
+
 Templates
 ---------
 
