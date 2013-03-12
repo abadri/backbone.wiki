@@ -1325,3 +1325,9 @@ Notism is a design feedback and online prototyping tool. You simply upload your 
 * _Description:_ Fed Trivia: Currency is a free mobile application, developed and maintained by the Federal Reserve Bank of Boston, which encourages players to learn about and test their knowledge of U.S. currency and coins. Questions range from currency symbols and security features to the note images depicted and the cost of printing and minting. As of version 1.2 of this app, all business and interface logic is written with Backbone.js inside a PhoneGap/Cordova wrapper.
 
 ![Fed Trivia: Currency](http://alembiclabs.com/portfolio/Fed-Trivia-Currency-1.2-mockup.jpg)
+
+##MyEdu
+* _Link:_ [[https://www.myedu.com]]
+* _Description:_ MyEdu is the leading academic and career network for college students and college recruiters.  Millions of students have used MyEdu to graduate in less time, and reduce the cost of earning their degree, and get jobs and internships.  Employers use MyEdu to build their brands with highly targeted groups of college students and hire the best talent for their companies.  
+
+![MyEdu](https://www.myedu.com/images/marketing/dev-marketing/profile-card.png)
