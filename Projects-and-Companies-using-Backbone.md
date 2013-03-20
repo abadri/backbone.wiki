@@ -1333,7 +1333,8 @@ Notism is a design feedback and online prototyping tool. You simply upload your 
 ![MyEdu](https://www.myedu.com/images/marketing/dev-marketing/profile-card.png)
 
 ##WebPlatformTools.org
-* _Link:_ [[http://webplatformtools.org]]
+* _Link:_ [WebPlatformTools.org](http://webplatformtools.org)
+* _Company:_ [Nuevvo](http://nuevvo.com)
 * _Description:_ WebPlatformTools.org is a curated collection of (as of March 2013) 250+ free online web design & development services and tools that don't require local installation or registration to use. Uses a single json file as data source.
 * _Other Technologies Used:_ jQuery, Underscore.js, json2.js, HTML5 Boilerplate, using a simple mod_rewrite rule to kill the "#!", hosted on AppFog.
 
