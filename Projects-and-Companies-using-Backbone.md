@@ -1331,3 +1331,10 @@ Notism is a design feedback and online prototyping tool. You simply upload your 
 * _Description:_ MyEdu is the leading academic and career network for college students and college recruiters.  Millions of students have used MyEdu to graduate in less time, and reduce the cost of earning their degree, and get jobs and internships.  Employers use MyEdu to build their brands with highly targeted groups of college students and hire the best talent for their companies.  
 
 ![MyEdu](https://www.myedu.com/images/marketing/dev-marketing/profile-card.png)
+
+##WebPlatformTools.org
+* _Link:_ [[http://webplatformtools.org]]
+* _Description:_ WebPlatformTools.org is a curated collection of (as of March 2013) 250+ free online web design & development services and tools that don't require local installation or registration to use. Uses a single json file as data source.
+* _Other Technologies Used:_ jQuery, Underscore.js, json2.js, HTML5 Boilerplate, using a simple mod_rewrite rule to kill the "#!", hosted on AppFog.
+
+![WebPlatformTools.org](http://webplatformtools.org/images/wpt_screenie_20130320_resp.png)
