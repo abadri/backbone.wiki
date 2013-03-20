@@ -106,6 +106,10 @@
 * Source: [[https://github.com/trivektor/Backbone-Hangman]]
 * Tutorial: [[http://trivektor.wordpress.com/2012/01/15/redo-the-classic-hangman-game-with-a-new-approach-backbone-js/]]
 
+### rhetoricus.com
+* Demo: [[http://rhetoricus.com]]
+* Source: [[https://github.com/damienklinnert/rhetoricus]]
+
 ## Screencasts And Presentation Videos
 
 * Backbone on Rails Part 1 - [railscasts.com/episodes/323-backbone-on-rails-part-1](http://railscasts.com/episodes/323-backbone-on-rails-part-1)
