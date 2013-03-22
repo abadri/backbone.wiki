@@ -124,6 +124,11 @@ Pretty much just a collection and model id reference. Simple, but useful.
 * Cache calls to `fetch` in memory and localStorage. Handy when you don't control the cache headers on the API you're calling.
 * [[https://github.com/mrappleton/backbone-fetch-cache]]
 
+### Backbone.UniqueModel
+
+* Ensures unique model instances inside a Backbone app. Can optionally sync models across windows using localStorage.
+* [[https://github.com/disqus/backbone.uniquemodel]]
+
 Storage
 -------
 
