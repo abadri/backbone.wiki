@@ -2,7 +2,7 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ## ESL Education
 * _Link:_ [[http://inscription.esl.be/]]
-* _Description:_ Subscription application in a single page using massively Backbone & require JS.
+* _Description:_ Enrolment application in a single page massively using Backbone & require JS.
 
 ![ESL Education](http://dl.dropbox.com/u/19395850/esl.png)
 
