@@ -297,15 +297,14 @@ Now Soribada 2.0 only can be accessed in Korea, but the web-site which accessibl
 
 ![Scenar.io Screenshot](https://s3.amazonaws.com/scenario/scenario-assets/scenario-screenshot.png)
 
-## tutorialize.me
+## Tutorialize
 
-* _Link:_ [tutorialize.me](https://tutorialize.me)
+* _Link:_ [Tutorialize](https://tutorialize.me)
 
-* _Description:_ tutorialize.me powers custom, on-page tutorials for websites and applications of all sizes. Highlighting specific areas of your pages is a great way to educate your users about your interface and guide them towards intended behaviors. Tutorials are totally customizable and can be created and can be created and deployed in minutes with minimal technical involvement. Track you activity in real-time with detailed analytics and pay only for what you use. All accounts get 100 free tutorials each month so you can try it with no risk.
+* _Description:_ Tutorialize powers custom, on-page tutorials for websites and applications of all sizes. Highlighting specific areas of your pages is a great way to educate your users about your interface and guide them towards intended behaviors. Tutorials are totally customizable and can be created and can be created and deployed in minutes with minimal technical involvement. Track you activity in real-time with detailed analytics.
 
 * Authors:
   * Leo Shemesh (https://github.com/lshemesh)
-  * Ben Hoxie
 
 * _Other Technologies Used:_
     * Ruby on Rails
