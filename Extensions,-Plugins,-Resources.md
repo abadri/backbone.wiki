@@ -647,3 +647,7 @@ Other
 ### Grunt Init Backbone Plugin
 * Create Backbone plugin project templates with ease.
 * [[https://github.com/gsamokovarov/grunt-init-backbone-plugin]]
+
+### Backbone.BasicAuth
+* Helper to add HTTP Basic Authentication to every remote request.
+* [[https://github.com/fiznool/backbone.basicauth]]
