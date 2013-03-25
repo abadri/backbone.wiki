@@ -456,6 +456,11 @@ Helpers
 ### Builder (DOM Builder for Backbone Views)
 * Source: [[https://github.com/creationix/dombuilder]]
 
+### Backbone.Ext
+* `Backbone.*.super`, `Backbone.*.create` — useful shortcuts for class/instances
+* `Backbone.Helpers.flatten`, `Backbone.Helpers.unflatten` to work with nested objects (mostly for model nested attributes)
+* Source: [[https://github.com/fantactuka/backbone-ext]]
+
 Events
 -------
 
