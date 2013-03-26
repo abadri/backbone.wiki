@@ -89,6 +89,14 @@ Simple helpers to configure your models from one configuration object.
 * Provides the replacement of out-of-range values with data from the defaults hash
 * [[http://github.com/toddself/Backbone.Validator]]
 
+### Backbone.Validator
+
+* Standalone validator
+* Easy to attach validation to views
+* Extendable built-in validators
+* [Example](http://jsfiddle.net/fantactuka/6zh5y/): Model validation (with nested attributes) & data binding using [Backbone.Validator](https://github.com/fantactuka/backbone-validator) + [Backbone.Stickit](https://github.com/nytimes/backbone.stickit) + [Backbone.Ext](https://github.com/fantactuka/backbone-ext)
+* [[https://github.com/fantactuka/backbone-validator]]
+
 ### backbone-view-model
 
 * Store view related attributes on a Backbone.ViewModel and keep your Backbone.Model to persistance/state attributes
