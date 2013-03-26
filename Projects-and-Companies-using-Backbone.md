@@ -1,5 +1,11 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## GistBox
+* _Link:_ [[http://www.gistboxapp.com/]]
+* _Description:_ GistBox is the best interface to GitHub Gists. Organize your snippets with labels. Edit your code. Search by description. All in one speedy app.
+
+![GistBox](http://gistboxapp.tumblr.com.s3.amazonaws.com/share/splash_app.png)
+
 ## ESL Education
 * _Link:_ [[http://inscription.esl.be/]]
 * _Description:_ Enrolment application in a single page massively using Backbone & require JS.
