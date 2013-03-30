@@ -1,5 +1,10 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## PackerShack
+[PackerShack](http://packershack.com) takes the pain out of finding a hostel for your next trip!
+
+![PackerShack](http://packershack.com/img/screenshots/results.png)
+
 ## GistBox
 * _Link:_ [[http://www.gistboxapp.com/]]
 * _Description:_ GistBox is the best interface to GitHub Gists. Organize your snippets with labels. Edit your code. Search by description. All in one speedy app.
