@@ -1,5 +1,10 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Swiftwit
+[Swiftwit](http://swiftwit.com) makes it easy for students to socially manage their courses. Designed for both Desktop and Mobile Web experiences, Swiftwit is built on Backbone, RequireJS, Lo-dash, Handlebars, jQuery/Zepto, Bootstrap and Node, with a RESTful JSON Service API built with Python and Django. 
+
+![Swiftwit](https://swiftwit.com/img/ad/swiftwit.png)
+
 ## PackerShack
 [PackerShack](http://packershack.com) takes the pain out of finding a hostel for your next trip!
 
