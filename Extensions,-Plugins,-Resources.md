@@ -206,6 +206,16 @@ Relations
 Collection
 ----------
 
+### Backbone.CollectionFilter
+
+* provides a collection that is a filter of another collection
+* [[https://github.com/rhysbrettbowen/Backbone.CollectionFilter]]
+
+### Backbone.ModelRegistry
+
+* Register collections to share model instances
+* [[https://github.com/rhysbrettbowen/Backbone.ModelRegistry]]
+
 ### backbone-pageable
 A pageable, drop-in replacement for Backbone.Collection. Supports client-side and server-side pagination,  single page and global sorting, and client-side bi-directional event handling. Inspired by Backbone.Paginator, but much better.
 * [[https://github.com/wyuenho/backbone-pageable]]
@@ -251,6 +261,11 @@ Provides extensive querying, filtering, and searching functionality for backbone
 
 View
 ----
+
+### Backbone.ComponentView
+
+based on Closure Library's goog.ui.Component
+* Source: [[https://github.com/rhysbrettbowen/Backbone.ComponentView]]
 
 ### LayoutManager
 
@@ -584,6 +599,14 @@ Make your BackboneJS apps dance with a composite application structure!
 
 Other
 -----
+
+### Backbone.Advice: Functional mixins for Backbone modules
+
+* [[https://github.com/rhysbrettbowen/Backbone.Advice]]
+
+### Nerve: Mediator for application level message passing
+
+* [[https://github.com/rhysbrettbowen/Nerve]]
 
 ### Backbone.Analytics: Drop-In Google Analytics For Backbone's Router
 * [[https://github.com/kendagriff/backbone.analytics]]
