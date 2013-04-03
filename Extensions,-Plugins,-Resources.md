@@ -486,6 +486,9 @@ Helpers
 
 Events
 -------
+### Backbone.EventBroker
+Provides a general purpose Event Broker implementation for Backbone based on the Backbone Events API.
+* Source: [[https://github.com/efeminella/backbone-eventbroker]]
 
 ### Namespaced Events
 jQuery style namespacing ([[http://docs.jquery.com/Namespaced_Events]]) of Backbone's Events object
