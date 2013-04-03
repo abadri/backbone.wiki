@@ -259,6 +259,10 @@ Provides extensive querying, filtering, and searching functionality for backbone
 * Cache calls to `fetch` in memory and localStorage. Handy when you don't control the cache headers on the API you're calling.
 * [[https://github.com/mrappleton/backbone-fetch-cache]]
 
+### Backbone.Facetr
+Provides filtering of Backbone collections using facets
+* [[https://github.com/arillo/Backbone.Facetr]]
+
 View
 ----
 
