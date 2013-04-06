@@ -66,6 +66,19 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ![Sandglaz](https://s3.amazonaws.com/sandglaz/images/106/large.png)
 
+## Countly
+* _Link:_ [[http://count.ly]]
+* _Description:_ Countly is an innovative, real-time, open source mobile analytics platform. It collects data from mobile devices and visualizes this information to analyse mobile devices, using eye-catching elements
+* _Other Technologies Used:_
+   * MongoDB
+   * Node.js
+   * jQuery
+   * Underscore
+   * Flot charting library
+   * Expressjs
+ 
+![Countly](https://a.fsdn.com/con/app/proj/countly/screenshots/dashboard_without_realtime.png)
+
 ## Soribada
 * _Link:_ [[http://soribada.com]]
 * _Description:_ New ‘Soribada 2.0’ which based on ‘Backbone’, is developed as flexible framework to fit an external environment. Through the overall renovation which changing a parts of ‘iFrame’ to fully ‘Ajax’ based, ‘Soribada 2.0’ make a visitor's usability extremely higher than before. Especially, many developers can utilize work standardization together by making ‘Component’ through ‘Model’ and ‘View’ from ‘Backbone’, 
