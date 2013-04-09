@@ -32,7 +32,7 @@ The following is a list of companies and projects using Backbone.js in productio
 ##DudeLOL 
 
 * _Link:_ [[http://www.dudelol.com/]]
-* _Description:_ User submission funny picture website upgraded to Backbone.js, since the migration it's bounce rate went from 65% to 5% and pageviews/user from 3.5 to 11 in the first week of being on Backbone.  Page load time went from 3-4 seconds to under 1 second and after the initial page load, it is almost an instantaneous load time between page views
+* _Description:_ User submission funny picture website migrated from Wordpress to Backbone.js, since the migration it's bounce rate went from 65% to 5% and pageviews/user from 3.5 to 11 in the first week of being on Backbone.  Page load time went from 3-4 seconds to under 1 second and after the initial page load, it is almost an instantaneous load time between page views
 
 ![DudeLOL](http://dudelol.com/dudelol-screenshot.jpg)
 
