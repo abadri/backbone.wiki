@@ -1,5 +1,12 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Collaborade
+[Collaborade.com](http://www.collaborade.com) helps small-to-medium sized teams manage their projects effectively. It is a web application which is optimised for both desktop and mobile devices.
+
+We've used Backbone to make the large JS codebase more maintainable. Unfortunately we still have some JS "glue code" for the UI here and there, but we are planning to move it all to Backbone Views.
+
+Backbone has surely made our time to market shorter and made our developers happier!
+
 ## Swiftwit
 [Swiftwit](http://swiftwit.com) makes it easy for students to socially manage their courses. Designed for both Desktop and Mobile Web experiences, Swiftwit is built on Backbone, RequireJS, Lo-dash, Handlebars, jQuery/Zepto, Bootstrap and Node, with a RESTful JSON Service API built with Python and Django. 
 
