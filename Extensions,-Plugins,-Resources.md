@@ -182,6 +182,12 @@ Storage
 as reloading on recreation with the same local storage key.
 * [[https://github.com/orizens/Backbone.Safe]]
 
+### Backbone.Flexisync
+* Overrides Backbone.Sync, and allows fetching from remote servers, localstorage, and an in-memory store.
+* Allows custom data stores to be added (planned: load data from a js config file).
+* Can combine data from multiple sources at fetch time.
+* [[https://github.com/nicoburns/Backbone.Flexisync]]
+
 Relations
 ---------
 
