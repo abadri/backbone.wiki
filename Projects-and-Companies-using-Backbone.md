@@ -458,6 +458,7 @@ Now Soribada 2.0 only can be accessed in Korea, but the web-site which accessibl
 * _Other Technologies Used:_
    * Cordova
    * Pure Data
+
 ![center](http://www.scrambledapp.com/media/img/scrambled_ingame.png)
 
 ## Nokia Profiles by Nokia
