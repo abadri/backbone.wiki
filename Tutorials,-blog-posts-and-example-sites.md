@@ -123,8 +123,11 @@
 * Atlanta JavaScript Meetup, October 2012 (two speakers. first on Backbone, second on Backbone+Marionette)[http://www.youtube.com/watch?v=HDZqmGwROG0](http://www.youtube.com/watch?v=HDZqmGwROG0)
 
 
-## Tutorials and Blog Posts
+## Books
 * Backbone Fundamentals (an open-source book) [addyosmani.github.com](https://github.com/addyosmani/backbone-fundamentals)
+* [Developing a Backbone.js Edge](https://gumroad.com/l/mtan/$5off) ([more info](http://bleedingedgepress.com/our-books/backbone-js/))
+
+## Tutorials and Blog Posts
 * Part 1: Backbone.js + Require.js – [developer.teradata.com](http://developer.teradata.com/blog/jasonstrimpel/2011/12/part-1-backbone-js-require-js)
 * Part 2: Backbone.js + Require.js, Further Modularization and Just in Time Dependency Loading – [developer.teradata.com](http://developer.teradata.com/blog/jasonstrimpel/2012/01/part-2-backbone-js-require-js-further-modularization-and-just-in-time-dep)
 * Backbone.js and socket.io – [developer.teradata.com](http://developer.teradata.com/blog/jasonstrimpel/2011/11/backbone-js-and-socket-io)
