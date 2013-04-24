@@ -532,3 +532,20 @@ Author: Trantor Liu, https://github.com/trantorLiu
 Author: Trantor Liu, https://github.com/trantorLiu
 
 ![NTU2013.tw](http://ntu2013.tw/images/screenshot-share.png)
+
+## Tipter
+* _Link:_ [[http://tipter.com/]]
+* _Company:_ Tipter Ltd [[http://tipter.com/]]
+* _Description:_ Tipter used Backbone.js to create a new trip planning application. Tipter has a unique blogging system for trips utilizing Backbone.js as well as Backbone-relational. 
+* _Authors:_
+   * **Ilan Dimnik** [[https://github.com/ilandimnik]]
+   * **Lior Shafir** [[https://github.com/lshafir]]
+* _Other Technologies Used:_
+   * Rails 
+   * Backbone-relational
+   * jQuery
+   * MySQL
+   * Bootstrap
+
+![Tipter](http://www.tipter.com/data/tipter_gh_bb_screen_shot.jpg)
+
