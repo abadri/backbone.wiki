@@ -520,3 +520,15 @@ Now Soribada 2.0 only can be accessed in Korea, but the web-site which accessibl
 ## Jellibug
 * _Link:_ [[http://jellibug.com/]] 
 * _Description:_ Jellibug aggregates pictures that popular celebrities, athletes, and influential people post on T
+
+## Macondo
+[Macondo.tw](http://macondo.tw) is a on-line book transaction platform in Taiwan. Everyone can sell books (new or used) on Macondo. It also has a simple book WiKi mechanism that allows the users to edit the book database. It's built on Backbone, RequireJS, Handlebars, jQuery, Bootstrap and Node.  
+Author: Trantor Liu, https://github.com/trantorLiu
+
+![Macondo.tw](http://macondo.tw/images/screenshot-share.png)
+
+## 2013 NTU Graduation Student Association
+[NTU2013.tw](http://ntu2013.tw) is the site of NTU Graduation Student Association, 2013. NTU (National Taiwan University) is a top university in Taiwan. The site is built on Backbone, RequireJS, Handlebars, jQuery, Bootstrap and Node.  
+Author: Trantor Liu, https://github.com/trantorLiu
+
+![NTU2013.tw](http://ntu2013.tw/images/screenshot-share.png)
