@@ -212,11 +212,6 @@ Relations
 Collection
 ----------
 
-### Backbone.CollectionFilter
-
-* provides a collection that is a filter of another collection
-* [[https://github.com/rhysbrettbowen/Backbone.CollectionFilter]]
-
 ### Backbone.ModelRegistry
 
 * Register collections to share model instances
