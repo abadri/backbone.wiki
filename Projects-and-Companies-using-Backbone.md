@@ -553,4 +553,4 @@ Author: Trantor Liu, https://github.com/trantorLiu
 * _Link:_ [[http://acorn.athena.ai/]]
 * _Description:_ Acorn is a web media remixer. It uses Underscore.js, Backbone.js, and CoffeeScript in both the [acorn-player](http://github.com/athenalabs/acorn-player) universal media player, and the [acorn](http://acorn.athena.ai) web service.
 
-![Acorn](http://static.benet.ai/skitch/acorn_%7C_Acorn_Demo_1-20130505-063912.png)
+![Acorn](http://static.benet.ai/t/acorn-website-screenshot.png)
