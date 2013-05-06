@@ -554,3 +554,22 @@ Author: Trantor Liu, https://github.com/trantorLiu
 * _Description:_ Acorn is a web media remixer. It uses Underscore.js, Backbone.js, and CoffeeScript in both the [acorn-player](http://github.com/athenalabs/acorn-player) universal media player, and the [acorn](http://acorn.athena.ai) web service.
 
 ![Acorn](http://static.benet.ai/t/acorn-website-screenshot.png)
+
+## TaxiQ by Genuitek Software House
+* _Link:_ [[http://taxiq.pl/]]
+* _Company:_ [[http://www.genuitek.com]]
+* _Description:_ TaxiQ is simple to use taxi ordering service. TaxiQ allows direct "real-time" contact between passengers and taxi drivers. Users simply go to web based client, specify their location (or let it be detected) and click TAXI! to order. All drivers around that location will get notified and can acquire order. Customers have choice which driver to pick based on vehicle, distance, price and type of service.
+
+* _Other Technologies Used:_
+   * NodeJS
+   * SocketStream
+   * MongoDB
+   * jQuery
+   * BackBone (with deep model and offline plugins)
+   * Twitter Bootstrap
+   * Google Maps API
+   * Appcelerator Titanium (for mobile terminal client)
+   * brewed with CoffeScript
+
+![center](http://static.taxiq.pl/txq-desk-mobile.png)
+
