@@ -260,9 +260,9 @@ Provides filtering of Backbone collections using facets
 ### Backbone.Projections
 
 * Implements projections for Backbone.Collections. A projection for a collection is an another collection which contains a subset of models from an underlying collection and stays in sync with it.
-* By default projections maintain an order induced by underlying collection but an order can be customized with comparator
-* CappedCollection projection, restricted by the number of elements
-* FilteredCollection projection, restricted by some predicate
+* By default projections maintain an order induced by underlying collection but an order can be customized with a comparator
+* Provides `CappedCollection` projection, a projection restricted by a number of elements
+* Provides `FilteredCollection` projection, a projection restricted by some predicate
 * Projections can be composed
 * [[https://github.com/andreypopp/backbone.projections]]
 
