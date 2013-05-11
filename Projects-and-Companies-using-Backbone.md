@@ -1,7 +1,7 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
 ## Tracqlist
-[Tracqlist.com](http://tracqlist.com) is a music streaming service that allows you to listen music from many external media providers including Youtube, Soundcloud and Tumblr. Each user has a library and they can add any song into their library or simply create a new playlist add the song into the playlist. We used Backbone.js almost everywhere in frontend, it really feels comfortable no matter which type your application.
+[Tracqlist.com](http://tracqlist.com) is a music streaming service that allows you to listen music from many external media providers including Youtube, Soundcloud and Tumblr. Each user has a library and they can add any song into their library or simply create a new playlist add the song into the playlist. We used Backbone.js almost everywhere in frontend, it really feels comfortable no matter which type your application is.
 
 ![Tracqlist Screenshot](http://i.imgur.com/o2DMGDU.png)
 
