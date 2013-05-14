@@ -1,5 +1,10 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Course Networking
+[Thecn.com](http://thecn.com) CN offers an environment that is socially mediated, reflective, rewarding, engaging, entertaining, expansive, student-driven, and intercultural, all differences from LMS systems currently dominating the education market. CN is based on innovative conceptual thinking--it is based on "networking" within courses rather than course "management." The concept is further elaborated in a whitepaper: From Course "Management" to Course "Networking": Conceptualizing a New Learning Environment Based on Social Networking.
+
+![CourseNetworking Screenshot](https://s3.amazonaws.com/thecn-cdn/uploads/2013/05/14/01/1e64c884825f48868f5a00a9db82ad85.png)
+
 ## Tracqlist
 [Tracqlist.com](http://tracqlist.com) is a music streaming service that allows you to listen music from many external media providers including Youtube, Soundcloud and Tumblr. Each user has a library and they can add any song into their library or simply create a new playlist add the song into the playlist. We used Backbone.js almost everywhere in frontend, it really feels comfortable no matter which type your application is.
 
