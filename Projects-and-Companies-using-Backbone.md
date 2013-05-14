@@ -582,3 +582,17 @@ Author: Trantor Liu, https://github.com/trantorLiu
    * brewed with CoffeScript
 
 ![center](http://static.taxiq.pl/txq-desk-mobile.png)
+
+
+## Planbox
+* _Link:_ [planbox.com](https://planbox.com)
+* _Description:_ Planbox is a full-featured Agile Project Management Software. It allows small teams in companies of all size to plan, collaborate and deliver more efficiently. Planbox also offers a [GitHub integration](http://support.planbox.com/knowledgebase/articles/195756-github-integration).
+* _Other Technologies Used:_
+   * Ruby on Rails
+   * CoffeScript
+   * MySQL
+   * Jade templates
+   * Twitter Bootstrap
+   * Stylus
+
+[![center](https://www.planbox.com/img/help/planbox_items_and_tasks_page.png)](https://planbox.com)
