@@ -579,17 +579,17 @@ Author: Trantor Liu, https://github.com/trantorLiu
    * Twitter Bootstrap
    * Google Maps API
    * Appcelerator Titanium (for mobile terminal client)
-   * brewed with CoffeScript
+   * brewed with CoffeeScript
 
 ![center](http://static.taxiq.pl/txq-desk-mobile.png)
 
 
 ## Planbox
 * _Link:_ [planbox.com](https://planbox.com)
-* _Description:_ Planbox is a full-featured Agile Project Management Software. It allows small teams in companies of all size to plan, collaborate and deliver more efficiently. Planbox also offers a [GitHub integration](http://support.planbox.com/knowledgebase/articles/195756-github-integration).
+* _Description:_ Planbox is a full-featured Agile Project Management Software. It allows small teams and companies of all size to plan, collaborate and deliver more efficiently. Planbox also offers a [GitHub integration](http://support.planbox.com/knowledgebase/articles/195756-github-integration).
 * _Other Technologies Used:_
    * Ruby on Rails
-   * CoffeScript
+   * CoffeeScript
    * MySQL
    * Jade templates
    * Twitter Bootstrap
