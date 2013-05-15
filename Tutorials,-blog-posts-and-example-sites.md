@@ -1,7 +1,7 @@
 ## Example Sites with Tutorials
 
 ### Todo App
-* Tutorial: [[http://jgn.heroku.com/2010/10/25/creating-localtodoscom----a-short-story/]] 
+* Story of the demo (not a tutorial): [[http://jgn.heroku.com/2010/10/25/creating-localtodoscom----a-short-story/]] 
 * Demo: [[http://localtodos.com/]]
 * Source: [[https://github.com/jeromegn/localtodos]]
 * Source (annotated): [[http://documentcloud.github.com/backbone/docs/todos.html]]
