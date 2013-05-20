@@ -597,7 +597,7 @@ Author: Trantor Liu, https://github.com/trantorLiu
 
 [![center](https://www.planbox.com/img/help/planbox_items_and_tasks_page.png)](https://planbox.com)
 
-## Stockbot
+## Stockbot Stock Charts and Screener
 * _Link:_ [Stockbot.net](http://stockbot.net)
 * _Description:_ Stockbot.net combines online stock charts, a powerful stock screener, a portfolio manager, and multiple watch lists, together with a modern user interface that makes keeping up with the stock market easy and fun.
 * _Other Technologies Used:_
