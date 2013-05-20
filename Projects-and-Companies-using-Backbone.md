@@ -596,3 +596,14 @@ Author: Trantor Liu, https://github.com/trantorLiu
    * Stylus
 
 [![center](https://www.planbox.com/img/help/planbox_items_and_tasks_page.png)](https://planbox.com)
+
+## Stockbot
+* _Link:_ [Stockbot.net](http://stockbot.net)
+* _Description:_ Stockbot.net combines online stock charts, a powerful stock screener, a portfolio manager, and multiple watch lists, together with a modern user interface that makes keeping up with the stock market easy and fun.
+* _Other Technologies Used:_
+    * jQuery
+    * Marionette.js
+    * MongoDB
+    * Asp.Net
+
+![stockbot image](http://stockbot.net/content/images/stockbot-image.png)
