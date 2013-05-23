@@ -269,6 +269,13 @@ Provides filtering of Backbone collections using facets
 View
 ----
 
+### Backbone.CollectionView
+
+Render Backbone.js collections with ease.
+
+* In addition to managing model views, this class supports automatic selection of models in response to clicks, and reordering models via drag and drop.
+* Project: http://rotundasoftware.github.io/backbone.collectionView
+
 ### Backbone.ComponentView
 
 based on Closure Library's goog.ui.Component
@@ -286,13 +293,6 @@ An alternative Events implementation for the Backbone.View which provides events
 
 * Installable via bower: `bower install backbone.viewevents`
 * Project: https://github.com/andreypopp/backbone.viewevents
-
-### Backbone.CollectionView
-
-Render Backbone.js collections with ease.
-
-* In addition to managing model views, this class supports automatic selection of models in response to clicks, and reordering models via drag and drop.
-* Project: http://rotundasoftware.github.io/backbone.collectionView
 
 ### Backbone.Courier
 
