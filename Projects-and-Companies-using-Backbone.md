@@ -607,3 +607,17 @@ Author: Trantor Liu, https://github.com/trantorLiu
     * Asp.Net
 
 ![stockbot image](http://stockbot.net/content/images/stockbot-image.png)
+
+## Corbis Crave by Corbis
+* _Link:_ [[http://corbiscrave.com/]]
+* _Company:_ [[http://corporate.corbis.com/]]
+* _Description:_ Corbis Crave is a digital boutique of the most engaging photography and illustration from the most sought-after artists worldwide, only for art buyers and art directors in the world’s top ad agencies. Crave is a breath of fresh air for forward-thinking designers and art buyers who are looking for unique, stunning imagery to use in advertising and commercial projects. Crave provides an intelligent complement to traditional stock photography sites by providing the most premium imagery without the stock image "flavor". 
+
+We took advantage of Backbone's robust framework to build our search implementation. Using Backbone collections, built-in backbone events, and some jQuery wizardry we were able to build an engaging infinite scroll interface for our users. We also took advantage of Backbone's intuitive routing and navigation to minimize page loads, and to keep track of our user's state during their search experience. Backbone.js gave us the tools to build an amazing search experience while keeping our code organized, readable and clean. 
+
+* _Other Technologies Used:_
+   * Wordpress
+   * JQuery / JQuery UI
+   * JQuery Masonry
+
+![center](http://corbiscrave.com/wp-content/uploads/2013/05/Crave.png)
