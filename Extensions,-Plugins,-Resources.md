@@ -634,6 +634,9 @@ Other
 * Github: [[https://github.com/lorenwest/backbone-callbacks]]
 * Works in the browser and in node.js (commonJS)
 
+### Backbone.CrossDomain: Drop-in support for CORS in IE7/8/9 in Backbone.sync()
+* [[https://github.com/victorquinn/Backbone.CrossDomain]]
+
 ### Backbone.jFeed: RSS/ATOM Feeds For Collections
 * [[https://github.com/kendagriff/backbone.jfeed]]
 
