@@ -23,7 +23,7 @@ Model
 -----
 
 ### Backbone.Schema
-* The plugin is for defining model's properties with type specifying
+* The plugin is for schema definition. Includes an elementary types, arrays, nested models/collections. Allow to define a custom data types and computable properties.
 * [[https://github.com/DreamTheater/Backbone.Schema]]
 
 ### Backbone Forms
