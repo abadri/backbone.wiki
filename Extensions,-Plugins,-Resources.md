@@ -269,6 +269,10 @@ Provides filtering of Backbone collections using facets
 View
 ----
 
+### Backbone.DataBinding
+* The plugin implements a bidirectional binding between view and model/collection.
+* [[https://github.com/DreamTheater/Backbone.DataBinding]]
+
 ### Backbone.CollectionView
 
 Render Backbone.js collections with ease.
@@ -308,10 +312,6 @@ A minimalist view mixin for creating and managing subviews in your Backbone.js a
 * Use a clear and consistent syntax to insert subviews in your templates.
 * Can be mixed into any view class, including the base views in Marionette, LayoutManager, etc.
 * Project: https://github.com/rotundasoftware/backbone.subviews
-
-### Backbone.DataBinding
-* The plugin is for bidirectional binding between views and models
-* [[https://github.com/DreamTheater/Backbone.DataBinding]]
 
 ### Backbone.Stickit
 
