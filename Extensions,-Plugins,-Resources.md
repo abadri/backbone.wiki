@@ -202,6 +202,10 @@ Relations
 ### backbone-orm
 * [[https://github.com/juggy/backbone-orm]]
 
+### Backbone.NestedAttributes
+* Add Rails-like nested attributes support for Backbone.Model
+* [[https://github.com/dtmconsultoria/backbone-nested-attributes]]
+
 Collection
 ----------
 
