@@ -707,3 +707,7 @@ Other
 ### Backbone.BasicAuth
 * Helper to add HTTP Basic Authentication to every remote request.
 * [[https://github.com/fiznool/backbone.basicauth]]
+
+### Backbone.raphael
+* An easy way to add svg/vml views into your Backbone app.
+* [[https://github.com/tomasAlabes/backbone.raphael]]
