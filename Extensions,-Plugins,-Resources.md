@@ -13,10 +13,15 @@ Needed if you'd like to parse and serialize JSON in older browsers (read: "Inter
 
 Recommended for DOM manipulation and Ajax. [[http://jquery.com]]
 
+### Lo-Dash
+
+A performance-minded Underscore alternative with customs builds and additional features. [[http://lodash.com/]]
+
 ### Zepto
 
-Recommended as a jQuery alternative for mobile apps [[http://zeptojs.com]]
+A jQuery alternative for mobile apps [[http://zeptojs.com]]
 
+*NB: Zepto isn't fully compatible with jQuery, use at your own risk*
 
 
 Model
