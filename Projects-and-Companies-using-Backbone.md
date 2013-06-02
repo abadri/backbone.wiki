@@ -1,5 +1,11 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## ShiftDock
+* _Company:_ [ShiftDock](http://ShiftDock.com)
+* _Description:_  ShiftDock is the fastest and easiest way to create and publish employee schedules online, distributing them to staff by email, website and even directly to their desktop or mobile calendar. ShiftDock is used predominantly by retail, service and hospitality businesses worldwide to organise and inform their staff, reducing costs and helping to eliminate absenteeism and confusion.
+
+![ShiftDock Screenshot](https://s3.amazonaws.com/ShiftDock/Screenshots/ShiftDock-2-6-13-1024.jpg)
+
 ## Course Networking
 [Thecn.com](http://thecn.com) CN offers an environment that is socially mediated, reflective, rewarding, engaging, entertaining, expansive, student-driven, and intercultural, all differences from LMS systems currently dominating the education market. CN is based on innovative conceptual thinking--it is based on "networking" within courses rather than course "management." The concept is further elaborated in a whitepaper: From Course "Management" to Course "Networking": Conceptualizing a New Learning Environment Based on Social Networking.
 
