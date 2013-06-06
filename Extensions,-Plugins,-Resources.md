@@ -135,6 +135,11 @@ Pretty much just a collection and model id reference. Simple, but useful.
 * Ensures unique model instances inside a Backbone app. Can optionally sync models across windows using localStorage.
 * [[https://github.com/disqus/backbone.uniquemodel]]
 
+### Backbone.Model.toggle
+
+* Adds a toggle method to `Backbone.Model` to easily toggle attribute values.
+* [[https://github.com/todd/backbone.model.toggle]]
+
 Storage
 -------
 
