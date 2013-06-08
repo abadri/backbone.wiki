@@ -630,7 +630,7 @@ We took advantage of Backbone's robust framework to build our search implementat
 
 ## Close2U
 * _Developer:_ [Adam Kruppa]
-* _Powered by:_ [HTML5, CSS3, jQuery, jQueryMobile, Backbone.js, Require.js, Handlebars, PHP, MySql]
+* Technology used:_ [HTML5, CSS3, jQuery, jQueryMobile, Backbone.js, Require.js, Handlebars, PHP, MySql]
 * _Link:_ [https://play.google.com/store/apps/details?id=com.close2u&feature=search_result#?t=W251bGwsMSwyLDEsImNvbS5jbG9zZTJ1Il0.]
 * _Description:_  Close2U is a free social app for Android, where you can chat with people who are near to you. Leveling up and gaining points will unlock new features.
 
