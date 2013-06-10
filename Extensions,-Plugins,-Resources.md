@@ -494,6 +494,12 @@ Easily add keyboard support in your Backbone views
 
 [[https://github.com/nervetattoo/backbone.keys]]
 
+### Backbone Baguette
+
+Backbone on steroids : super lightweight Backbone extension that provides boilerplates Views to write dramatically less code
+
+[[http://baguette.io]]
+
 Templates
 ---------
 
