@@ -675,7 +675,6 @@ Other
 * Easily create Backbone models in unit tests.
 * [[https://github.com/SupportBee/Backbone-Factory]]
 
-
 ### Backbone.StateMachine
 * Make a finite-state machine out of any object.
 * Backbone stateful views.
@@ -727,3 +726,7 @@ Other
 ### Backbone.raphael
 * An easy way to add svg/vml views into your Backbone app.
 * [[https://github.com/tomasAlabes/backbone.raphael]]
+
+### BackPlug.io
+* Indexes all Backbone plugins (from Github > package.json files) and you can search through them.
+* [[http://backplug.io/]]
