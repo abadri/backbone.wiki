@@ -1,5 +1,11 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Shipment
+* _Company:_ [Shipment](http://shipmentapp.com)
+* _Description:_ Shipment is a app for designers for easy collaboration on creative projects.
+
+![Shipment Screenshot](https://d97fzgka2jsxu.cloudfront.net/site/images/screenshots/discussion.png)
+
 ## ShiftDock
 * _Company:_ [ShiftDock](http://ShiftDock.com)
 * _Description:_  ShiftDock is the fastest and easiest way to create and publish employee schedules online, distributing them to staff by email, website and even directly to their desktop or mobile calendar. ShiftDock is used predominantly by retail, service and hospitality businesses worldwide to organise and inform their staff, reducing costs and helping to eliminate absenteeism and confusion.
