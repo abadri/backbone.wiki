@@ -194,7 +194,7 @@ as reloading on recreation with the same local storage key.
 ### Backbone-mongodb
 * Provides models that support MongoDB Extended JSON format.
 * Overrides Backbone.parse and Backbone.sync.
-* Can be easily used with [[http://mongolab.com]]
+* Can be easily used with [[http://mongolab.com]].
 * [[http://github.com/dealancer/backbone-mongodb]]
 
 Relations
