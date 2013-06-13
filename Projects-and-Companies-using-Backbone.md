@@ -1,5 +1,18 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Resource Guru
+* _Link:_ [[http://resourceguruapp.com]]
+* _Company:_ [Resource Guru](http://resourceguruapp.com)
+* _Description:_ Cloud-based team scheduling software. It's the fast, simple way to schedule people, equipment and other resources online.
+* _Other Technologies Used:_
+   * Ruby on Rails
+   * MySQL
+   * jQuery
+   * Twitter Bootstrap
+   * Modernizr
+
+![Resource Guru Screenshot](http://blog.resourceguruapp.com/wp-content/uploads/2013/06/resource-guru-bookings.jpg)
+
 ## Shipment
 * _Company:_ [Shipment](http://shipmentapp.com)
 * _Description:_ Shipment is a app for designers for easy collaboration on creative projects.
