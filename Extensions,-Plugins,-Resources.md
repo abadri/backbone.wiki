@@ -29,7 +29,8 @@ Model
 
 ### Backbone.ModelMorph
 
-Create a new model with computed properties from an existing model and a schema that keeps itself up to date (great to use as a serialized model for templates - separates original model and computed properties while still being reactive).
+* Create a new model with computed properties from an existing model and a schema that keeps itself up to date (great to use as a serialized model for templates - separates original model and computed properties while still being reactive).
+* [[https://github.com/rhysbrettbowen/Backbone.ModelMorph]]
 
 ### Backbone.Schema
 * The plugin is for schema definition. Includes an elementary types, arrays, nested models/collections. Allow to define a custom data types and computable properties.
