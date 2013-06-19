@@ -1,5 +1,23 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Cocktail search
+* _Link:_ [[http://cocktails.djacap.net]] (requires recent Google Chrome or Firefox 22+)
+* _Source:_ [[https://github.com/wallunit/cocktail-search]]
+* _Description:_ Open source search engine for cocktail recipes.
+* _Other Technologies Used:_
+   * Backend
+       * Python
+       * werkzeug
+       * Sphinx
+       * scrapy
+       * No RDBMS or SQL database ;)
+   * UI
+      * LESS
+      * Twitter Bootstrap
+      * [flexbox](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes)
+
+![Cocktail search Screenshot](http://i.imgur.com/eYMEW1o.png)
+
 ## Resource Guru
 * _Link:_ [[http://resourceguruapp.com]]
 * _Company:_ [Resource Guru](http://resourceguruapp.com)
