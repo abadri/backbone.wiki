@@ -16,7 +16,7 @@ The following is a list of companies and projects using Backbone.js in productio
       * Twitter Bootstrap
       * [flexbox](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes)
 
-![Cocktail search Screenshot](http://i.imgur.com/eYMEW1o.png)
+![Cocktail search Screenshot](http://i.imgur.com/JPOlX3P.png)
 
 ## Resource Guru
 * _Link:_ [[http://resourceguruapp.com]]
