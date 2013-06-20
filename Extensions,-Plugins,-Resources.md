@@ -145,6 +145,11 @@ Pretty much just a collection and model id reference. Simple, but useful.
 * Adds a toggle method to `Backbone.Model` to easily toggle attribute values.
 * [[https://github.com/todd/backbone.model.toggle]]
 
+### Backbone.Id
+
+* Client-side id generator for Backbone.Model.
+* [[https://github.com/ask11/backbone-id]]
+
 Storage
 -------
 
