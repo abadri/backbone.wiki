@@ -516,6 +516,14 @@ Backbone on steroids : super lightweight Backbone extension that provides boiler
 
 [[http://baguette.io]]
 
+### Backbone View Enhanced Events Declaration
+
+Declare a chain of callbacks for a particular event declaration in the View 
+
+* this is a mixin, thus it simply extends the `Backbone.View` class you're already using
+* there's a [Rails 3 gem](http://github.com/simsalabim/backbone-view-enhanced-events-declaration-rails) for the mixin
+* http://github.com/simsalabim/backbone.view.enhanced_events_declaration
+
 Templates
 ---------
 
