@@ -672,3 +672,22 @@ We took advantage of Backbone's robust framework to build our search implementat
 * _Description:_  Close2U is a free social app for Android, where you can chat with people who are near to you. Leveling up and gaining points will unlock new features.
 
 ![Close2U Screenshot](http://close2u-mnphu.web-server.hu/logo.png)
+
+
+## Pibi
+* _Link:_ [[https://www.pibiapp.com/]]
+* _Company:_ [[http://www.algollabs.com/]]
+* _Description:_ Pibi is a personal financing app that is built around simplicity, ease of use, and style. The app comes with several features to help you out with your day-to-day finances:
+  * Available on your web browser, smartphone, and tablet
+  * Works offline; you can use it on the train, in a shop, anywhere!
+  * Recurrings, like rent and salary
+  * Basic reports to help you figure out where all that money is going
+  * Currencies, with their exchange rates synchronized daily with our servers
+  * Pibi is pretty! Tracking finances is usually a boring task, but not with a fun and beautiful interface
+
+* _Other Technologies Used:_
+   * RequireJS
+   * jQuery
+   * Moment.js
+
+![center](https://www.pibiapp.com/assets/images/splash.jpg)
