@@ -1,5 +1,23 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Planza
+* _Link:_ [[https://planza.com]]
+* _Source:_ [[https://github.com/organizations/planza]]
+* _Description:_ A brand new web app that makes planning a breeze.
+* _Other Technologies Used:_
+   * Backend
+       * Node.js
+       * Socket.io
+       * MongoDB
+       * Reddis
+       * Couchbase
+       * MySQL
+   * UI
+      * Handlebars
+      * Express
+
+![Planza Screenshot](http://f.cl.ly/items/2t3o3e1U1h0f1W1L3Q34/5.png)
+
 ## Cocktail search
 * _Link:_ [[http://cocktails.djacap.net]] (requires recent Google Chrome or Firefox 22+)
 * _Source:_ [[https://github.com/wallunit/cocktail-search]]
