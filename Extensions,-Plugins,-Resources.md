@@ -27,6 +27,11 @@ A jQuery alternative for mobile apps [[http://zeptojs.com]]
 Model
 -----
 
+### Backbone.ModelAttrs
+
+* Allows you to get and set your attributes on a model using a jQuery like api
+* [[https://github.com/rhysbrettbowen/Backbone.ModelAttrs]]
+
 ### Backbone.ModelMorph
 
 * Create a new model with computed properties from an existing model and a schema that keeps itself up to date (great to use as a serialized model for templates - separates original model and computed properties while still being reactive).
