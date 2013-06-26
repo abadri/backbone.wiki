@@ -23,6 +23,10 @@ A jQuery alternative for mobile apps [[http://zeptojs.com]]
 
 *NB: Zepto isn't fully compatible with jQuery, use at your own risk*
 
+### Backbone.Native
+
+A tiny drop-in replacement for jQuery to allow Backbone to work while relying on only native DOM APIs.
+[[https://github.com/inkling/backbone.native]]
 
 Model
 -----
