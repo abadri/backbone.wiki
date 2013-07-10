@@ -1,5 +1,17 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+
+## Cloud Cannon
+* _Link:_ [[http://cloudcannon.com/]]
+* _Description:_ Hosting platform for static websites and javascript applications with Dropbox sync, CMS and automated optimisation
+* _Other Technologies Used:_
+    * Ruby On Rails
+    * Node.js
+    * JQuery
+    * Compass
+
+![Cloud Cannon Screenshot](http://cloudcannon.com/img/screenshot.png)
+
 ## Planza
 * _Link:_ [[https://planza.com]]
 * _Source:_ [[https://github.com/organizations/planza]]
