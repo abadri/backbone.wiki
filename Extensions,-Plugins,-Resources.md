@@ -637,7 +637,7 @@ Frameworks
 * [[https://github.com/chaplinjs/chaplin]] - An opinionated, full-featured architecture framework for creating complex single-page applications with a strong emphasis on memory management and class heirarchies. Includes a powerful CollectionView class, rails-style routing with proper params hash, and controller patterns. 
 
 ### Backbone.Giraffe
-* [[http://barc.github.io/backbone.giraffe]] - Backbone.Giraffe is a light and flexible library that extends Backbone.js to new heights. Giraffe's goal is to follow the Backbone philosophy of unopinionated simplicity to provide commonly needed features with few assumptions. It takes a different approach to the problems of route handling, object lifecycles, event aggregation, and view management.
+* [[https://github.com/barc/bacbkone.giraffe]] - Backbone.Giraffe is a light and flexible library that extends Backbone.js to new heights. Giraffe's goal is to follow the Backbone philosophy of unopinionated simplicity to provide commonly needed features with few assumptions. It takes a different approach to the problems of route handling, object lifecycles, event aggregation, and view management.
 
 ### Backbone.Marionette
 
