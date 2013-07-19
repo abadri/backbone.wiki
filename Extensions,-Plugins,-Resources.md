@@ -216,6 +216,11 @@ as reloading on recreation with the same local storage key.
 * Can be easily used with [[http://mongolab.com]].
 * [[http://github.com/dealancer/backbone-mongodb]]
 
+### Backbone-Windows Azure Mobile Services
+* Overrides Backbone.sync to allow fetching and saving to Windows Azure Mobile Services
+* Supports [queries](https://github.com/MSOpenTech/backbone-azure-mobile-services#querying) that are supported by Windows Azure Mobile Services. 
+* [[https://github.com/MSOpenTech/backbone-azure-mobile-services]]
+
 Relations
 ---------
 
