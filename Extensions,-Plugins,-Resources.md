@@ -310,6 +310,10 @@ Provides filtering of Backbone collections using facets
 * Projections can be composed
 * [[https://github.com/andreypopp/backbone.projections]]
 
+### Backbone-Fill-Collection
+* Backbone-Fill-Collection makes it easy to generate collections with mock data quickly for prototyping
+* Sends requests to filltext.com and inserts the results into a backbone collection on every fetch.
+
 View
 ----
 
