@@ -2,9 +2,9 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ## Spuul
 
-[Spuul](http://spuul.com/) is an ad supported subscription service that legally provides online Indian content to anyone in the world. Our service offers both free and paid content.
+[Spuul](http://spuul.com/) is an ad supported subscription service that legally provides online Indian content to anyone in the world. Our service offers both free and paid content. The website is built with [CoffeeScript](http://coffeescript.org/), [Sass](http://sass-lang.com/), [Backbone](http://backbonejs.org/), [Skim](https://github.com/jfirebaugh/skim), and [Bourbon](http://bourbon.io/).
 
-![Spuul Home Page](https://dl.dropboxusercontent.com/u/2271268/spuul-home.jpg)
+<a href="http://spuul.com/"><img src="https://dl.dropboxusercontent.com/u/2271268/spuul-home.jpg" alt="Spuul Home Page" title="Spuul Home Page"></a>
 
 ## Cloud Cannon
 * _Link:_ [[http://cloudcannon.com/]]
