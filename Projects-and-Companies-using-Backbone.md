@@ -1,5 +1,10 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Spuul
+
+[Spuul](http://spuul.com/) is an ad supported subscription service that legally provides online Indian content to anyone in the world. Our service offers both free and paid content.
+
+![Spuul Home Page](https://dl.dropboxusercontent.com/u/2271268/spuul-home.jpg)
 
 ## Cloud Cannon
 * _Link:_ [[http://cloudcannon.com/]]
