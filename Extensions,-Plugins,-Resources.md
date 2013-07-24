@@ -30,6 +30,10 @@ A tiny drop-in replacement for jQuery to allow Backbone to work while relying on
 
 Model
 -----
+### Backbone.DocumentModel
+
+* A plugin to create entire Document structures with nested Backbone.js Models & Collections with deep model references and event bubbling.
+* [[https://github.com/icereval/backbone-documentmodel]]
 
 ### Backbone.ModelAttrs
 
@@ -158,11 +162,6 @@ Pretty much just a collection and model id reference. Simple, but useful.
 
 * Client-side id generator for Backbone.Model.
 * [[https://github.com/ask11/backbone-id]]
-
-### Backbone.DocumentModel
-
-* A plugin to create entire Document structures with nested Backbone.js Models & Collections with deep model references and event bubbling.
-* [[https://github.com/icereval/backbone-documentmodel]]
 
 Storage
 -------
