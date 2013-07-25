@@ -127,7 +127,6 @@ Pretty much just a collection and model id reference. Simple, but useful.
 * [[https://github.com/kmalakoff/backbone-modelref]]
 
 ### workflow.js
-
 * Finite-state machine (FSM) for for Backbone.Model. Elegant syntax, and very short. Patterned after the Ruby [workflow gem](https://github.com/geekq/workflow).
 * [[https://github.com/kendagriff/workflow.js]]
 
@@ -245,6 +244,10 @@ Relations
 
 ### backbone-orm
 * [[https://github.com/juggy/backbone-orm]]
+
+### Backbone.fetch_
+* enhance Backbone.fetch with async utilities.
+* [[https://github.com/uxnow/Backbone.fetch_]]
 
 ### Backbone.NestedAttributes
 * Add Rails-like nested attributes support for Backbone.Model
