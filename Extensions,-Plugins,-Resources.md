@@ -789,3 +789,8 @@ Other
 ### BackPlug.io
 * Indexes all Backbone plugins (from Github > package.json files) and you can search through them.
 * [[http://backplug.io/]]
+
+### Backbone.Beamer
+* Beamer is a "platform" for developing extensions for Backbone's prototypes (View, Model, Collection, Router). Its purpose is to ease hooking to backbone's prototypes methods - "initialize", "render" etc and make the extension easier for developers.
+Above All - Beamer is an Extension Manager - it's suppose to be the package manager of Backbone for plugins.
+* [[https://github.com/orizens/Backbone.Beamer]]
