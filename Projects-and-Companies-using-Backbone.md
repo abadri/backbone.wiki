@@ -1,5 +1,19 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## ZenPayroll
+* _Link:_ [[https://zenpayroll.com/]]
+* _Description:_ ZenPayroll is modern, delightful payroll for companies. Adding employees and running payroll to pay them is fast and easy to use so you can get back to running your business.
+
+* _Other Technologies Used:_
+    * Ruby On Rails
+    * CoffeeScript
+    * Handlebars
+    * JQuery
+    * Sass
+    * MySQL
+
+![ZenPayroll Screenshot](https://d1w32dwlo9psx6.cloudfront.net/assets/corporate/press/zenpayroll-run-payroll-screenshot-936dffa89cc80ba8576d645c42740000.png)
+
 ## Spuul
 
 [Spuul](http://spuul.com/) is an ad supported subscription service that legally provides online Indian content to anyone in the world. Our service offers both free and paid content. The website is built with [CoffeeScript](http://coffeescript.org/), [Sass](http://sass-lang.com/), [Backbone](http://backbonejs.org/), [Skim](https://github.com/jfirebaugh/skim), and [Bourbon](http://bourbon.io/).
