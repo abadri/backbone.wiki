@@ -638,6 +638,9 @@ Routing
 
 * [[https://github.com/michael-lefebvre/Backbone-AppRouter]] - Extends Backbone.Router to find back a route pattern and construct an URL with arguments.
 
+### Multi-Router
+* [[https://github.com/tgriesser/backbone-multi-router]] - Allows multiple routers which each independently match a routes to the current url. Useful when you have separate features which may match different route patterns on the same history (e.g. one for layout, one for a site tour widget, one for analytics).
+
 Frameworks
 ----------
 
