@@ -9,7 +9,7 @@ The following is a list of companies and projects using Backbone.js in productio
     * CoffeeScript
     * Handlebars
 
-![Gojee Screenshot](https://www.dropbox.com/s/vjrvn747igogsjx/Gojee%20%20%20Clair%20de%20Lune%20Mesh%20Robe%20in%20Ivory.png)
+![Gojee Screenshot](https://dl.dropboxusercontent.com/s/vjrvn747igogsjx/Gojee%20%20%20Clair%20de%20Lune%20Mesh%20Robe%20in%20Ivory.png)
 
 ## ZenPayroll
 * _Link:_ [[https://zenpayroll.com/]]
