@@ -1,5 +1,16 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Gojee
+* _Link:_ [[https://www.gojee.com]]
+* _Description:_ Gojee is the world's best mobile and web store for fashion, food, and home decor. Combining personalized  recommendations with an intimate shopping experience, Gojee is the destination for those who are always open to explore.
+
+* _Other Technologies Used:_
+    * Ruby On Rails
+    * CoffeeScript
+    * Handlebars
+
+![Gojee Screenshot](https://www.dropbox.com/s/vjrvn747igogsjx/Gojee%20%20%20Clair%20de%20Lune%20Mesh%20Robe%20in%20Ivory.png)
+
 ## ZenPayroll
 * _Link:_ [[https://zenpayroll.com/]]
 * _Description:_ ZenPayroll is modern, delightful payroll for companies. Adding employees and running payroll to pay them is fast and easy to use so you can get back to running your business.
