@@ -326,7 +326,7 @@ View
 ----
 
 ### Backbone.DataBinding
-* The plugin implements a bidirectional data binding between views and models/collections.
+* The plugin implements a two-way data binding between views and models/collections.
 * [[https://github.com/DreamTheater/Backbone.DataBinding]]
 
 ### Backbone.CollectionView
