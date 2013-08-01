@@ -1,5 +1,18 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## starLinkz
+* _Link:_ [[http://starlinkz.com]]
+* _Description:_ starLinkz is a social network that makes it easy to collect, share and discover interesting resources on the internet.
+
+* _Other Technologies Used:_
+    * NodeJS
+    * Redis
+    * Mozilla Persona
+    * CoffeeScript
+    * Handlebars
+
+![starlinkz Screenshot](http://img839.imageshack.us/img839/4894/t914.jpg)
+
 ## Gojee
 * _Link:_ [[https://www.gojee.com]]
 * _Description:_ Gojee is the world's best mobile and web store for fashion, food, and home decor. Combining personalized  recommendations with an intimate shopping experience, Gojee is the destination for those who are always open to explore.
