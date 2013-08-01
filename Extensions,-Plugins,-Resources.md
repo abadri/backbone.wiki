@@ -46,7 +46,7 @@ Model
 * [[https://github.com/rhysbrettbowen/Backbone.ModelMorph]]
 
 ### Backbone.Schema
-* The plugin will help to define schemas of your models. Supports regular types, arrays, nested or reference models/collections, allows to define custom data types and computable properties.
+* The plugin helps you define schemas for your models. It supports a regular types, arrays, nested or reference models/collections, allows to define a custom data types and computable properties.
 * [[https://github.com/DreamTheater/Backbone.Schema]]
 
 ### Backbone Forms
