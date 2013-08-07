@@ -159,8 +159,13 @@ Pretty much just a collection and model id reference. Simple, but useful.
 
 ### Backbone.Id
 
-* Client-side id generator for Backbone.Model.
+* Id generator for `Backbone.Model`.
 * [[https://github.com/ask11/backbone-id]]
+
+### Backbone.Timestamp
+
+* `Backbone.Model` plugin, which generates timestamps attributes automatically.
+* [[https://github.com/ask11/backbone-timestamp]]
 
 Storage
 -------
