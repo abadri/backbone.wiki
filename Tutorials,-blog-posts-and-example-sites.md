@@ -193,13 +193,14 @@
 * [Organiser son code Backbone JS en modules](http://www.atinux.fr/2011/12/10/organiser-son-code-backbone-js-en-modules/)
     * [Démonstration](http://www.atinux.fr/demos/personnages/)
 
-### Portuguese
+### Portuguese (pt-BR)
 
 * Série Backbone.js:
     * [Parte 1 - Introdução](http://fernandomantoan.com/javascript/serie-backbone-js-parte-1-introducao/)
     * [Parte 2 - View](http://fernandomantoan.com/javascript/serie-backbone-js-parte-2-view/)
     * [Parte 3 - Model](http://fernandomantoan.com/javascript/serie-backbone-js-parte-3-model/)
     * [Parte 4 - Collection](http://fernandomantoan.com/javascript/serie-backbone-js-parte-4-collection/)
+    * [Parte 5 - Router, Histórico, Eventos e mais](http://fernandomantoan.com/javascript/serie-backbone-js-parte-5-router-e-historico/)
 
 ### Japanese
 
