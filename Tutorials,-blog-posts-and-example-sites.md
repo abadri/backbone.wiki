@@ -200,7 +200,7 @@
     * [Parte 2 - View](http://fernandomantoan.com/javascript/serie-backbone-js-parte-2-view/)
     * [Parte 3 - Model](http://fernandomantoan.com/javascript/serie-backbone-js-parte-3-model/)
     * [Parte 4 - Collection](http://fernandomantoan.com/javascript/serie-backbone-js-parte-4-collection/)
-    * [Parte 5 - Router, Histórico, Eventos e mais](http://fernandomantoan.com/javascript/serie-backbone-js-parte-5-router-e-historico/)
+    * [Parte 5 - Router, Histórico, Backbone.sync, Eventos e mais](http://fernandomantoan.com/javascript/serie-backbone-js-parte-5-router-e-historico/)
 
 ### Japanese
 
