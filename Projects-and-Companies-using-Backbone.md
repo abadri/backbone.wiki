@@ -764,3 +764,19 @@ We took advantage of Backbone's robust framework to build our search implementat
    * Moment.js
 
 ![center](https://www.pibiapp.com/assets/images/splash.jpg)
+
+
+## Shopetti
+* _Link:_ [[http://www.shopetti.com]]
+* _Description:_ Shopetti simplifies online shopping for your family while making it fun. It provides a single app, combining social discovery, brands, comparison shopping, sales alerts and a universal cart. Shopetti eliminates the complexity of having to track numerous websites, apps, products and services across platforms, browsers and devices. Our user can easily compile and share her products while having fun!
+ 
+* _Other Technologies Used:_
+   * jQuery
+   * Backbone.Marionette
+   * Require.JS
+   * Node.js
+   * PhantomJS
+   * Grunt
+   * Expressjs
+
+[![center](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-frc1/901095_451999301564299_594862580_o.png)](https://www.shopetti.com)
