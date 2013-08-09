@@ -67,6 +67,14 @@ A plugin to make Backbone keep track of nested attributes.
 
 * [[http://afeld.github.com/backbone-nested/]]
 
+### Backbone.trackit
+
+A small plugin that manages model changes that accrue between saves, giving a Model the ability to undo previous changes, trigger events when there are unsaved changes, and opt in to before unload route handling.
+
+Get the code and read the documentation:
+
+* [[https://github.com/NYTimes/backbone.trackit]]
+
 ### Backbone.Memento
 
 Create undo points to store / restore your model's state.
