@@ -780,3 +780,14 @@ We took advantage of Backbone's robust framework to build our search implementat
    * Expressjs
 
 [![center](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-frc1/901095_451999301564299_594862580_o.png)](https://www.shopetti.com)
+
+## IHG - Explore InterContinental
+* _Link:_ [[http://www.ihg.com/intercontinental/hotels/gb/en/explore]]
+* _Description:_ Explore InterContinetal is a single page application that lets users to explore luxurious InterContinental hotels world wide based on their interests, hotel types, and location.
+ 
+* _Other Technologies Used:_
+   * jQuery
+   * Google Map API v3
+   * isotope
+
+[![center](http://i.imgur.com/qcuxxwJ.jpg)](http://www.ihg.com/intercontinental/hotels/gb/en/explore)
