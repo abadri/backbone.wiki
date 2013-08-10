@@ -111,7 +111,7 @@
 * Source: [[https://github.com/damienklinnert/rhetoricus]]
 
 ### Simple RSS Reader - BackboneJs, LocalStorage, RequireJS, Bootstrap, YQL
-* Source: [[https://github.com/laurentDezitter/backbone-rss-readers]]
+* Source: [[https://github.com/laurentDezitter/backbone-rss-reader]]
 
 ## Screencasts And Presentation Videos
 
