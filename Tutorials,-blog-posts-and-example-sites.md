@@ -110,6 +110,9 @@
 * Demo: [[http://rhetoricus.com]]
 * Source: [[https://github.com/damienklinnert/rhetoricus]]
 
+### Simple RSS Reader - BackboneJs, LocalStorage, RequireJS, Bootstrap, YQL
+* Source: [[https://github.com/laurentDezitter/backbone-rss-readers]]
+
 ## Screencasts And Presentation Videos
 
 * Backbone on Rails Part 1 - [railscasts.com/episodes/323-backbone-on-rails-part-1](http://railscasts.com/episodes/323-backbone-on-rails-part-1)
