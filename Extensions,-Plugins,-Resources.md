@@ -659,6 +659,9 @@ Routing
 ### Multi-Router
 * [[https://github.com/tgriesser/backbone-multi-router]] - Allows multiple routers which each independently match a routes to the current url. Useful when you have separate features which may match different route patterns on the same history (e.g. one for layout, one for a site tour widget, one for analytics).
 
+### Backbone Router Title Helper
+* [[https://github.com/pwhisenhunt/Backbonejs-Router-Title-Helper]] - Allows easy updates of the document title of your application based on your applications current route.
+
 Frameworks
 ----------
 
