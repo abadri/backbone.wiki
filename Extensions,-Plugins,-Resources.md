@@ -28,6 +28,16 @@ A jQuery alternative for mobile apps [[http://zeptojs.com]]
 A tiny drop-in replacement for jQuery to allow Backbone to work while relying on only native DOM APIs.
 [[https://github.com/inkling/backbone.native]]
 
+
+Development Tools
+-----------------
+
+### Backbone Eye
+A Firebug extension to debug Backbone based applications running off web-browsers. Understand Backbone application behavior without wading through JavaScript code. Work with application level constructs, pursue what-if exploration and more...
+
+[[https://github.com/dhruvaray/spa-eye]]
+
+
 Model
 -----
 ### Backbone.DocumentModel
