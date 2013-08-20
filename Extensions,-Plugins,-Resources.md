@@ -252,6 +252,10 @@ as reloading on recreation with the same local storage key.
 * Overrides Backbone.sync providing hooks ( _per_ resource, _per_ HTTP verb ) for your own custom persistence / processing scheme.
 * [[https://github.com/biril/backbone-faux-server]]
 
+### Backbone.MiddlewareSync
+* add in middleware functions for a model/collection's sync
+* [[https://github.com/rhysbrettbowen/Backbone.MiddlewareSync]]
+
 Relations
 ---------
 
