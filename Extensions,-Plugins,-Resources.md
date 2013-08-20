@@ -350,6 +350,16 @@ Provides filtering of Backbone collections using facets
 * Sends requests to filltext.com and inserts the results into a backbone collection on every fetch.
 * [[https://github.com/AdamBrodzinski/backbone-fill-collection]]
 
+### Backbone.SelectableCollection
+* provides a layer on top of a collection that remembers which models are "selected"
+* [[https://github.com/rhysbrettbowen/Backbone.SelectableCollection]]
+
+### Backbone.CollectionFilter
+* provides a layer on top of a collection that provides you a filtered view of the collection
+* uses original collection as prototype so can be used as regular collection
+* allows manual filtering so filters can use global changing values
+* [[https://github.com/rhysbrettbowen/Backbone.CollectionFilter]]
+
 View
 ----
 
