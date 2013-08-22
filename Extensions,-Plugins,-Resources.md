@@ -788,6 +788,10 @@ Other
 * Finite-state machine for Backbone Views and Models
 * [[https://github.com/fragphace/backbone-fsm]]
 
+### Backbone.StateManager
+* Simple, powerful state management for Backbone.js
+* [[https://github.com/crashlytics/backbone.statemanager]]
+
 ### Backbone.Mousetrap
 * Declarative syntax for keyboard shortcuts on Views
 * leverages [Mousetrap](https://github.com/ccampbell/mousetrap)
