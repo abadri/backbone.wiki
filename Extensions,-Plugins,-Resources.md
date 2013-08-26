@@ -657,6 +657,10 @@ This is not framework. It's just Backbone.js + Require.js + CoffeeScript applica
 
 https://github.com/artyomtrityak/backbone-package-template
 
+### Backbone.Modal
+Backbone.Modal.js removes boilerplate code and adds default behaviors and interactions. You can create a simple dialog modal or complex wizards with stacked modals on top of each other in a few lines of code.
+* Homepage: [[http://awkward.github.io/backbone.modal/]]
+* Source: [[https://github.com/awkward/backbone.modal]]
 
 Routing
 -------
