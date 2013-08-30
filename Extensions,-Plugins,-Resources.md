@@ -364,6 +364,14 @@ Provides filtering of Backbone collections using facets
 * allows manual filtering so filters can use global changing values
 * [[https://github.com/rhysbrettbowen/Backbone.CollectionFilter]]
 
+### Backbone.Index
+* Simple, dynamic indexes for greasy-fast filtering of collections.
+* [[https://github.com/activecell/backbone-index]]
+
+### Backbone.Memoize
+* Lazy-ass caches for Backbone collections and models.
+* [[https://github.com/activecell/backbone-memoize]]
+
 View
 ----
 
