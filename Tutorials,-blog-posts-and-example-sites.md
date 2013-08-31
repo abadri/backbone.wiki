@@ -56,6 +56,11 @@
 * Demo: [[http://bennolan.com/science/backbone-mobile/]]
 * Source: [[https://github.com/bnolan/backbone-mobile]]
 
+### Social Mobile Application sketch by Vadim Mirgorod
+* Tutorial: [[http://vmirgorod.name/blog/building-iosandroid-mobile-app-using-backbonejs-jquerymobile-and-html]]
+* Demo: [[http://dealancer.github.io/sma/]]
+* Source: [[https://github.com/dealancer/sma/]]
+
 ### Backbone Gallery by Addy Osmani
 * Tutorial: [[http://addyosmani.com/blog/building-spas-jquerys-best-friends/]]
 * Demo: [[http://addyosmani.com/resources/backbonegallery/index.php]]
