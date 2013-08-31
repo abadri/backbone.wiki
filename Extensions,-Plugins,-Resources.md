@@ -187,7 +187,7 @@ Pretty much just a collection and model id reference. Simple, but useful.
 
 ### backbone-signal
 
-*  rich Signal & Slots (Functional Reactive) api using Backbone.
+* A rich Signal & Slots (Functional Reactive) api using Backbone.
 * [[https://github.com/btakita/backbone-signal]]
 
 Storage
