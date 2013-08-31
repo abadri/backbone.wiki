@@ -185,6 +185,11 @@ Pretty much just a collection and model id reference. Simple, but useful.
 * `Backbone.Model` plugin, which generates timestamps attributes automatically.
 * [[https://github.com/ask11/backbone-timestamp]]
 
+### backbone-signal
+
+*  rich Signal & Slots (Functional Reactive) api using Backbone.
+* [[https://github.com/btakita/backbone-signal]]
+
 Storage
 -------
 
