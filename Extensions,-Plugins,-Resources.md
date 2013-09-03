@@ -686,6 +686,7 @@ Routing
 * [[https://github.com/boazsender/backbone.routefilter]] - Before and after filters for Backbone.Router. Similar idea to backbone_filters above, but takes a different approach, and has a different API.
 * [[https://github.com/fantactuka/backbone-route-filter]] - Before/after filters for Backbone.Router including async filters support. Coupled with Backbone's test suite to make sure it does not break anything.
 * [[https://github.com/mojotech/backbone.routerFilters]] - Rails inspired before and after filters your routers. Can be controlled like Rails with `only` and `except`.
+* [[https://github.com/chirag04/backbone-async-route-filter]] - Async Before/after filters for Backbone.Router for usecases like authenticate via ajax before any route executes.
 
 ### Query Parameters
 * [[https://github.com/jhudson8/backbone-query-parameters]] - provides query parameter support to backbone routes; especially useful for routes with optional parameters.  Traditional parameters *can* be used in conjunction with query parameters.
