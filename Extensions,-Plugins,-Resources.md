@@ -382,6 +382,12 @@ Provides filtering of Backbone collections using facets
 * Lazy-ass caches for Backbone collections and models.
 * [[https://github.com/activecell/backbone-memoize]]
 
+### Backbone.Obscura
+* A read-only proxy of a Backbone.Collection that can easily be filtered, sorted, and paginated.
+* Can add / remove multiple filter predicates at any time
+* All of the component pieces are split out into their own modules and can be used on their own if you only need e.g. pagination.
+* [[https://github.com/jmorrell/backbone.obscura]]
+
 View
 ----
 
