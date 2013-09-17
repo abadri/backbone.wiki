@@ -388,6 +388,10 @@ Provides filtering of Backbone collections using facets
 * All of the component pieces are split out into their own modules and can be used on their own if you only need e.g. pagination.
 * [[https://github.com/jmorrell/backbone.obscura]]
 
+### Backbone.SimplePaginator
+* A small Backbone.Collection plugin for composing the multi-page pagination component.
+* [[https://github.com/seei/backbone.simple-paginator]]
+
 View
 ----
 
