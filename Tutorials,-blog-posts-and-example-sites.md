@@ -135,6 +135,8 @@
 * Backbone Fundamentals (an open-source book) [addyosmani.github.com](https://github.com/addyosmani/backbone-fundamentals)
 * [Backbone.js Cookbook](http://www.packtpub.com/backbonejs-mvc-rest-cookbook/book) by Vadim Mirgorod
 * [Developing a Backbone.js Edge](https://gumroad.com/l/mtan/$5off) ([more info](http://bleedingedgepress.com/our-books/backbone-js/))
+* [Instant Backbone.js Application Development](http://www.packtpub.com/backbonejs-application-development/book) by Thomas Hunter II
+* [Backbone.js Testing](http://www.packtpub.com/backbonejs-testing/book) by Ryan Roemer
 
 ## Tutorials and Blog Posts
 * Part 1: Backbone.js + Require.js – [developer.teradata.com](http://developer.teradata.com/blog/jasonstrimpel/2011/12/part-1-backbone-js-require-js)
