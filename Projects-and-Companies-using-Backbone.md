@@ -810,3 +810,20 @@ We took advantage of Backbone's robust framework to build our search implementat
 * _Description_: MongoDB Management Service (MMS) is a cloud-based suite of services for managing MongoDB deployments. MMS provides monitoring and backup capabilities, helping users optimize clusters, automate tasks and mitigate operational risk.
 
 [![center](http://info.10gen.com/rs/10gen/images/MMS_on_Devices_680x400.png)](https://mms.10gen.com/)
+
+
+## Baidu News & Video
+
+PS: Make sure you browse sites below using appropriate devices.
+* _Link (ipad version):_ [[http://m.baidu.com/news]]
+* _Link (iPhone and Android Phone version):_ [[http://m.baidu.com/news]]
+* _Link (ipad version):_ [[http://m.baidu.com/video]]
+* _Link (iPhone and Android Phone version):_ [[http://m.baidu.com/video]]
+* _Company:_ [[http://www.baidu.com]]
+* _Description:_ sites serves news and videos grabbed from internet, and you can search news or videos you want
+* _Other Technologies Used:_
+   * Zepto
+   * Rocket: [[https://github.com/MichaelHu/rocket]]
+
+
+
