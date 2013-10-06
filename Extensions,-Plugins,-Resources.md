@@ -889,3 +889,7 @@ Other
 * Beamer is a "platform" for developing extensions for Backbone's prototypes (View, Model, Collection, Router). Its purpose is to ease hooking to backbone's prototypes methods - "initialize", "render" etc and make the extension easier for developers.
 Above All - Beamer is an Extension Manager - it's suppose to be the package manager of Backbone for plugins.
 * [[https://github.com/orizens/Backbone.Beamer]]
+
+### Backbone.List
+* Flexible evented lists for Backbone
+* [[https://github.com/steve8708/Backbone.List]]
