@@ -785,6 +785,13 @@ Make your BackboneJS apps dance with a composite application structure!
 * Mixins allow mixing in methods / initializers / attributes / events to backbone classes
 * Lightweight relational structure for creating cascading model / collection hierarchies
 
+### Base
+* Angular inspired live templates
+* Ember inspired view hierarchy management and event bubbling
+* Plugin architecture for maximum code reusability 
+* Web components and custom HTML tags for dead simple view hierarchy construction
+* [[https://github.com/steve8708/base]]
+
 Other
 -----
 
