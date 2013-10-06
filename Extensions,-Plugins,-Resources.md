@@ -908,3 +908,8 @@ Above All - Beamer is an Extension Manager - it's suppose to be the package mana
 ### Backbone.Extended
 * A dead simple plugin architecture for Backbone
 * [[https://github.com/steve8708/Backbone.Extended]]
+
+### Role
+* Role allows you to manage user access depending on his current roles and abilities map
+* [[https://github.com/fantactuka/role]]
+
