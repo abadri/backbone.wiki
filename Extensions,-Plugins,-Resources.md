@@ -893,3 +893,7 @@ Above All - Beamer is an Extension Manager - it's suppose to be the package mana
 ### Backbone.List
 * Flexible evented lists for Backbone
 * [[https://github.com/steve8708/Backbone.List]]
+
+### Backbone.EasyBind
+* Ridiculously easy event binding for Backbone objects
+* [[https://github.com/steve8708/Backbone.EasyBind]]
