@@ -629,6 +629,9 @@ Declare a chain of callbacks for a particular event declaration in the View
 * Elegant Backbone view hierarchy management and eventing
 * [[https://github.com/steve8708/Backbone.ViewManager]]
 
+### Backbone.ViewModel
+* Enhance your Backbone views with stage management
+* [[https://github.com/steve8708/Backbone.ViewModel]]
 
 Templates
 ---------
