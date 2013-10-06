@@ -897,3 +897,7 @@ Above All - Beamer is an Extension Manager - it's suppose to be the package mana
 ### Backbone.EasyBind
 * Ridiculously easy event binding for Backbone objects
 * [[https://github.com/steve8708/Backbone.EasyBind]]
+
+### Backbone.Extended
+* A dead simple plugin architecture for Backbone
+* [[https://github.com/steve8708/Backbone.Extended]]
