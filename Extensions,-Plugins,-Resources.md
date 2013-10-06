@@ -195,6 +195,10 @@ Pretty much just a collection and model id reference. Simple, but useful.
 * A rich Signal & Slots (Functional Reactive) api using Backbone.
 * [[https://github.com/btakita/backbone-signal]]
 
+### Backbone.ComputedModel
+* Computed properties for your Backbone models
+* [[https://github.com/steve8708/Backbone.ComputedModel]]
+
 Storage
 -------
 
