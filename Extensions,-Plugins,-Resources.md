@@ -624,6 +624,12 @@ Declare a chain of callbacks for a particular event declaration in the View
 * there's a [Rails 3 gem](http://github.com/simsalabim/backbone-view-enhanced-events-declaration-rails) for the mixin
 * http://github.com/simsalabim/backbone.view.enhanced_events_declaration
 
+### Backbone.ViewManager
+
+* Elegant Backbone view hierarchy management and eventing
+* [[https://github.com/steve8708/Backbone.ViewManager]]
+
+
 Templates
 ---------
 
