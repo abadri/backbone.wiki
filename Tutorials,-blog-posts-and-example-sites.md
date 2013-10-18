@@ -217,3 +217,7 @@
 
 * [Backbone.js Advent Calendar 2011](http://qiita.com/advent-calendar/2011/backbone)
 * [Backbone.js Advent Calendar 2012](http://www.adventar.org/calendars/15)
+
+### Melayu
+
+* [Kenali BackboneJS](http://web-scents.blogspot.com/2013/10/kenali-backbonejs.html)
