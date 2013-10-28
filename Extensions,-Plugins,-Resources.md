@@ -95,6 +95,14 @@ Get the code and read the documentation:
 
 * [[https://github.com/NYTimes/backbone.trackit]]
 
+### Backbone.Undo.js
+
+A simple undo manager that creates undo points based on triggered events. Suitable for small to mid-sized applications.
+
+Get the code and read the documentation:
+
+* [[https://github.com/osartun/Backbone.Undo.js]]
+
 ### Backbone.Memento
 
 Create undo points to store / restore your model's state.
@@ -917,4 +925,3 @@ Above All - Beamer is an Extension Manager - it's suppose to be the package mana
 ### Role
 * Role allows you to manage user access depending on his current roles and abilities map
 * [[https://github.com/fantactuka/role]]
-
