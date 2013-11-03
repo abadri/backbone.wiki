@@ -827,3 +827,18 @@ PS: Make sure you browse sites below using appropriate devices.
 
 [![center](http://h.hiphotos.bdimg.com/album/s%3D800%3Bq%3D90/sign=c6035ac839c79f3d8be1e9308a9abc2c/6c224f4a20a4462306c9ba559a22720e0cf3d781.jpg)](http://baidu.com)
 
+## Scadattle
+* _Link:_ [[http://scadattle.com]]
+* _Description:_ The goal of the Scadattle team is to enrich and enhance the lives of many, one event at a time! You can create, search and participate in any number of events locally, nationally and worldwide. You're already doing many things that you love, now share that passion or try something new!
+* _Other Technologies Used:_
+   * Backend
+       * Node.js
+       * Express
+       * MongoDB
+   * Frontend
+      * doT.js
+      * jQuery UI
+      * Bootstrap
+      * Font Awesome
+
+![Scadattle Screenshot](http://static.scadattle.com/backbone-screenshot.png)
