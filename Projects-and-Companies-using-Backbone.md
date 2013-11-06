@@ -1,5 +1,23 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## AidData
+* _Link:_ [[http://www.aiddata.org]]
+* AidData is a research and innovation lab that seeks to improve development outcomes by making development finance data more accessible and actionable.
+
+* _Other Technologies Used:_
+   * Backend
+       * Node.js
+       * Express
+       * MongoDB
+       * Elastic Search
+   * Frontend
+      * jQuery UI
+      * Dojo
+      * ArcGIS API for JavaScript
+      * Highcharts JS
+
+![AidData Screenshot](http://js.adstg.org/css/aiddataui/images/aiddata.png)
+
 ## Appcubator
 * _Link:_ [[http://appcubator.com]]
 * _Description:_ Appcubator is the easiest way to get started with your beautiful and dynamic web site. No programming experience required. It includes a visual database builder and WSIWYG interface editor.
@@ -844,20 +862,4 @@ PS: Make sure you browse sites below using appropriate devices.
 ![Scadattle Screenshot](http://static.scadattle.com/backbone-screenshot.png)
 
 
-
-## AidData
-* _Link:_ [[http://www.aiddata.org]]
-* AidData is a research and innovation lab that seeks to improve development outcomes by making development finance data more accessible and actionable.
-
-* _Other Technologies Used:_
-   * Backend
-       * Node.js
-       * Express
-       * MongoDB
-       * Elastic Search
-   * Frontend
-      * jQuery UI
-      * Dojo
-      * ArcGIS API for JavaScript
-      * Highcharts JS
 
