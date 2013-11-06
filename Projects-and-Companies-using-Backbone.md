@@ -847,7 +847,7 @@ PS: Make sure you browse sites below using appropriate devices.
 
 ## AidData
 * _Link:_ [[http://www.aiddata.org]]
-* _AidData is a research and innovation lab that seeks to improve development outcomes by making development finance data more accessible and actionable.
+* AidData is a research and innovation lab that seeks to improve development outcomes by making development finance data more accessible and actionable.
 
 * _Other Technologies Used:_
    * Backend
