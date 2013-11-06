@@ -842,3 +842,22 @@ PS: Make sure you browse sites below using appropriate devices.
       * Font Awesome
 
 ![Scadattle Screenshot](http://static.scadattle.com/backbone-screenshot.png)
+
+
+
+## AidData
+* _Link:_ [[http://www.aiddata.org]]
+* _AidData is a research and innovation lab that seeks to improve development outcomes by making development finance data more accessible and actionable.
+
+* _Other Technologies Used:_
+   * Backend
+       * Node.js
+       * Express
+       * MongoDB
+       * Elastic Search
+   * Frontend
+      * jQuery UI
+      * Dojo
+      * ArcGIS API for JavaScript
+      * Highcharts JS
+
