@@ -33,7 +33,7 @@ $ vim test/
   # (...add tests...)
 $ vim backbone.js
   # (...add support...)
-$ open test/test.html
+$ open test/index.html
   # (...make sure tests run...)
 $ git commit -m "Add SprocketWidget support"
 ```
