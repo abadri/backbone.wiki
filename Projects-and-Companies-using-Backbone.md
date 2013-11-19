@@ -1,5 +1,16 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Sony Entertainment Network
+* _Link:_ [[http://store.sonyentertainmentnetwork.com]]
+* _Description:_ Sony Entertainment Network store is where you can purchase your digital content and have it available where ever you need it including the PS4.
+* [Video](https://www.youtube.com/watch?feature=player_embedded&v=dDNmgYuzoFc)
+
+* _Other Technologies Used:_
+    * Grails
+    * CoffeeScript
+    * Handlebars
+
+![Sony Entertainment Network](http://i2.cdnds.net/12/49/618x418/gaming-sony-entertainment-network.jpg)
 ## AidData
 * _Link:_ [[http://www.aiddata.org]]
 * AidData is a research and innovation lab that seeks to improve development outcomes by making development finance data more accessible and actionable.
@@ -868,6 +879,5 @@ PS: Make sure you browse sites below using appropriate devices.
       * Font Awesome
 
 ![Scadattle Screenshot](http://static.scadattle.com/backbone-screenshot.png)
-
 
 
