@@ -842,6 +842,19 @@ We took advantage of Backbone's robust framework to build our search implementat
 
 [![center](http://i.imgur.com/qcuxxwJ.jpg)](http://www.ihg.com/intercontinental/hotels/gb/en/explore)
 
+## IHG - Explore Hotels
+
+* _Link:_ [[http://www.ihg.com/hotels/us/en/campaign]]
+* _Description:_ Explore available IHG hotels easily using our advanced search results, including a map displaying hotel locations.
+
+* _Other Technologies Used:_
+   * Marionette
+   * Google Map API v3
+
+[![center](http://i.imgur.com/ZkvMFW5.png)](http://www.ihg.com/hotels/us/en/campaign)
+
+[![center](http://i.imgur.com/FqaPmh8.png)](http://www.ihg.com/hotels/us/en/campaign)
+
 ## MongoDB Management Service (MMS)
 * _link:_ [[https://mms.10gen.com/]]
 * _Description_: MongoDB Management Service (MMS) is a cloud-based suite of services for managing MongoDB deployments. MMS provides monitoring and backup capabilities, helping users optimize clusters, automate tasks and mitigate operational risk.
