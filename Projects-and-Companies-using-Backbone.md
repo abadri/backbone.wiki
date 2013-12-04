@@ -880,4 +880,21 @@ PS: Make sure you browse sites below using appropriate devices.
 
 ![Scadattle Screenshot](http://static.scadattle.com/backbone-screenshot.png)
 
+## Ace Hotel
+* _Link:_ [[http://acehotel.com]]
+* _Other Technologies Used:_
+   * Backend
+     * Django
+   * Frontend
+     * Packery.js
+     * Handlebars
 
+![Ace Hotel Screenshot](http://rehabstudio.com/uploads/image/file/533/main_main_ACE_2.jpg)
+
+## Against Violent Extremism
+* _Link:_ [[http://www.againstviolentextremism.org/]]
+* _Other Technologies Used:_
+   * Frontend
+     * Handlebars
+
+![Ace Hotel Screenshot](http://rehabstudio.com/uploads/image/file/372/main_AVE_939x527_1.jpg)
