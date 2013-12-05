@@ -678,6 +678,10 @@ jQuery style namespacing ([[http://docs.jquery.com/Namespaced_Events]]) of Backb
 Use delimited notation to reorganize the flat Backbone event stack into a nested hierarchy in order to allow easier implementation of grouped event actions.
 * Source: [[https://github.com/holt/backbone-structured-events]]
 
+### Declarative Events
+Declarative event bindings for Backbone models, collections, subviews, and pub/sub.
+* Source: [[https://github.com/mrjoelkemp/backbone.declarativeEvents]]
+
 Widgets
 -------
 
