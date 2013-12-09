@@ -412,6 +412,17 @@ Provides filtering of Backbone collections using facets
 View
 ----
 
+### Backbone.Epoxy
+
+Data binding for Backbone:
+
+* computed model & view attributes & automated dependencies mapping
+* declarative view bindings either in the view or in the template
+* automatic view updates, with support for common filters
+* extensible for custom requirements
+
+Github: https://github.com/gmac/backbone.epoxy
+
 ### Backbone.DataBinding
 * The plugin implements a two-way data binding between views and models/collections.
 * [[https://github.com/DreamTheater/Backbone.DataBinding]]
