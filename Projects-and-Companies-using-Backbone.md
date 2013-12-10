@@ -29,7 +29,7 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ## RedditJS
 * _Link:_ [RedditJS.com](http://redditjs.com)
-![RedditJS](http://i.imgur.com/8eNg5e8.jpg)
+![RedditJS](http://i.imgur.com/qved9lp.png)
 Reddit rewritten from the ground up using the Javascript framework [Backbone](https://github.com/jashkenas/backbone) and the [reddit API](http://www.reddit.com/dev/api/). 
 
  * **Data Cache:**  Only have to load up the subreddit once.  Once the subreddit is loaded, it will pull the subreddit/single post from memory. (Benefit for both Reddit's server and you!  Only fetch once.)
