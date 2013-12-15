@@ -7,4 +7,4 @@
 * [[Development Tools]]
 * [[Extensions, Plugins, Resources]]
 * [[Contributing to Backbone]]
-* [Backbone on Hacker Notes](http://www.thehackernotes.com/documentcloud/backbone)
+* [Backbone on Hacker Notes](http://hackernotes.org/documentcloud/backbone)
