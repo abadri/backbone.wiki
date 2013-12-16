@@ -693,6 +693,10 @@ Use delimited notation to reorganize the flat Backbone event stack into a nested
 Declarative event bindings for Backbone models, collections, subviews, and pub/sub.
 * Source: [[https://github.com/mrjoelkemp/backbone.declarativeEvents]]
 
+### Backbone.global
+A simple way to listen to global triggers in Backbone.js applications.
+* Source: [[https://github.com/DarrylD/Backbone.global]]
+
 Widgets
 -------
 
