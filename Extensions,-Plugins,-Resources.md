@@ -87,6 +87,12 @@ A plugin to make Backbone keep track of nested attributes.
 
 * [[http://afeld.github.com/backbone-nested/]]
 
+### backbone-nestify
+
+Nest Models and Collections within Models and Collections. 
+
+* [[http://revelytix.github.io/backbone-nestify/]]
+
 ### Backbone.trackit
 
 A small plugin that manages model changes that accrue between saves, giving a Model the ability to undo previous changes, trigger events when there are unsaved changes, and opt in to before unload route handling.
