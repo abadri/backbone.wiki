@@ -926,3 +926,12 @@ PS: Make sure you browse sites below using appropriate devices.
      * Handlebars
 
 ![Ace Hotel Screenshot](http://rehabstudio.com/uploads/image/file/372/main_AVE_939x527_1.jpg)
+
+## Colorfully.me
+* _Link:_ [[http://www.colorfully.me/]]
+* _Other Technologies Used:_
+   * jQuery
+   * LESS
+
+
+![In-browser CSS editor](http://colorfully.me/img/screenshot_in_browser%20design.png)
