@@ -327,7 +327,7 @@ Collection
 * [[https://github.com/rhysbrettbowen/Backbone.ModelRegistry]]
 
 ### backbone-pageable
-A pageable, drop-in replacement for Backbone.Collection. Supports client-side and server-side pagination,  single page and global sorting, and client-side bi-directional event handling. Inspired by Backbone.Paginator, but much better.
+A pageable, very well tested, drop-in replacement for Backbone.Collection. Supports client-side and server-side pagination, infinite paging, single page and global sorting, and client-side bi-directional event handling. Inspired by Backbone.Paginator, but much better. (Will replace Backbone.Paginator soon)
 * [[https://github.com/wyuenho/backbone-pageable]]
 
 ### backbone-cappedcollection
