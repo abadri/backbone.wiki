@@ -1,8 +1,11 @@
-**Description: **
+Description:
+***
 offline webApp for text editing.
-**link:**
+link:
+***
 [http://myessay.de/](http://myessay.de/)
-**other frameworks / plugins:**
+other frameworks / plugins:
+***
 * jQuery
 * CodeMirror
 * autosize.js
