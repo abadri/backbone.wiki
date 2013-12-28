@@ -932,6 +932,16 @@ PS: Make sure you browse sites below using appropriate devices.
 * _Other Technologies Used:_
    * jQuery
    * LESS
-
-
 ![In-browser CSS editor](http://colorfully.me/img/screenshot_in_browser%20design.png)
+
+## myEssay   
+offline webApp for text editing.   
+* _Link:_ [http://myessay.de/](http://myessay.de/)  
+* _Other Technologies Used:_
+   * jQuery
+   * CodeMirror
+   * autosize.js
+   * spectrum.js
+   * select2.js
+   * sticky.js
+![myessay screenshot](http://myessay.de/myessay.png)
