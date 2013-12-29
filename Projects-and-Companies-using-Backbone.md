@@ -44,6 +44,12 @@ Reddit rewritten from the ground up using the Javascript framework [Backbone](ht
 
 ![AidData Screenshot](http://js.adstg.org/css/aiddataui/images/aiddata.png)
 
+## myEssay  
+* _Link:_ [myEssay](http://www.myEssay.de)  
+* _Description:_  Offline web App for text editing.  
+
+![myessay screenshot](http://myessay.de/myessay.png)
+
 ## Appcubator
 * _Link:_ [[http://appcubator.com]]
 * _Description:_ Appcubator is the easiest way to get started with your beautiful and dynamic web site. No programming experience required. It includes a visual database builder and WSIWYG interface editor.
