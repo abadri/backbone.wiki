@@ -955,4 +955,4 @@ Above All - Beamer is an Extension Manager - it's suppose to be the package mana
 * Adds the ability to use the deferred pattern with models and collections when fetching, saving, or destroying
 * Supports jQuery Deferred and Q Promises
 * Backwards compatible to passing callbacks and provides same API across libraries.
-* [[https://github.com/arhea/backbone-deferred]
+* [[https://github.com/arhea/backbone-deferred]]
