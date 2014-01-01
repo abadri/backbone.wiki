@@ -663,6 +663,13 @@ Declare a chain of callbacks for a particular event declaration in the View
 * Enhance your Backbone views with stage management
 * [[https://github.com/steve8708/Backbone.ViewModel]]
 
+Controllers
+----
+* Controller definition and splitting routes by controllers
+* [[https://github.com/artyomtrityak/backbone.controller]]
+
+### Backbone.Controller
+
 Templates
 ---------
 
