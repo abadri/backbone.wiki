@@ -665,10 +665,12 @@ Declare a chain of callbacks for a particular event declaration in the View
 
 Controllers
 ----
+
+### Backbone.Controller
 * Controller definition and splitting routes by controllers
 * [[https://github.com/artyomtrityak/backbone.controller]]
 
-### Backbone.Controller
+
 
 Templates
 ---------
