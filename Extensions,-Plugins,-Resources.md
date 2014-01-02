@@ -842,6 +842,11 @@ Make your BackboneJS apps dance with a composite application structure!
 Other
 -----
 
+### Backbone-Polling
+
+* A simple plugin to give poll capabilities to backbone collections and models that uses a refresh rate to actively fetch data and keep the collection or model updated.
+* [[https://github.com/pedrocatre/backbone-polling]]
+
 ### Backbone.Advice: Functional mixins for Backbone modules
 
 * [[https://github.com/rhysbrettbowen/Backbone.Advice]]
