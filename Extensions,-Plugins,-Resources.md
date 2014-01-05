@@ -418,6 +418,13 @@ Provides filtering of Backbone collections using facets
 View
 ----
 
+### Backbone.ViewOptions
+
+A mini Backbone.js plugin to declare and set options on views.
+* Use a simple declarative syntax to attach white-listed initialization options directly to your view objects.
+* Optionally supply default values for options, and declare required options as such.
+* https://github.com/rotundasoftware/backbone.viewOptions
+
 ### Backbone.Epoxy
 
 Data binding for Backbone:
