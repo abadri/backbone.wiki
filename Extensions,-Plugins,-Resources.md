@@ -670,6 +670,11 @@ Declare a chain of callbacks for a particular event declaration in the View
 * Enhance your Backbone views with stage management
 * [[https://github.com/steve8708/Backbone.ViewModel]]
 
+### Backbone.Component
+* Ember-inspired components: isolated view-like objects for typical UI elements
+* Rails-inspired view helpers
+* [[https://github.com/malroc/backbone-component]]
+
 Controllers
 ----
 
