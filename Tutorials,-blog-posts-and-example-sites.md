@@ -189,6 +189,10 @@
 
 ## In other languages
 
+### Spanish
+
+* Curso básico en español: http://youtu.be/pQE5OGGo6KE
+
 ### Russian
 
 * Русская версия документации Backbone.js [backbonejs.ru](http://backbonejs.ru/)
