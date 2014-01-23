@@ -675,6 +675,16 @@ Declare a chain of callbacks for a particular event declaration in the View
 * Rails-inspired view helpers
 * [[https://github.com/malroc/backbone-component]]
 
+### Kettle
+
+A different approach to building Backbone views:
+
+* Automatic and efficient rendering
+* Automatic sub view management 
+* Two way binding
+* Element first approach results in less code and complexity
+* [[https://github.com/smelnikov/kettle]]
+
 Controllers
 ----
 
