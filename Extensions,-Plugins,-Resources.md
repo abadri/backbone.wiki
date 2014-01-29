@@ -480,6 +480,13 @@ A minimalist view mixin for creating and managing subviews in your Backbone.js a
 * Can be mixed into any view class, including the base views in Marionette, LayoutManager, etc.
 * Project: https://github.com/rotundasoftware/backbone.subviews
 
+### Backbone.ViewMaster
+
+* Simple nested views handling
+* `view.appendView(".container", anotherview);`
+* Project: https://github.com/epeli/backbone.viewmaster
+
+
 ### Backbone.Stickit
 
 Model-View binding in Backbone style.
