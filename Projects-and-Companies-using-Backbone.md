@@ -1,5 +1,10 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+## Kanban Tool
+* _Link:_ [[https://kanbantool.com/]]
+* _Description:_ Kanban Tool is a visual management application based on Kanban method that helps companies visualize workflow, track progress and significantly improve business processes. 
+![Kanban Tool](http://static.kanbantool.com/home/kanban-board-online.png)
+
 ## CakeMail Mobile
 * _Link:_ [[http://cakemail.com/mobile]]
 * _Description:_ CakeMail’s mobile app lets you work on your email marketing campaigns on the go, simplifying the way you engage with customers. Manage contacts, send previously created email campaigns or track your success of sent campaigns no matter where you are.
