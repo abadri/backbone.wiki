@@ -418,6 +418,15 @@ Provides filtering of Backbone collections using facets
 View
 ----
 
+### Backbone.React.Component
+
+Data bind your models and collections to a Backbone.React.Component (a React.Component with some features borrowed from Backbone and Backbone.View)
+* Components can be extended (just like Backbone.View)
+* Components can receive either a model or a collection or both (multiple models and collections in development)
+* It relies on reactive updates through props instead of force updating the component
+* $el and $ support like in Backbone.View
+* https://github.com/magalhas/backbone-react-component
+
 ### Backbone.ViewOptions
 
 A mini Backbone.js plugin to declare and set options on views.
