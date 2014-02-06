@@ -27,6 +27,12 @@
 * Demo:  [[http://nodebackbone-vinkaga.dotcloud.com/]]
 * Source: [[https://github.com/vinkaga/node-backbone]]
 
+### Backbone Contact Manager by Dmytro Yarmak
+* Demo: [[http://dmytroyarmak.github.io/backbone-contact-manager]]
+* Slides: [[http://dmytroyarmak.github.io/codeangels-backbone-introduction]]
+* Tutorial: [[https://github.com/dmytroyarmak/backbone-contact-manager/blob/gh-pages/README.md#backbone-contact-manager]]
+* Source: [[https://github.com/dmytroyarmak/backbone-contact-manager]]
+
 ### Password locker by Al B - Share passwords between colleagues using Django, Django REST framework and backbone.js
 * Tutorial: [[http://10kblogger.wordpress.com/2012/05/25/a-restful-password-locker-with-django-and-backbone-js/]]
 * Source: [[https://github.com/boosh/pwlocker]]
