@@ -422,7 +422,7 @@ View
 
 Data bind your models and collections to a Backbone.React.Component (a React.Component with some features borrowed from Backbone and Backbone.View)
 * Components can be extended (just like Backbone.View)
-* Components can receive either a model or a collection or both (multiple models and collections in development)
+* Components can receive either a model or a collection, both or many of them
 * It relies on reactive updates through props instead of force updating the component
 * $el and $ support like in Backbone.View
 * https://github.com/magalhas/backbone-react-component
