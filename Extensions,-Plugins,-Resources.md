@@ -1014,3 +1014,8 @@ Above All - Beamer is an Extension Manager - it's suppose to be the package mana
 * Module system for Backbone.js.
 * Make reuse and extend "Backbone.js Class" easy.
 * [[https://github.com/hagiwaratakayuki/backbone-module]]
+
+### Backbone Bootstrap Widgets
+* ModalView - View which wraps a Bootstrap modal dialog
+* FormView - View which displays a form and allows to edit a Model. Two-way bindings.
+* [[http://amiliaapp.github.io/backbone-bootstrap-widgets/]]
