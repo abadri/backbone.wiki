@@ -232,3 +232,7 @@
 ### Melayu
 
 * [Kenali BackboneJS](http://web-scents.blogspot.com/2013/10/kenali-backbonejs.html)
+
+### Swedish
+
+* [Backbone tutorial](http://github.com/callistaenterprise/cadec-2014-backbone)
