@@ -238,6 +238,10 @@ Storage
 * WebSQL adapter that overrides Backbone.sync
 * [[https://github.com/MarrLiss/backbone-websql]] 
 
+### Backbone.WebSQL.Deferred
+* WebSQL adapter for Backbone with deferred interface
+* [[https://github.com/banyan/backbone.websql.deferred]] 
+
 ### Backbone-slet
 * Get and set local variables that won't persist on save() calls
 * [[https://github.com/itsjoesullivan/Backbone.slet]]
