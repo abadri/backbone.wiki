@@ -422,6 +422,14 @@ Provides filtering of Backbone collections using facets
 View
 ----
 
+### Backbone.Assembler
+
+Plugin for Backbone that makes it easy to manage nested views
+
+* Project: [[https://github.com/NET-A-PORTER/backbone-assembler]]
+* API: [[https://github.com/NET-A-PORTER/backbone-assembler#api]]
+
+
 ### Backbone.React.Component
 
 Data bind your models and collections to a Backbone.React.Component (a React.Component with some features borrowed from Backbone and Backbone.View)
