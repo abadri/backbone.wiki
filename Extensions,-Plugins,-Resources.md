@@ -890,6 +890,10 @@ Make your BackboneJS apps dance with a composite application structure!
 * Web components and custom HTML tags for dead simple view hierarchy construction
 * [[https://github.com/steve8708/base]]
 
+### Nebula
+* [[https://github.com/hegdeashwin/Nebula]]
+* Nebula is an open source application skeleton for a typical Backbone web apps. You can use it to quickly bootstrap your Backbone web application projects.
+
 Other
 -----
 
