@@ -437,6 +437,7 @@ Data bind your models and collections to a Backbone.React.Component (a React.Com
 * Components can receive either a model or a collection, both or many of them
 * It relies on reactive updates through props instead of force updating the component
 * $el and $ support like in Backbone.View
+* Works on the server side by using toString method
 * https://github.com/magalhas/backbone-react-component
 
 ### Backbone.ViewOptions
