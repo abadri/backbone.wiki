@@ -138,6 +138,7 @@
 
 
 ## Books
+* [Backbone.js Patterns and Best Practices](http://www.packtpub.com/backbone-js-patterns-and-best-practices/book) by Swarnendu De
 * Backbone Fundamentals (an open-source book) [addyosmani.github.com](https://github.com/addyosmani/backbone-fundamentals)
 * [Backbone.js Cookbook](http://www.packtpub.com/backbonejs-mvc-rest-cookbook/book) by Vadim Mirgorod
 * [Developing a Backbone.js Edge](https://gumroad.com/l/mtan/$5off) ([more info](http://bleedingedgepress.com/our-books/backbone-js/))
