@@ -715,6 +715,12 @@ A rapid, bottom-up approach to developing Backbone views:
 
 Documentation and Examples : [http://smelnikov.github.io/kettle/](http://smelnikov.github.io/kettle/)
 
+### Backbone.Hotkeys
+
+* Handle keypress events in Backbone views
+* Suspend and resume hotkey handlers during the view's lifecycle
+* [https://github.com/panuru/backbone-hotkeys](https://github.com/panuru/backbone-hotkeys)
+
 Controllers
 ----
 
