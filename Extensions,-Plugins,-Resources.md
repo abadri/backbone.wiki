@@ -293,6 +293,10 @@ as reloading on recreation with the same local storage key.
 * add in middleware functions for a model/collection's sync
 * [[https://github.com/rhysbrettbowen/Backbone.MiddlewareSync]]
 
+### Backbone.dropboxDatastore
+* Dropbox Datastore API adapter for Backbone
+* [[https://github.com/dmytroyarmak/Backbone.dropboxDatastore]]
+
 Relations
 ---------
 
