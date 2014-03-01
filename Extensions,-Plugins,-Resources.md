@@ -478,6 +478,14 @@ Render Backbone.js collections with ease.
 based on Closure Library's goog.ui.Component
 * Source: [[https://github.com/rhysbrettbowen/Backbone.ComponentView]]
 
+### Backbone.ContainerView
+
+Lightweight view extention/mixin lib for fast and efficient subview rendering and lifecycle management.
+
+* focuses on memory management, rendering optimizations, and convenience workflows.
+* provides open/close content regions, and list rendering with filtering/sorting configuration.
+* [[https://github.com/gmac/backbone.containerview]]
+
 ### LayoutManager
 
 * A layout and template manager for Backbone.js applications.
