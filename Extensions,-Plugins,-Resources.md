@@ -760,6 +760,11 @@ Helpers
 * `Backbone.Helpers.flatten`, `Backbone.Helpers.unflatten` to work with nested objects (mostly for model nested attributes)
 * Source: [[https://github.com/fantactuka/backbone-ext]]
 
+### Barman
+* A small inheritance/mixins library that can be used to replace `Backbone.*.extend` adding support for traits.
+* Barman: [[https://github.com/dfernandez79/barman]]
+* Example on how to replace `Backbone.*.extend`: [[https://gist.github.com/dfernandez79/9318703]]
+
 Events
 -------
 ### Backbone.EventBroker
