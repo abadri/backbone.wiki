@@ -67,6 +67,10 @@
 * Demo: [[http://dealancer.github.io/sma/]]
 * Source: [[https://github.com/dealancer/sma/]]
 
+### Backbone Infinite Scroll by Tomas Randus
+* Demo: [[http://demoinfinite.appspot.com/]]
+* Source: [[https://github.com/dizzyn/backbone-infinite-scroll]]
+
 ### Backbone Gallery by Addy Osmani
 * Tutorial: [[http://addyosmani.com/blog/building-spas-jquerys-best-friends/]]
 * Demo: [[http://addyosmani.com/resources/backbonegallery/index.php]]
