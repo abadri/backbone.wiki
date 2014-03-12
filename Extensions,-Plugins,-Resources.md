@@ -1059,3 +1059,8 @@ Above All - Beamer is an Extension Manager - it's suppose to be the package mana
 * ModalView - View which wraps a Bootstrap modal dialog
 * FormView - View which displays a form and allows to edit a Model. Two-way bindings.
 * [[http://amiliaapp.github.io/backbone-bootstrap-widgets/]]
+
+### Backbone.Collection.sorting
+* Simple sort plugin that enables to sort by different order types: alpha, numeric, date, etc.
+* It enables Ascending and Descending (reverse) ordering.
+* [[https://github.com/homeslicesolutions/backbone-collection-sorting/]]
