@@ -130,8 +130,8 @@
 
 ## Screencasts And Presentation Videos
 
-* Backbone on Rails Part 1 - [railscasts.com/episodes/323-backbone-on-rails-part-1](http://railscasts.com/episodes/323-backbone-on-rails-part-1)
-* Backbone on Rails Part 2 - [railscasts.com/episodes/325-backbone-on-rails-part-2](http://railscasts.com/episodes/325-backbone-on-rails-part-2)
+* Backbone on Rails Part 1 (paid) - [railscasts.com/episodes/323-backbone-on-rails-part-1](http://railscasts.com/episodes/323-backbone-on-rails-part-1)
+* Backbone on Rails Part 2 (paid) - [railscasts.com/episodes/325-backbone-on-rails-part-2](http://railscasts.com/episodes/325-backbone-on-rails-part-2)
 * Hands On Backbone.js (paid) - [http://pragprog.com/screencasts/v-dback/hands-on-backbone-js](http://pragprog.com/screencasts/v-dback/hands-on-backbone-js)
 * BackboneRails.com - Building real apps in depth. Advanced material. (free + paid) - [http://www.backbonerails.com](http://www.backbonerails.com)
 * Tekpub - Plugging into MarionetteJS. (free + paid) - [http://tekpub.com/products/backbone](http://tekpub.com/products/backbone)
