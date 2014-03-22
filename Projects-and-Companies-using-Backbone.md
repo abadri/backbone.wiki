@@ -1,5 +1,17 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]]. 
 
+## Streamus
+* _Link:_ [[http://streamus.com/]]
+* _Description:_ Streamus is a free, open-source alternative to Spotify or Pandora. It runs using YouTube's content library and is expanding to include SoundCloud. Find music, build playlists, listen and share all with ease!
+* _Other Technologies Used:_
+
+    * Backbone.Marionette
+	* RequireJS 
+	* GruntJS
+	* Jasmine
+
+![Streamus](http://streamus.com/img/playing.png)
+
 ## Kanban Tool
 * _Link:_ [[https://kanbantool.com/]]
 * _Description:_ Kanban Tool is a visual management application based on Kanban method that helps companies visualize workflow, track progress and significantly improve business processes. 
