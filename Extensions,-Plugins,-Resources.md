@@ -35,7 +35,7 @@ A faster and leaner Backbone for your HTML5 apps. [[http://exosjs.com]]
 Backbone fork with 100% optional dependencies, speed improvements and other enhancements.
 
 Development Tools
------------------
+----------------
 
 ### Backbone Eye
 A Firebug extension to debug Backbone based applications running off web-browsers. Understand Backbone application behavior without wading through JavaScript code. Work with application level constructs, pursue what-if exploration and more...
