@@ -974,3 +974,18 @@ offline webApp for text editing.
    * select2.js
    * sticky.js
 ![myessay screenshot](http://myessay.de/myessay.png)
+
+## SmartPlanner
+* _Link:_ [[http://sandbox.smartplanner.co.in]]
+* _Description:_ SmartPlanner is a free, open-source camera selection and floor planning tool for CCTV installations.
+* _Other Technologies Used:_
+   * Backend
+     * Node.js
+     * Express
+     * SQLite
+   * Frontend
+     * Bootstrap
+     * Handlebars
+     * THREE.js
+
+![SmartPlanner screenshot](https://raw.githubusercontent.com/nairteashop/SmartPlanner/master/screenshot.large.png)
