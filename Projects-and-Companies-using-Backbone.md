@@ -977,6 +977,7 @@ offline webApp for text editing.
 
 ## SmartPlanner
 * _Link:_ [[http://sandbox.smartplanner.co.in]]
+* _Source code:_ [[https://github.com/nairteashop/SmartPlanner]]
 * _Description:_ SmartPlanner is a free, open-source camera selection and floor planning tool for CCTV installations.
 * _Other Technologies Used:_
    * Backend
