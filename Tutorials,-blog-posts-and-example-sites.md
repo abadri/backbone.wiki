@@ -150,7 +150,7 @@
 * [Backbone.js Testing](http://www.packtpub.com/backbonejs-testing/book) by Ryan Roemer
 
 ## Tutorials and Blog Posts
-* backbonetutorials.com - [backbonetutorials.com]
+* Tutorials for absolute beginners - [backbonetutorials.com](http://backbonetutorials.com)
 * Part 1: Backbone.js + Require.js – [developer.teradata.com](http://developer.teradata.com/blog/jasonstrimpel/2011/12/part-1-backbone-js-require-js)
 * Part 2: Backbone.js + Require.js, Further Modularization and Just in Time Dependency Loading – [developer.teradata.com](http://developer.teradata.com/blog/jasonstrimpel/2012/01/part-2-backbone-js-require-js-further-modularization-and-just-in-time-dep)
 * Backbone.js and socket.io – [developer.teradata.com](http://developer.teradata.com/blog/jasonstrimpel/2011/11/backbone-js-and-socket-io)
