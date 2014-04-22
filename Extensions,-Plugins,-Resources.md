@@ -869,6 +869,9 @@ Routing
 Frameworks
 ----------
 
+### Backbone StackView Boilerplate
+* [[https://github.com/born2net/Backbone-boilerplate-and-StackView]] - A backbone Single Page Application driven by the great StackView Library and delivers best practices and separation of concern through a Mediator; all wrapped up as a single, ready to start, Backbone boilerplate application.
+
 ### Backbone Boilerplate
 * [[https://github.com/tbranyen/backbone-boilerplate]] - A set of best practices and utilities for building Backbone.js applications 
 
