@@ -657,6 +657,13 @@ View management and transitions geared toward mobile applications.
 * transition between views (slide, fade, etc.)
 * https://github.com/scttnlsn/backbone.viewkit
 
+### Backbone.StackView
+
+[[https://github.com/born2net/StackView/]]`
+
+Backbone.StackView is a tiny library which provides a Single Page application management of Backbone.Views including animation of fade, popup and sliding of Views. 
+Anyone who is looking to build a SPA, should have a hard look into StackView, will keep your app nice and clean regardless of how big it gets.
+
 ### Backbone.ViewDSL
 
 [[http://andreypopp.github.com/backbone.viewdsl/]] or install via bower `bower install backbone.viewdsl`
