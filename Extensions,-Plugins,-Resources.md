@@ -456,6 +456,18 @@ A mini Backbone.js plugin to declare and set options on views.
 * Optionally supply default values for options, and declare required options as such.
 * https://github.com/rotundasoftware/backbone.viewOptions
 
+### Backbone.Ligaments
+
+Declarative two-way data binding for Backbone models and views on autopilot.
+
+* Two-way data binding between inputs or elements within views and models with one method call.
+* Favors convention over limitless configuration options.
+* Bind attributes to elements instead of re-rendering your views.
+* Works wonderfully with WebSocket implementations.
+* Models and Views stay in sync on auto-pilot.
+
+[[https://github.com/jbielick/Ligaments]]
+
 ### Backbone.Epoxy
 
 Data binding for Backbone:
