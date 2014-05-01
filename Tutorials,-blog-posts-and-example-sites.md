@@ -229,6 +229,7 @@
     * [Parte 3 - Model](http://fernandomantoan.com/javascript/serie-backbone-js-parte-3-model/)
     * [Parte 4 - Collection](http://fernandomantoan.com/javascript/serie-backbone-js-parte-4-collection/)
     * [Parte 5 - Router, Histórico, Backbone.sync, Eventos e mais](http://fernandomantoan.com/javascript/serie-backbone-js-parte-5-router-e-historico/)
+* [Turbinando o client-side com Backbone.js](http://tgarcia.com.br/pt/talk/boosting-the-client-side-with-backbone-js-pt)
 
 ### Japanese
 
