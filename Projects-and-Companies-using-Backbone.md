@@ -1,5 +1,10 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]]. 
 
+## SnagFilms
+* _Link:_ [[http://www.snagfilms.com/]]
+* _Description:_ SnagFilms is an online streaming site for watching acclaimed indie movies, from some of the greatest names in film -- on demand, for free. You can watch from a wide variety of award-winning documentaries to outstanding fiction feature films.
+![SnagFilms](https://webby-gallery-production.s3.amazonaws.com/uploads/asset/image/14832/optimized_3018000000116059.jpg)
+
 ## Streamus
 * _Link:_ [[http://streamus.com/]]
 * _Description:_ Streamus is a free, open-source alternative to Spotify or Pandora. It runs using YouTube's content library and is expanding to include SoundCloud. Find music, build playlists, listen and share all with ease!
