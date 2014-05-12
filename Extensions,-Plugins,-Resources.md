@@ -50,6 +50,10 @@ Chrome Developer Tools extension for debugging Backbone.js applications. Display
 
 Model
 -----
+### Backbone.Drupal
+* A plugin to connect Marionette JS and Backbone JS applications with Drupal 7
+* [[https://github.com/enzolutions/backbone.drupal]]
+
 ### Backbone.DocumentModel
 
 * A plugin to create entire Document structures with nested Backbone.js Models & Collections with deep model references and event bubbling.
