@@ -995,3 +995,8 @@ offline webApp for text editing.
      * THREE.js
 
 ![SmartPlanner screenshot](https://raw.githubusercontent.com/nairteashop/SmartPlanner/master/screenshot.large.png)
+
+## runbanner Creator
+* _Link:_ [[http://runbanner.com/creator]]
+* _Description:_ runbanner is an online service for creating effective HTML5 banners fast and easy. The variety of text/image effects that our tool offers allows you to create attention grabbing web banners that run on all platforms (mobile and desktop browsers).
+![runbanner Creator screenshot](http://runbanner.com/images/screenshot.png)
