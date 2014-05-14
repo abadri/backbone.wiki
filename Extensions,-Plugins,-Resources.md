@@ -164,6 +164,14 @@ Simple helpers to configure your models from one configuration object.
 * [Example](http://jsfiddle.net/fantactuka/6zh5y/): Model validation (with nested attributes) & data binding using [Backbone.Validator](https://github.com/fantactuka/backbone-validator) + [Backbone.Stickit](https://github.com/nytimes/backbone.stickit) + [Backbone.Ext](https://github.com/fantactuka/backbone-ext)
 * [[https://github.com/fantactuka/backbone-validator]]
 
+### backbone-check
+
+* Does only validation
+* Validations are declared on the model
+* Easy to extend with custom validators
+* Requires less typing
+* [[http://github.com/igord/backbone-check]]
+
 ### backbone-view-model
 
 * Store view related attributes on a Backbone.ViewModel and keep your Backbone.Model to persistance/state attributes
