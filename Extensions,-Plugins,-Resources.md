@@ -235,6 +235,11 @@ Pretty much just a collection and model id reference. Simple, but useful.
 * Computed properties for your Backbone models
 * [[https://github.com/steve8708/Backbone.ComputedModel]]
 
+### react-backbone
+
+* a set of [React](http://facebook.github.io/react/) mixins to allow rich backbone model binding capabilities
+* [[https://github.com/jhudson8/react-backbone]]
+
 Storage
 -------
 
