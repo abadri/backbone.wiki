@@ -34,6 +34,10 @@ A faster and leaner Backbone for your HTML5 apps. [[http://exosjs.com]]
 
 Backbone fork with 100% optional dependencies, speed improvements and other enhancements.
 
+### Backbone Game Engine
+
+An elementary HTML5 Canvas game engine built on Backbone. [[http://martindrapeau.github.io/backbone-game-engine]]
+
 Development Tools
 ----------------
 
