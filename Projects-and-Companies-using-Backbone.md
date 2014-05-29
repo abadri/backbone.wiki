@@ -1,5 +1,10 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]]. 
 
+## Glip
+* _Link:_ [[https://glip.com/]]
+* _Description:_ Glip is free modern business messaging with built-in productivity. Schedule and have meetings with HD video for up to 25 at a time. Share files with automatic versioning and beautiful full screen image annotations. Assign tasks with team projects that keep conversations and work activity in sync and in context. Enjoy fully searchable workflow that integrates with the software you already love.
+![Glip](https://glip-prod.s3.amazonaws.com/web/customer_files/1550811148/modified.png?Expires=2032115654&AWSAccessKeyId=AKIAIAJQARUXBYOCUPVQ&Signature=woyVLMFtIdtocshEek03gEKSVl4%3D)
+
 ## SnagFilms
 * _Link:_ [[http://www.snagfilms.com/]]
 * _Description:_ SnagFilms is an online streaming site for watching acclaimed indie movies, from some of the greatest names in film -- on demand, for free. You can watch from a wide variety of award-winning documentaries to outstanding fiction feature films.
