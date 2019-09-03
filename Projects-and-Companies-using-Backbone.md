@@ -444,7 +444,7 @@ Now Soribada 2.0 only can be accessed in Korea, but the web-site which accessibl
 
 ## SPHERE.IO
 * _Company:_ [commercetools](http://commercetools.com/)
-* _Product:_ [SPHERE.IO](https://admin.sphere.io/)
+* _Product:_ [Merchant Center](https://mc.commercetools.com/)
 * _Description:_ SPHERE.IO is the first and leading Platform-as-a-Service eCommerce solution. Built to serve eCommerce and mCommerce that include features like product information management (PIM), customer management (CRM) and order management. The modern SPHERE.IO API allows developers to build any kind of eCommerce/multi-channel-application for web, mobile, app or in-app scenario and to access and integrate the functionality of SPHERE.IO with other applications. The **Merchant Center**, built on top of `Backbone.js`, is the UI for the platform which lets you easily manage all your project information in one place.
 
 ![MC - Product Detail](https://dl.dropboxusercontent.com/u/99485108/portfolio-mc-pdp.png)
